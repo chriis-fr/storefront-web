@@ -1,76 +1,43 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
+import { Inter, Oswald } from 'next/font/google';
 import './globals.css';
+import './tt.css';
 import config from '@/storefront.config';
-import { Header } from '@/components/layout/header';
-import { Footer } from '@/components/layout/footer';
-import { ThemeScript } from '@/components/theme-script';
-import { PwaRegister } from '@/components/pwa-register';
-import { getStorefrontAbout, getNetworkStores } from '@/lib/provider';
-import { resolveStoreLogo } from '@/lib/hero';
-import { PluginProvider } from '@/plugins/provider';
+import { BRAND } from '@/lib/brand';
 
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  // Matches the theme background so the status bar / PWA chrome blends in (both modes).
-  themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#ffffff' },
-    { media: '(prefers-color-scheme: dark)', color: '#0c0a09' },
-  ],
+  themeColor: '#0a0908',
+  colorScheme: 'dark',
 };
 
-// Match the POS app's typeface.
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
+const oswald = Oswald({ subsets: ['latin'], display: 'swap', variable: '--font-oswald', weight: ['400', '500', '600'] });
 
-export async function generateMetadata(): Promise<Metadata> {
-  const about = await getStorefrontAbout().catch(() => null);
-  const title = about?.name ?? config.name;
-  const description = about?.description ?? 'Order online from your favourite local store.';
+const title = `${BRAND.longName} — ${BRAND.tagline}`;
 
-  return {
-    title: {
-      default: title,
-      template: `%s | ${title}`
-    },
-    description,
-    metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
-    applicationName: title,
-    manifest: '/manifest.webmanifest',
-    appleWebApp: { capable: true, statusBarStyle: 'default', title },
-    icons: {
-      icon: [{ url: '/chains.svg', type: 'image/svg+xml' }],
-      apple: [{ url: '/chainsnobg.png' }],
-    },
-    openGraph: {
-      title,
-      description,
-      images: about?.backdrop_url ? [about.backdrop_url] : undefined
-    }
-  };
-}
+export const metadata: Metadata = {
+  title: { default: title, template: `%s | ${BRAND.name}` },
+  description: BRAND.intro,
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000'),
+  applicationName: BRAND.name,
+  manifest: '/manifest.webmanifest',
+  appleWebApp: { capable: true, statusBarStyle: 'black-translucent', title: BRAND.name },
+  icons: {
+    icon: [{ url: '/tt/icon-48.png', type: 'image/png', sizes: '48x48' }, { url: '/tt/icon-192.png', type: 'image/png', sizes: '192x192' }],
+    apple: [{ url: '/tt/icon-192.png' }],
+  },
+  openGraph: { title, description: BRAND.intro, images: ['/tt/hero-bar-1400.webp'], siteName: BRAND.longName, locale: 'en_KE', type: 'website' },
+  twitter: { card: 'summary_large_image', title, description: BRAND.intro, images: ['/tt/hero-bar-1400.webp'] },
+};
 
-export default async function RootLayout({ children }: { children: React.ReactNode }) {
-  const [about, stores] = await Promise.all([
-    getStorefrontAbout().catch(() => null),
-    getNetworkStores().catch(() => []),
-  ]);
-  // A store brand colour overrides the primary in both light and dark; base
-  // tokens live in globals.css so dark mode can take effect.
-  const brandColor = typeof about?.options?.brandColor === 'string' ? about.options.brandColor : null;
-  const bodyStyle = (brandColor ? { ['--primary']: brandColor } : undefined) as React.CSSProperties | undefined;
-
+// Bare document only: the shop pages add the header and footer in app/(site)/layout.tsx,
+// the QR menu keeps its own light frame in app/menu/layout.tsx.
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang={config.defaultLocale} className={inter.variable} suppressHydrationWarning>
-      <body style={bodyStyle}>
-        <ThemeScript />
-        <PwaRegister />
-        <PluginProvider>
-          <Header about={about} stores={stores} logo={resolveStoreLogo(about)} />
-          <main>{children}</main>
-          <Footer about={about} />
-        </PluginProvider>
-      </body>
+    <html lang={config.defaultLocale} className={`dark ${inter.variable} ${oswald.variable}`}>
+      <body>{children}</body>
     </html>
   );
 }

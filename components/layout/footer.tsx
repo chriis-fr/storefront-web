@@ -1,63 +1,58 @@
-import Image from 'next/image';
+/* eslint-disable @next/next/no-img-element */
 import Link from 'next/link';
-import type { StorefrontAbout } from '@/lib/types';
 import { Slot } from '@/components/plugin-slot';
+import { BRAND, telHref, whatsappLink } from '@/lib/brand';
+import type { OpeningHours } from '@/lib/content';
+import { SocialIcon } from '@/components/tt/social-icon';
 
-export function Footer({ about }: { about?: StorefrontAbout | null }) {
-  const year = 2026; // Date.now() is unavailable in some runtimes; keep static.
+export function Footer({ hours }: { hours: OpeningHours[] }) {
+  const wa = whatsappLink(`Hi ${BRAND.name}!`);
   return (
-    <footer
-      className="page-band"
-      style={{ borderTop: '1px solid var(--border)', background: 'var(--surface)', marginTop: 48, flexShrink: 0 }}
-    >
-      <div
-        className="container"
-        style={{ display: 'flex', justifyContent: 'space-between', gap: 32, flexWrap: 'wrap', padding: '40px 0' }}
-      >
-        {/* Store identity */}
-        <div style={{ maxWidth: 520 }} className="stack">
-          <strong style={{ fontSize: '1.05rem' }}>{about?.name ?? 'Storefront Web'}</strong>
-          <p className="muted" style={{ margin: 0 }}>
-            {about?.description ?? 'Customer-facing commerce powered by Chains-ERP.'}
-          </p>
-          <div style={{ display: 'flex', gap: 16, flexWrap: 'wrap', marginTop: 4 }}>
-            <Link className="muted" href="/search" style={{ fontSize: 14 }}>Browse</Link>
-            <Link className="muted" href="/orders" style={{ fontSize: 14 }}>Orders</Link>
-            <Link className="muted" href="/account" style={{ fontSize: 14 }}>Account</Link>
+    <footer className="tt-footer">
+      <div className="container tt-footer__grid">
+        <div className="stack" style={{ gap: 12 }}>
+          <img src={BRAND.logo.white} alt={BRAND.longName} width={120} height={120} style={{ width: 110, height: 'auto' }} />
+          <p className="muted" style={{ margin: 0, maxWidth: 340 }}>{BRAND.intro}</p>
+          {BRAND.socials.length > 0 && (
+            <div className="tt-socials">
+              {BRAND.socials.map((s) => (
+                <a key={s.id} href={s.url} target="_blank" rel="noopener noreferrer" aria-label={`${s.label} @${s.handle}`}><SocialIcon id={s.id} /></a>
+              ))}
+            </div>
+          )}
+        </div>
+
+        <div>
+          <h4>Visit</h4>
+          <p className="muted" style={{ margin: '0 0 8px' }}>{BRAND.address}</p>
+          <a className="tt-link" href={BRAND.mapsUrl} target="_blank" rel="noopener noreferrer">Get directions →</a>
+        </div>
+
+        {hours.length > 0 && (
+          <div>
+            <h4>Opening hours</h4>
+            <ul className="tt-hours">
+              {hours.map((h) => <li key={h.days}><span>{h.days}</span><span>{h.open} – {h.close}</span></li>)}
+            </ul>
           </div>
-        </div>
+        )}
 
+        <div>
+          <h4>Contact</h4>
+          <ul className="tt-plain-list">
+            {BRAND.phones.map((p) => <li key={p}><a href={telHref(p)}>{p}</a></li>)}
+            {wa && <li><a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp us</a></li>}
+            {BRAND.email && <li><a href={`mailto:${BRAND.email}`}>{BRAND.email}</a></li>}
+            <li><Link href="/menu">Menu</Link> · <Link href="/search">Order online</Link></li>
+          </ul>
+        </div>
         <Slot name="Footer.columns" />
-
-        {/* Powered by Chains-ERP */}
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 8, alignItems: 'flex-start' }}>
-          <span className="muted" style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: 0.5 }}>Powered by</span>
-          <a
-            href="https://chains-erp.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            style={{ display: 'inline-flex', alignItems: 'center', gap: 10 }}
-          >
-            <Image src="/chainsnobg.png" alt="Chains-ERP" width={32} height={32} style={{ objectFit: 'contain' }} />
-            <strong style={{ fontSize: '1.05rem' }}>Chains-ERP</strong>
-          </a>
-          <a
-            href="https://chains-erp.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="muted"
-            style={{ fontSize: 13 }}
-          >
-            chains-erp.com
-          </a>
-        </div>
       </div>
 
-      {/* Base line */}
-      <div style={{ borderTop: '1px solid var(--border)' }}>
-        <div className="container" style={{ padding: '16px 0', display: 'flex', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap' }}>
-          <span className="muted" style={{ fontSize: 13 }}>© {year} {about?.name ?? 'Storefront'}. All rights reserved.</span>
-          <span className="muted" style={{ fontSize: 13 }}>Customer-facing commerce powered by Chains-ERP.</span>
+      <div className="tt-footer__base">
+        <div className="container" style={{ display: 'flex', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap' }}>
+          <span>© 2026 {BRAND.longName} · <Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link></span>
+          <a href="https://chains-erp.com" target="_blank" rel="noopener noreferrer">Powered by Chains ERP</a>
         </div>
       </div>
     </footer>

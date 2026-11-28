@@ -1,28 +1,22 @@
 import type { MetadataRoute } from 'next';
-import config from '@/storefront.config';
-import { getStorefrontAbout } from '@/lib/provider';
+import { BRAND } from '@/lib/brand';
 
-// Web app manifest — makes the storefront installable. Branded from the store
-// (name + theme colour) where available, with safe fallbacks.
-export default async function manifest(): Promise<MetadataRoute.Manifest> {
-  const about = await getStorefrontAbout().catch(() => null);
-  const name = about?.name ?? config.name ?? 'Storefront';
-  const brand = (typeof about?.options?.brandColor === 'string' ? about.options.brandColor : null) ?? '#16a34a';
-
+// Installable app: guests who add the menu to their home screen land on it directly.
+export default function manifest(): MetadataRoute.Manifest {
   return {
-    name,
-    short_name: name.length > 12 ? name.slice(0, 12) : name,
-    description: about?.description ?? 'Order online from your favourite local store.',
-    start_url: '/',
+    name: BRAND.longName,
+    short_name: BRAND.name,
+    description: BRAND.intro,
+    start_url: '/menu',
     scope: '/',
     display: 'standalone',
     orientation: 'portrait',
-    background_color: '#ffffff',
-    theme_color: brand,
+    background_color: '#0a0908',
+    theme_color: '#0a0908',
     icons: [
-      // SVG scales crisply to any size (satisfies Chrome installability).
-      { src: '/chains.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
-      { src: '/chainsnobg.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+      { src: '/tt/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+      { src: '/tt/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+      { src: '/tt/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
     ],
   };
 }

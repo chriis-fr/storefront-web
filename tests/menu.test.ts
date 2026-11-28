@@ -1,0 +1,59 @@
+import { describe, expect, it } from 'vitest';
+import pos from './fixtures/tripletwo-pos.json';
+import { buildMenu } from '@/lib/menu/build';
+import { bestMatch, splitSize, type BoardItem } from '@/lib/menu/match';
+
+const board = pos as BoardItem[];
+const menu = buildMenu(board);
+const tab = (id: string) => menu.tabs.find((t) => t.id === id)!;
+const item = (t: string, id: string) => tab(t).items.find((i) => i.id === id)!;
+
+describe('printed dish → till item', () => {
+  it('takes the till price, not the printed one', () => {
+    expect(item('takeaways', 'english-breakfast').prices[0].price).toBe(1200); // printed 1000
+    expect(item('takeaways', 'honey-mustard-chicken-sandwich').prices[0].price).toBe(800); // printed 1450
+  });
+  it('finds names the till spells differently', () => {
+    expect(bestMatch('Passion Chicken Wings', board).item?.name).toBe('passsion. wings');
+    expect(bestMatch('Thai Chicken Wrap', board).item?.name).toBe('thai chicken rap');
+    expect(bestMatch('Hydrating Watermelon Refresher', board).item?.name).toBe('Hydrating Water Lemon Refresher');
+    expect(bestMatch('Barbecue Bacon Cheese Burger', board).item?.name).toBe('BBQ BACON CHEESE BURGER');
+    expect(bestMatch('Prime Burger', board).item?.name).toBe('primo burger');
+  });
+  it('does not link different dishes that share words', () => {
+    expect(bestMatch('Chicken Salad', board).item).toBeNull();
+    expect(bestMatch('Chicken Mushroom Soup', board).item).toBeNull();
+    expect(bestMatch('Baobab Berry Blast', board).item).toBeNull();
+  });
+  it('prices each weight and style of the 222 Flames separately', () => {
+    const beef = item('flames', 'beef').prices;
+    expect(beef.map((p) => p.price)).toEqual([650, 1000, 700, 1400, 800, 1600]);
+  });
+  it('prefers the till category of the tab when two items share a name', () => {
+    expect(item('smoothies', 'berry-oatmeal-milkshake').prices[0].price).toBe(650);
+  });
+  it('shows no price, never a guess, when the till has no such dish', () => {
+    expect(item('salads', 'greek-salad').prices[0].price).toBeNull();
+  });
+});
+
+describe('bar tabs from the till', () => {
+  it('groups tot and bottle sizes into one row', () => {
+    expect(splitSize('CAPTAIN GOLD TOTS')).toMatchObject({ base: 'CAPTAIN GOLD', size: { label: 'Tot' } });
+    expect(splitSize('BEEFEATERS PINK750ML')).toMatchObject({ base: 'BEEFEATERS PINK', size: { label: '750 ml' } });
+    const bacardi = tab('liqueurs').items.find((i) => i.name === 'Barcadi')!;
+    expect(bacardi.prices.map((p) => p.label)).toEqual(['Tot', '750 ml', '1 L']);
+  });
+  it('leaves out rooms, fees and other non-menu till items', () => {
+    const all = menu.tabs.flatMap((t) => t.items.map((i) => i.name.toLowerCase()));
+    expect(all.some((n) => /\broom\b/.test(n) || n.includes('corkage') || n.includes('vape'))).toBe(false);
+  });
+});
+
+describe('without a till (demo)', () => {
+  it('shows the printed menu and prices', () => {
+    const demo = buildMenu(null);
+    expect(demo.live).toBe(false);
+    expect(demo.tabs.find((t) => t.id === 'takeaways')!.items.find((i) => i.id === 'english-breakfast')!.prices[0].price).toBe(1000);
+  });
+});

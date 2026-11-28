@@ -1,0 +1,808 @@
+{
+ "source": "github.com/easel34/222menu (printed menu pages 9-18), typed up 28 Nov 2026",
+ "tabs": [
+  {
+   "id": "flames",
+   "name": "222 Flames",
+   "group": "food",
+   "blurb": "Nyama choma, dry fry and wet fry, by the half or full kilo.",
+   "items": [
+    {
+     "id": "beef",
+     "name": "Beef",
+     "description": null,
+     "printedPrice": null,
+     "variants": [
+      {
+       "label": "Choma 1/2KG",
+       "printedPrice": 650
+      },
+      {
+       "label": "Choma 1KG",
+       "printedPrice": 1000
+      },
+      {
+       "label": "Dry Fry 1/2KG",
+       "printedPrice": 700
+      },
+      {
+       "label": "Dry Fry 1KG",
+       "printedPrice": 1400
+      },
+      {
+       "label": "Wet Fry/Pot Fry 1/2KG",
+       "printedPrice": 800
+      },
+      {
+       "label": "Wet Fry/Pot Fry 1KG",
+       "printedPrice": 1600
+      }
+     ]
+    },
+    {
+     "id": "chicken-kienyeji",
+     "name": "Chicken Kienyeji",
+     "description": null,
+     "printedPrice": null,
+     "variants": [
+      {
+       "label": "Choma 1/2KG",
+       "printedPrice": 1000
+      },
+      {
+       "label": "Choma 1KG",
+       "printedPrice": 2000
+      },
+      {
+       "label": "Dry Fry 1/2KG",
+       "printedPrice": 1000
+      },
+      {
+       "label": "Dry Fry 1KG",
+       "printedPrice": 2000
+      },
+      {
+       "label": "Wet Fry/Pot Fry 1/2KG",
+       "printedPrice": 1000
+      },
+      {
+       "label": "Wet Fry/Pot Fry 1KG",
+       "printedPrice": 2000
+      }
+     ]
+    },
+    {
+     "id": "goat",
+     "name": "Goat",
+     "description": null,
+     "printedPrice": null,
+     "variants": [
+      {
+       "label": "Choma 1/2KG",
+       "printedPrice": 750
+      },
+      {
+       "label": "Choma 1KG",
+       "printedPrice": 1600
+      },
+      {
+       "label": "Dry Fry 1/2KG",
+       "printedPrice": 850
+      },
+      {
+       "label": "Dry Fry 1KG",
+       "printedPrice": 1600
+      },
+      {
+       "label": "Wet Fry/Pot Fry 1/2KG",
+       "printedPrice": 850
+      },
+      {
+       "label": "Wet Fry/Pot Fry 1KG",
+       "printedPrice": 1600
+      }
+     ]
+    },
+    {
+     "id": "pork",
+     "name": "Pork",
+     "description": null,
+     "printedPrice": null,
+     "variants": [
+      {
+       "label": "Choma 1/2KG",
+       "printedPrice": 850
+      },
+      {
+       "label": "Choma 1KG",
+       "printedPrice": 1500
+      },
+      {
+       "label": "Dry Fry 1/2KG",
+       "printedPrice": 850
+      },
+      {
+       "label": "Dry Fry 1KG",
+       "printedPrice": 1500
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mains",
+   "name": "Mains",
+   "group": "food",
+   "items": [
+    {
+     "id": "thai-chicken-wrap",
+     "name": "Thai Chicken Wrap",
+     "description": "A crunch treat made with grilled chicken flakes, tossed peanuts, red bell peppers wrapped with fresh lettuce",
+     "printedPrice": 900,
+     "variants": []
+    },
+    {
+     "id": "zanzibari-coconut-curry-fish-or-chicken",
+     "name": "Zanzibari Coconut Curry (Fish or Chicken)",
+     "description": "Filled with flavours of the spice island made from creamy coconut based cooked with either chicken or fish to your liking and served with rice",
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "not-so-bitter-chicken",
+     "name": "Not So Bitter Chicken",
+     "description": "Roasted marinated chicken breast tossed in a creamy sauce(made with coconut milk) tomatoes and onions, flavoured with a hint of spices and sauce served with rice",
+     "printedPrice": 650,
+     "variants": []
+    },
+    {
+     "id": "masala-chicken",
+     "name": "Masala Chicken",
+     "description": "Simple indian dish prepared by sauteing onions, tomatoes, spices and herbs over marinated chicken served with rice",
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "pepper-steak",
+     "name": "Pepper Steak",
+     "description": "Thin sliced steak cooked with green peppers, onions tomatoes and soy sauce, served with mashed potatoes",
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "palak-mutton",
+     "name": "Palak Mutton",
+     "description": "Hearty mutton curry with spinach, served with jeera, ugali or rice",
+     "printedPrice": 1250,
+     "variants": []
+    },
+    {
+     "id": "butter-chicken-mains",
+     "name": "Butter Chicken",
+     "description": "Combination of fragrant spices with simple ingredients like onion, butter and tomato sauce for a tasty curry,served plain rice or jeera rice",
+     "printedPrice": 1100,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "burgers",
+   "name": "Uncle B's Burgers",
+   "group": "food",
+   "items": [
+    {
+     "id": "the-boss-burger",
+     "name": "The Boss Burger",
+     "description": "Triple Beef Patties, Cheddar Cheese, Lettuce, Tomatoes, Pickles, Ketchup, Mustard, Bacon",
+     "printedPrice": 1200,
+     "variants": []
+    },
+    {
+     "id": "classic-cheese-burger",
+     "name": "Classic Cheese Burger",
+     "description": "Beef Patty, Cheddar Cheese, Lettuce, Tomatoes, Pickles, Ketchup, Mustard",
+     "printedPrice": 700,
+     "variants": []
+    },
+    {
+     "id": "bacon-cheese-burger",
+     "name": "Bacon Cheese Burger",
+     "description": "Beef Patty, Cheddar Cheese, Lettuce, Tomatoes, Pickles, Bacon, House Sauce",
+     "printedPrice": 800,
+     "variants": []
+    },
+    {
+     "id": "barbecue-bacon-cheese-burger",
+     "name": "Barbecue Bacon Cheese Burger",
+     "description": "Beef Patty, Cheddar Cheese, Lettuce, Pickles, Tomatoes, Pickles, Barbeque Sauce, House Sauce",
+     "printedPrice": 800,
+     "variants": []
+    },
+    {
+     "id": "double-cheese-burger",
+     "name": "Double Cheese Burger",
+     "description": "2 Beef Patties, Cheddar Cheese, Lettuce, Tomatoes, Pickles, Ketchup, Mustard, Cheddar Cheese,",
+     "printedPrice": 1000,
+     "variants": []
+    },
+    {
+     "id": "chicken-cheese-burger",
+     "name": "Chicken Cheese Burger",
+     "description": "Chicken Patty, Cheddar Cheese, Lettuce, Tomatoes, Pickles, House Sauce",
+     "printedPrice": 700,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "takeaways",
+   "name": "Takeaways",
+   "group": "food",
+   "items": [
+    {
+     "id": "honey-mustard-chicken-sandwich",
+     "name": "Honey Mustard Chicken Sandwich",
+     "description": "Toasted brown or white bread/ lettuce, tomatoes, onion, grilled chicken, cheese, bacon",
+     "printedPrice": 1450,
+     "variants": []
+    },
+    {
+     "id": "pasta-primo",
+     "name": "Pasta Primo",
+     "description": "Penne pasta made in creamy mushroom sauce served with garlic bread",
+     "vegetarian": true,
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "chicken-campagnola",
+     "name": "Chicken Campagnola",
+     "description": "Penne/ Spaghetti cooked in chicken scallops, baby spinach, parsley and cream served with garlic bread",
+     "printedPrice": 1150,
+     "variants": []
+    },
+    {
+     "id": "sweet-and-sour-chicken",
+     "name": "Sweet and Sour Chicken",
+     "description": "Crispy sweet and sour chicken served with noodles or pasta Sweet and sour sauce",
+     "printedPrice": 1200,
+     "variants": []
+    },
+    {
+     "id": "butter-chicken",
+     "name": "Butter Chicken",
+     "description": "Boneless chicken/ paneer cheese in creamy spicy and butter gravy served with garlic butter naan",
+     "printedPrice": 1250,
+     "variants": []
+    },
+    {
+     "id": "paneer-butter-masala",
+     "name": "Paneer Butter Masala",
+     "description": "Boneless chicken/ paneer cheese in creamy spicy and butter gravy served with garlic butter naan",
+     "printedPrice": 1150,
+     "variants": []
+    },
+    {
+     "id": "spaghetti-bolognese",
+     "name": "Spaghetti Bolognese",
+     "description": "Traditional slow cooked beef mince cooked in our home made tomato and herb sauce",
+     "printedPrice": null,
+     "variants": [
+      {
+       "label": "Single",
+       "printedPrice": 800
+      },
+      {
+       "label": "Double",
+       "printedPrice": 1600
+      }
+     ]
+    },
+    {
+     "id": "english-breakfast",
+     "name": "English Breakfast",
+     "description": "Bacon, eggs(cooked to your liking),sausages, baked beans, grilled tomato, toasted bread, jam, butter, guacamole",
+     "printedPrice": 1000,
+     "variants": []
+    },
+    {
+     "id": "prime-burger",
+     "name": "Prime Burger",
+     "description": "Prime beef, burger bun, tomatoes, lettuce, caramelised onions, pickles, burger sauce",
+     "printedPrice": 1050,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "comfort",
+   "name": "Comfort Food",
+   "group": "food",
+   "items": [
+    {
+     "id": "cajun-chicken-wrap",
+     "name": "Cajun Chicken Wrap",
+     "description": "Spicy, tender Cajun style prepared chicken blended with chopped romaine beef bacon and lightly shaved parmesan and classic caesar dressing",
+     "printedPrice": 900,
+     "variants": []
+    },
+    {
+     "id": "classic-chicken-burger",
+     "name": "Classic Chicken Burger",
+     "description": "Chefs choice grilled chicken burger topped with lettuce, cucumber and onions rings mix served with farm fresh house salad and french fries",
+     "printedPrice": 1150,
+     "variants": []
+    },
+    {
+     "id": "glazed-chicken-wings",
+     "name": "Glazed Chicken Wings",
+     "description": null,
+     "printedPrice": 800,
+     "variants": []
+    },
+    {
+     "id": "passion-chicken-wings",
+     "name": "Passion Chicken Wings",
+     "description": null,
+     "printedPrice": 850,
+     "variants": []
+    },
+    {
+     "id": "spiced-beef-skewers-5-pcs",
+     "name": "Spiced Beef Skewers (5 pcs)",
+     "description": null,
+     "printedPrice": 900,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "biting",
+   "name": "Bitings",
+   "group": "food",
+   "items": [
+    {
+     "id": "chili-beef-strips",
+     "name": "Chili Beef Strips",
+     "description": "Thin slices of prime beef marinated and grilled to perfection",
+     "printedPrice": 500,
+     "variants": []
+    },
+    {
+     "id": "teriyaki-choma-sausage",
+     "name": "Teriyaki Choma Sausage",
+     "description": "Two sliced choma sausage stir fried in garlic, onions and fresh chillies sprinkled with teriyaki sauce and garnished with fresh coriander",
+     "printedPrice": 400,
+     "variants": []
+    },
+    {
+     "id": "pork-ndani",
+     "name": "Pork Ndani",
+     "description": "Boneless pork fried in a skillet with onions, garlic, ginger, mixed herbs, ketchup plus a handful of chips",
+     "printedPrice": 650,
+     "variants": []
+    },
+    {
+     "id": "fish-fingers",
+     "name": "Fish Fingers",
+     "description": null,
+     "printedPrice": 600,
+     "variants": []
+    },
+    {
+     "id": "poussin-fish",
+     "name": "Poussin Fish",
+     "description": null,
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "chicken-nuggets",
+     "name": "Chicken Nuggets",
+     "description": null,
+     "printedPrice": 550,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "seafood",
+   "name": "Seafood",
+   "group": "food",
+   "items": [
+    {
+     "id": "whole-lake-tilapia-dry-or-wet",
+     "name": "Whole Lake Tilapia (Dry or Wet)",
+     "description": "An authentic local dish, whole fried tilapia served with ugali and our house kachumbari special(includes lime and potato salsa",
+     "printedPrice": 1150,
+     "variants": []
+    },
+    {
+     "id": "traditional-fish-and-chips",
+     "name": "Traditional Fish and Chips",
+     "description": "A hearty “kick back” dining experience of the classic “english style” fish and chips served with farm vegetables and tartar sauce",
+     "printedPrice": 1200,
+     "variants": []
+    },
+    {
+     "id": "ocean-snapper-medallion",
+     "name": "Ocean Snapper Medallion",
+     "description": "Lime and garlic marinated boneless red snapper grilled and tastefully topped with a creamy lemon butter sauce served with steamed rice or french fries or either mashed potatoes",
+     "printedPrice": 1100,
+     "variants": []
+    },
+    {
+     "id": "fish-masala",
+     "name": "Fish Masala",
+     "description": "Pan fried tilapia dressed with a traditional masala sauce served with French fries and vegetable of the day",
+     "printedPrice": 950,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "salads",
+   "name": "Salads",
+   "group": "food",
+   "items": [
+    {
+     "id": "howling-wolf-salad",
+     "name": "Howling Wolf Salad",
+     "description": "Mixed greens, cajun chicken, spring onions, tomatoes,avocado, feta cheese, honey mustard dressing",
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "chicken-caesar-salad",
+     "name": "Chicken Caesar Salad",
+     "description": "A tasty yet healthy classic salad mix. Lettuce, tomatoes, boiled eggs, croutons, grilled chicken, beef bacon, parmesan cheese tossed together with a drizzle of caesar dressing",
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "chicken-salad",
+     "name": "Chicken Salad",
+     "description": "Shredded chicken or cubes, grapes, hard boiled eggs, pickles, onions, lettuce, cucumber",
+     "printedPrice": 1050,
+     "variants": []
+    },
+    {
+     "id": "greek-salad",
+     "name": "Greek Salad",
+     "description": "Tomatoes, cucumbers, olives, feta and onions dressed with olive oil, salt, pepper and oregano",
+     "printedPrice": 800,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "soups",
+   "name": "Soups",
+   "group": "food",
+   "items": [
+    {
+     "id": "tomato-cappuccino-with-basil",
+     "name": "Tomato Cappuccino with Basil",
+     "description": "Farm fresh tomato puree that is blended with fresh basil and a touch of cream and herb croutons(croutons have gluten)",
+     "printedPrice": 600,
+     "variants": []
+    },
+    {
+     "id": "chicken-mushroom-soup",
+     "name": "Chicken Mushroom Soup",
+     "description": "Creamy seasoned hot chicken and mushroom soup with a hint of herb flavouring for an appetising nutritious delight",
+     "printedPrice": 650,
+     "variants": []
+    },
+    {
+     "id": "butter-nut-soup",
+     "name": "Butter Nut Soup",
+     "description": "Creamy butter nut soup served with garlic/bread/spicy garlic bread",
+     "printedPrice": 550,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "sides",
+   "name": "Chips & Sides",
+   "group": "food",
+   "items": [
+    {
+     "id": "crunchy-slim-fries",
+     "name": "Crunchy Slim Fries",
+     "description": null,
+     "printedPrice": 300,
+     "variants": []
+    },
+    {
+     "id": "poussin-chips",
+     "name": "Poussin Chips",
+     "description": null,
+     "printedPrice": 350,
+     "variants": []
+    },
+    {
+     "id": "masala-chips",
+     "name": "Masala Chips",
+     "description": null,
+     "printedPrice": 350,
+     "variants": []
+    },
+    {
+     "id": "pepper-chips",
+     "name": "Pepper Chips",
+     "description": null,
+     "printedPrice": 350,
+     "variants": []
+    },
+    {
+     "id": "garlic-chips",
+     "name": "Garlic Chips",
+     "description": null,
+     "printedPrice": 400,
+     "variants": []
+    },
+    {
+     "id": "potato-wedges",
+     "name": "Potato Wedges",
+     "description": null,
+     "printedPrice": 300,
+     "variants": []
+    },
+    {
+     "id": "roast-potatoes",
+     "name": "Roast Potatoes",
+     "description": null,
+     "printedPrice": 300,
+     "variants": []
+    },
+    {
+     "id": "mashed-potatoes",
+     "name": "Mashed Potatoes",
+     "description": null,
+     "printedPrice": 300,
+     "variants": []
+    },
+    {
+     "id": "saute-potatoes",
+     "name": "Saute Potatoes",
+     "description": null,
+     "printedPrice": 300,
+     "variants": []
+    },
+    {
+     "id": "maru-bhajia",
+     "name": "Maru Bhajia",
+     "description": null,
+     "printedPrice": 400,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "juices",
+   "name": "Fresh Juices",
+   "group": "drinks",
+   "items": [
+    {
+     "id": "cleansing-green-elixir-with-sugarcane",
+     "name": "Cleansing Green Elixir with Sugarcane",
+     "description": "Kale,spinach, Sugarcane,apple Lemon",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "avocado-green-goddess",
+     "name": "Avocado Green Goddess",
+     "description": "Avocado,spinach, Kale, Apple",
+     "printedPrice": 650,
+     "variants": []
+    },
+    {
+     "id": "pineapple-mint",
+     "name": "Pineapple Mint",
+     "description": "Pineapple,mint Leaves,lemon",
+     "printedPrice": 450,
+     "variants": []
+    },
+    {
+     "id": "pain-go-away",
+     "name": "Pain Go Away",
+     "description": "Pineapple, Carrot, Turmeric, Red Pepper(Optional)",
+     "printedPrice": 450,
+     "variants": []
+    },
+    {
+     "id": "tropic-citrus-burst",
+     "name": "Tropic Citrus Burst",
+     "description": "Pineapple,orange,mango,lime",
+     "printedPrice": 500,
+     "variants": []
+    },
+    {
+     "id": "lemon-ginger-zinger",
+     "name": "Lemon Ginger Zinger",
+     "description": "Lemon,green Apple,carrots, Peeled, Ginger",
+     "printedPrice": 350,
+     "variants": []
+    },
+    {
+     "id": "sugarcane-citrus-cooler",
+     "name": "Sugarcane Citrus Cooler",
+     "description": "Sugarcane,Orange,lemon,lime",
+     "printedPrice": 500,
+     "variants": []
+    },
+    {
+     "id": "thorn-melon-delight",
+     "name": "Thorn Melon Delight",
+     "description": "Thorn Melon,pineapple, Lime",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "passion-fruit-paradise",
+     "name": "Passion Fruit Paradise",
+     "description": "Passion Fruit, Mango,pineapple,",
+     "printedPrice": 600,
+     "variants": []
+    },
+    {
+     "id": "mango-tango",
+     "name": "Mango Tango",
+     "description": "Mango,banana,pineapple, coconut Water",
+     "printedPrice": 450,
+     "variants": []
+    },
+    {
+     "id": "awesome-immunity",
+     "name": "Awesome Immunity",
+     "description": "Beetroot, Carrots, Spinach, Ginger, Orange/Lime",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "detoxifying-green-juice",
+     "name": "Detoxifying Green Juice",
+     "description": "Spinach, Kale, Cucumber, Celery, Lemon",
+     "printedPrice": 450,
+     "variants": []
+    },
+    {
+     "id": "hydrating-watermelon-refresher",
+     "name": "Hydrating Watermelon Refresher",
+     "description": "Watermelon, Cucumber, Mint",
+     "printedPrice": 400,
+     "variants": []
+    },
+    {
+     "id": "orange-juice",
+     "name": "Orange Juice",
+     "description": "Peeled Oranges, Lemon/Lime",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "green-lemonade",
+     "name": "Green Lemonade",
+     "description": "Apple, Cucumber, Kale, Spinach, Lemon",
+     "printedPrice": 450,
+     "variants": []
+    },
+    {
+     "id": "weight-loss",
+     "name": "Weight Loss",
+     "description": "Cucumber, Celery, Pineapple, Basil, Kiwi",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "refreshing-palm-fruit-punch",
+     "name": "Refreshing Palm Fruit Punch",
+     "description": "Palm Fruit, Pineapple, Orange, Lime",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "baobab-berry-blast",
+     "name": "Baobab Berry Blast",
+     "description": "Baobab Powder, Mixed Berries, Banana, Apple, Lime",
+     "printedPrice": 660,
+     "variants": []
+    },
+    {
+     "id": "stress-solution",
+     "name": "Stress Solution",
+     "description": "Cucumber, Celery, Pineapple, Basil, Kiwi",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "berry-antioxidant-blast",
+     "name": "Berry Antioxidant Blast",
+     "description": "Blueberries, Strawberries, Raspberries, Blackberries, Orange",
+     "printedPrice": 650,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "smoothies",
+   "name": "Smoothies & Shakes",
+   "group": "drinks",
+   "items": [
+    {
+     "id": "banana-almond-butter-milkshake",
+     "name": "Banana Almond Butter Milkshake",
+     "description": "Banana Almond Butter Almond Milk, Honey",
+     "printedPrice": 600,
+     "variants": []
+    },
+    {
+     "id": "berry-oatmeal-milkshake",
+     "name": "Berry Oatmeal Milkshake",
+     "description": "Mixed Berries, Rolled Oats Greek Yoghurt, Almond Milk Honey",
+     "printedPrice": 650,
+     "variants": []
+    },
+    {
+     "id": "peanut-butter-banana-oatmeal-milkshake",
+     "name": "Peanut Butter Banana Oatmeal Milkshake",
+     "description": null,
+     "printedPrice": 650,
+     "variants": []
+    },
+    {
+     "id": "green-kale-pineapple-milkshake",
+     "name": "Green Kale Pineapple Milkshake",
+     "description": "Kale, Pineapple, Banana Coconut Water, Honey",
+     "printedPrice": 550,
+     "variants": []
+    },
+    {
+     "id": "avocado-spinach-milkshake",
+     "name": "Avocado Spinach Milkshake",
+     "description": "Avocado,spinach, Banana Almond Milk",
+     "printedPrice": 650,
+     "variants": []
+    }
+   ]
+  },
+  {
+   "id": "hot-drinks",
+   "name": "Hot Drinks",
+   "group": "drinks",
+   "items": [
+    {
+     "id": "herbal-tea",
+     "name": "Herbal Tea",
+     "description": null,
+     "printedPrice": 400,
+     "variants": []
+    },
+    {
+     "id": "hibiscus-tea",
+     "name": "Hibiscus Tea",
+     "description": null,
+     "printedPrice": 400,
+     "variants": []
+    },
+    {
+     "id": "purple-tea-with-lemon",
+     "name": "Purple Tea with Lemon",
+     "description": null,
+     "printedPrice": 400,
+     "variants": []
+    },
+    {
+     "id": "hot-lemon-water",
+     "name": "Hot Lemon Water",
+     "description": null,
+     "printedPrice": 400,
+     "variants": []
+    }
+   ]
+  }
+ ]
+}
