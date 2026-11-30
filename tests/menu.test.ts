@@ -57,3 +57,34 @@ describe('without a till (demo)', () => {
     expect(demo.tabs.find((t) => t.id === 'takeaways')!.items.find((i) => i.id === 'english-breakfast')!.prices[0].price).toBe(1000);
   });
 });
+
+describe('photos', () => {
+  it('Triple Two’s own burger photos are used as printed, whole and uncut in the list', () => {
+    const boss = item('burgers', 'the-boss-burger');
+    expect(boss.image).toBe('/tt/menu/item-the-boss-burger-192.webp');
+    expect(boss.imageLarge).toBe('/tt/menu/item-the-boss-burger-orig.webp');
+    expect(boss.imageOwn).toBe(true);
+    expect(boss.stage).toEqual({ kind: 'cut', src: '/tt/menu/item-the-boss-burger-cut.webp' });
+  });
+  it('bar rows get their brand photo from the till name', () => {
+    const captain = tab('liqueurs').items.find((i) => i.name === 'Captain Gold')!;
+    expect(captain.image).toContain('bar-captain-gold');
+    const tusker = tab('beer').items.find((i) => i.name === 'Tusker Lite')!;
+    expect(tusker.image).toContain('bar-tusker'); // Lite has no photo of its own: the Tusker one
+  });
+  it('cocktail photos only in cocktail tabs (Jaggerbomb is a cocktail, Jaggermeister a bottle)', () => {
+    expect(tab('shooters').items.find((i) => i.name === 'Jaggerbomb')!.image).toContain('bar-c-jagerbomb');
+    expect(tab('liqueurs').items.find((i) => i.name === 'Jaggermeister')!.image).toContain('bar-jagermeister');
+  });
+  it('a row with no photo of its own shows its category photo, marked as such', () => {
+    const wine = tab('wine').items[0];
+    expect(wine.imageGeneric).toBe(true);
+    expect(wine.image).toContain('cat-wine');
+  });
+  it('every photo file the menu points at exists', async () => {
+    const { existsSync } = await import('node:fs');
+    const all = menu.tabs.flatMap((t) => t.items.flatMap((i) => [i.image, i.imageLarge, i.stage?.src])).filter(Boolean) as string[];
+    const missing = [...new Set(all)].filter((src) => src.startsWith('/') && !existsSync(`public${src}`));
+    expect(missing).toEqual([]);
+  });
+});

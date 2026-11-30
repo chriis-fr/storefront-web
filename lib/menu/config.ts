@@ -55,6 +55,12 @@ export const POS_TABS: BarTab[] = [
  */
 export const HIDE_FROM_MENU: RegExp[] = [/\broom\b/i, /corkage|cockage|corckage/i, /\bdisc(ount)?\b\.?/i, /refundable/i, /breakage/i, /\bfee\b/i, /\bvape\b/i];
 
+/**
+ * Food the till files under a drinks category ("Chicken Curry" under GIN, "Fish Fillet"
+ * under WINES…). Kept out of the bar tabs; fix the category in the POS and remove it here.
+ */
+export const MISFILED = ['chicken curry', 'fish fillet', 'pilau', 'sauce plate', 'additional honey'];
+
 export const GROUP_LABEL: Record<MenuGroup, string> = { food: 'Food', drinks: 'Juices & Coffee', bar: 'Bar' };
 
 /**

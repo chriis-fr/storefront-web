@@ -61,7 +61,6 @@ export function MenuRow({ item }: { item: MenuItem }) {
   const grid = weightGrid(item.prices);
   return (
     <li className="tt-dish" id={item.id}>
-      {item.image && <img className="tt-dish__img" src={item.image} alt="" loading="lazy" width={72} height={72} />}
       <div className="tt-dish__body">
         <h3 className="tt-dish__name">
           {item.name}
@@ -75,8 +74,64 @@ export function MenuRow({ item }: { item: MenuItem }) {
           </div>
         )}
       </div>
+      {item.image && <DishPhoto item={item} />}
     </li>
   );
+}
+
+/** The dish's photo; tap it for a large view (the large file only loads when opened). */
+function DishPhoto({ item }: { item: MenuItem }) {
+  const pid = `ph-${item.id}`;
+  const stage = item.stage ?? { kind: 'card' as const, src: item.imageLarge ?? item.image! };
+  const first = item.prices.find((p) => p.price != null && !p.soldOut);
+  return (
+    <>
+      <button type="button" className={`tt-dish__photo${item.imageGeneric ? ' is-generic' : ''}${item.imageOwn ? ' is-own' : ''}`} popoverTarget={pid} aria-label={`View ${item.name} in 3D`}>
+        <img src={item.image!} alt="" loading="lazy" decoding="async" width={96} height={96} />
+        <span className="tt-dish__3d" aria-hidden>3D</span>
+      </button>
+      {/* The 3D stage: nothing in here loads until it is opened. */}
+      <div popover="auto" id={pid} className={`tt-stage is-${stage.kind}`} style={{ ['--obj' as string]: `url(${stage.src})` }}>
+        <button type="button" popoverTarget={pid} popoverTargetAction="hide" className="tt-stage__close" aria-label="Close"><X size={18} /></button>
+        <div className="tt-stage__view">
+          <div className="tt-stage__scene">
+            <div className="tt-stage__far" aria-hidden />
+            <div className="tt-stage__floor" aria-hidden />
+            <div className="tt-stage__shadow" aria-hidden />
+            <div className="tt-stage__obj">
+              <img src={stage.src} alt={item.name} loading="lazy" decoding="async" draggable={false} />
+              <span className="tt-stage__shine" aria-hidden />
+            </div>
+            <div className="tt-stage__near" aria-hidden />
+          </div>
+        </div>
+        <div className="tt-stage__info">
+          <h3>{item.name}</h3>
+          {first && <span className="tt-price__pill">{first.label ? `${first.label} · ` : ''}{ksh(first.price!)}</span>}
+          <p>{item.imageGeneric ? 'Photo shows the category, not this exact item.' : 'Drag or tilt your phone to turn it.'}</p>
+        </div>
+      </div>
+    </>
+  );
+}
+
+/**
+ * Drives every 3D stage on the page: the open stage follows the finger (or the phone's tilt),
+ * moving its layers and light; with no input it sways by itself (CSS). About 1 KB, no library.
+ */
+export function StageScript() {
+  const code = `(function(){var a=null,asked=0;
+function set(x,y){if(!a)return;x=Math.max(-1,Math.min(1,x));y=Math.max(-1,Math.min(1,y));var s=a.style;
+s.setProperty('--ry',(x*26).toFixed(1)+'deg');s.setProperty('--rx',(-y*16).toFixed(1)+'deg');
+s.setProperty('--lx',(50+x*45).toFixed(0)+'%');s.setProperty('--ly',(35+y*40).toFixed(0)+'%');a.setAttribute('data-live','')}
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.tt-dish__photo');
+if(b&&!asked&&window.DeviceOrientationEvent&&DeviceOrientationEvent.requestPermission){asked=1;DeviceOrientationEvent.requestPermission().catch(function(){})}},true);
+document.addEventListener('toggle',function(e){var t=e.target;if(!t.classList||!t.classList.contains('tt-stage'))return;
+if(e.newState==='open'){a=t;t.removeAttribute('data-live')}else if(a===t)a=null},true);
+document.addEventListener('pointermove',function(e){if(!a)return;var r=a.querySelector('.tt-stage__view').getBoundingClientRect();
+if(e.pointerType==='mouse'&&(e.clientY<r.top||e.clientY>r.bottom))return;set((e.clientX-r.left)/r.width*2-1,(e.clientY-r.top)/r.height*2-1)},{passive:true});
+window.addEventListener('deviceorientation',function(e){if(a&&e.gamma!=null)set(e.gamma/25,(e.beta-50)/25)});})()`;
+  return <script dangerouslySetInnerHTML={{ __html: code }} />;
 }
 
 export function SpecialCard({ s, compact = false }: { s: Special & { today?: boolean }; compact?: boolean }) {

@@ -3,7 +3,8 @@
 
 import printed from './printed.json';
 import links from './links.json';
-import { GROUP_LABEL, HIDE_FROM_MENU, POS_TABS, PRINTED_TABS, UNMATCHED_PRICE, type MenuGroup } from './config';
+import photos from './photos.json';
+import { GROUP_LABEL, HIDE_FROM_MENU, MISFILED, POS_TABS, PRINTED_TABS, UNMATCHED_PRICE, type MenuGroup } from './config';
 import { bestMatch, displayName, splitSize, type BoardItem } from './match';
 
 export type MenuPrice = {
@@ -20,7 +21,15 @@ export type MenuItem = {
   description: string | null;
   vegetarian?: boolean;
   prices: MenuPrice[];
+  /** Square photo, small (about 96 px on screen) and large (tap to enlarge). */
   image?: string | null;
+  imageLarge?: string | null;
+  /** The photo stands for the category, not this exact item. */
+  imageGeneric?: boolean;
+  /** Triple Two's own photo, exactly as printed: shown whole, never cropped. */
+  imageOwn?: boolean;
+  /** What the 3D view shows: a cut-out standing on the pedestal, or the photo as a floating card. */
+  stage?: { kind: 'cut' | 'card'; src: string } | null;
   /** Till id when the same item can be ordered on the online shop. */
   orderId?: string;
 };
@@ -87,7 +96,7 @@ export function buildMenu(board: BoardItem[] | null): Menu {
         description: item.description,
         vegetarian: item.vegetarian,
         prices,
-        image: first?.imageUrl ?? null,
+        ...photoFor(tab.id, first?.imageUrl, (photos.items as Photos)[item.id]),
         orderId: first?.online ? first.id : undefined,
       };
     });
@@ -99,12 +108,12 @@ export function buildMenu(board: BoardItem[] | null): Menu {
     for (const tab of tabs) {
       const from = PRINTED_TABS[tab.id]?.extraFrom;
       if (!from) continue;
-      const extra = tillTab(till.filter((b) => !used.has(b.id) && inCats(b, from)), `${tab.id}-`);
+      const extra = tillTab(till.filter((b) => !used.has(b.id) && inCats(b, from)), `${tab.id}-`, tab.id);
       tab.items.push(...extra);
       extra.forEach((e) => e.prices.forEach((p) => p.posId && used.add(p.posId)));
     }
     for (const t of POS_TABS) {
-      const items = tillTab(till.filter((b) => !used.has(b.id) && inCats(b, t.from)), '');
+      const items = tillTab(till.filter((b) => !used.has(b.id) && inCats(b, t.from) && !isMisfiled(b)), '', t.id);
       if (items.length) tabs.push({ id: t.id, name: t.name, group: t.group, blurb: t.blurb, items });
     }
   }
@@ -122,7 +131,7 @@ function inCats(b: BoardItem, cats: string[]) {
 }
 
 /** One row per drink: "CAPTAIN GOLD TOTS" + "CAPTAIN GOLD 750ML" → Captain Gold · Tot 300 · 750 ml 3000. */
-function tillTab(items: BoardItem[], idPrefix: string): MenuItem[] {
+function tillTab(items: BoardItem[], idPrefix: string, tabId: string): MenuItem[] {
   const rows = new Map<string, { name: string; description: string | null; image: string | null; prices: Array<MenuPrice & { order: number }>; online?: string }>();
   for (const b of items) {
     if (!(b.price > 0)) continue; // open-price buttons ("JUICE BAR 0") are not menu items
@@ -142,10 +151,37 @@ function tillTab(items: BoardItem[], idPrefix: string): MenuItem[] {
         name: r.name,
         description: r.description,
         prices,
-        image: r.image,
+        ...photoFor(tabId, r.image, brandPhoto(r.name, tabId)),
         orderId: prices.length === 1 ? r.online : undefined,
       };
     })
     .filter((r) => r.prices.some((p) => !p.soldOut))
     .sort((a, b) => a.name.localeCompare(b.name));
+}
+
+// ─── Photos ───────────────────────────────────────────────────────────────────
+
+type Photo = { s: string; l: string; stage?: { kind: 'cut' | 'card'; src: string }; own?: boolean };
+type Photos = Record<string, Photo>;
+const BRANDS = (photos.brands as Array<{ key: string; match: string; cocktail: boolean }>).map((b) => ({ ...b, re: new RegExp(b.match, 'i') }));
+
+/** The till's own photo first, then the item's photo, then the category's. */
+function photoFor(tabId: string, tillImage: string | null | undefined, own: Photo | undefined): Pick<MenuItem, 'image' | 'imageLarge' | 'imageGeneric' | 'imageOwn' | 'stage'> {
+  if (tillImage) return { image: tillImage, imageLarge: tillImage, stage: { kind: 'card', src: tillImage } };
+  if (own) return { image: own.s, imageLarge: own.l, imageOwn: own.own, stage: own.stage ?? { kind: 'card', src: own.l } };
+  const cat = (photos.cats as Photos)[tabId];
+  return cat ? { image: cat.s, imageLarge: cat.l, imageGeneric: true, imageOwn: cat.own, stage: cat.stage ?? { kind: 'card', src: cat.l } } : { image: null };
+}
+
+/** Bottle or cocktail photo for a bar row, by its till name (cocktail photos only in cocktail tabs). */
+function brandPhoto(name: string, tabId: string): Photo | undefined {
+  const cocktailTab = tabId === 'cocktails' || tabId === 'shooters';
+  const order = cocktailTab ? [...BRANDS.filter((b) => b.cocktail), ...BRANDS.filter((b) => !b.cocktail)] : BRANDS.filter((b) => !b.cocktail);
+  const hit = order.find((b) => b.re.test(name));
+  return hit ? (photos.bar as Photos)[hit.key] : undefined;
+}
+
+function isMisfiled(b: BoardItem) {
+  const n = b.name.trim().toLowerCase();
+  return MISFILED.some((m) => n === m || n.startsWith(`${m} `));
 }

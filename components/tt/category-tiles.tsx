@@ -8,6 +8,9 @@ import {
 } from 'lucide-react';
 import type { MenuTab } from '@/lib/menu/build';
 import { lookFor, type IconName } from '@/lib/menu/look';
+import photos from '@/lib/menu/photos.json';
+
+const CAT_PHOTOS = photos.cats as Record<string, { s: string; l: string }>;
 
 const ICONS: Record<IconName, typeof Flame> = {
   flame: Flame, utensils: UtensilsCrossed, sandwich: Sandwich, bag: ShoppingBag, drumstick: Drumstick, beef: Beef,
@@ -27,7 +30,7 @@ export function CategoryTile({ tab, href, count = true }: { tab: TileTab; href?:
   const Icon = ICONS[look.icon];
   return (
     <Link href={href ?? `/menu/${tab.id}`} className="tt-tile" style={{ ['--tint' as string]: look.tint }}>
-      {look.photo && <img className="tt-tile__photo" src={look.photo} alt="" loading="lazy" />}
+      {(CAT_PHOTOS[tab.id]?.s ?? look.photo) && <img className="tt-tile__photo" src={CAT_PHOTOS[tab.id]?.s ?? look.photo} alt="" loading="lazy" decoding="async" />}
       <Icon className="tt-tile__icon" size={64} strokeWidth={1.4} aria-hidden />
       <span className="tt-tile__body">
         <strong>{tab.name}</strong>

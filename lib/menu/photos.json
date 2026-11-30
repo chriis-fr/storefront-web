@@ -1,0 +1,4179 @@
+{
+ "items": {
+  "chicken-kienyeji": {
+   "s": "/tt/menu/item-chicken-kienyeji-192.webp",
+   "l": "/tt/menu/item-chicken-kienyeji-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-chicken-kienyeji-640.webp"
+   }
+  },
+  "pork": {
+   "s": "/tt/menu/item-pork-192.webp",
+   "l": "/tt/menu/item-pork-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-pork-640.webp"
+   }
+  },
+  "thai-chicken-wrap": {
+   "s": "/tt/menu/item-thai-chicken-wrap-192.webp",
+   "l": "/tt/menu/item-thai-chicken-wrap-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-thai-chicken-wrap-640.webp"
+   }
+  },
+  "zanzibari-coconut-curry-fish-or-chicken": {
+   "s": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-192.webp",
+   "l": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-640.webp"
+   }
+  },
+  "masala-chicken": {
+   "s": "/tt/menu/item-masala-chicken-192.webp",
+   "l": "/tt/menu/item-masala-chicken-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-masala-chicken-640.webp"
+   }
+  },
+  "pepper-steak": {
+   "s": "/tt/menu/item-pepper-steak-192.webp",
+   "l": "/tt/menu/item-pepper-steak-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-pepper-steak-640.webp"
+   }
+  },
+  "butter-chicken-mains": {
+   "s": "/tt/menu/item-butter-chicken-mains-192.webp",
+   "l": "/tt/menu/item-butter-chicken-mains-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-butter-chicken-mains-640.webp"
+   }
+  },
+  "honey-mustard-chicken-sandwich": {
+   "s": "/tt/menu/item-honey-mustard-chicken-sandwich-192.webp",
+   "l": "/tt/menu/item-honey-mustard-chicken-sandwich-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-honey-mustard-chicken-sandwich-640.webp"
+   }
+  },
+  "pasta-primo": {
+   "s": "/tt/menu/item-pasta-primo-192.webp",
+   "l": "/tt/menu/item-pasta-primo-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-pasta-primo-640.webp"
+   }
+  },
+  "chicken-campagnola": {
+   "s": "/tt/menu/item-chicken-campagnola-192.webp",
+   "l": "/tt/menu/item-chicken-campagnola-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-chicken-campagnola-640.webp"
+   }
+  },
+  "sweet-and-sour-chicken": {
+   "s": "/tt/menu/item-sweet-and-sour-chicken-192.webp",
+   "l": "/tt/menu/item-sweet-and-sour-chicken-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-sweet-and-sour-chicken-640.webp"
+   }
+  },
+  "butter-chicken": {
+   "s": "/tt/menu/item-butter-chicken-192.webp",
+   "l": "/tt/menu/item-butter-chicken-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-butter-chicken-640.webp"
+   }
+  },
+  "paneer-butter-masala": {
+   "s": "/tt/menu/item-paneer-butter-masala-192.webp",
+   "l": "/tt/menu/item-paneer-butter-masala-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-paneer-butter-masala-640.webp"
+   }
+  },
+  "spaghetti-bolognese": {
+   "s": "/tt/menu/item-spaghetti-bolognese-192.webp",
+   "l": "/tt/menu/item-spaghetti-bolognese-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-spaghetti-bolognese-640.webp"
+   }
+  },
+  "english-breakfast": {
+   "s": "/tt/menu/item-english-breakfast-192.webp",
+   "l": "/tt/menu/item-english-breakfast-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-english-breakfast-640.webp"
+   }
+  },
+  "prime-burger": {
+   "s": "/tt/menu/item-prime-burger-192.webp",
+   "l": "/tt/menu/item-prime-burger-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-prime-burger-640.webp"
+   }
+  },
+  "cajun-chicken-wrap": {
+   "s": "/tt/menu/item-cajun-chicken-wrap-192.webp",
+   "l": "/tt/menu/item-cajun-chicken-wrap-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-cajun-chicken-wrap-640.webp"
+   }
+  },
+  "classic-chicken-burger": {
+   "s": "/tt/menu/item-classic-chicken-burger-192.webp",
+   "l": "/tt/menu/item-classic-chicken-burger-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-classic-chicken-burger-640.webp"
+   }
+  },
+  "glazed-chicken-wings": {
+   "s": "/tt/menu/item-glazed-chicken-wings-192.webp",
+   "l": "/tt/menu/item-glazed-chicken-wings-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-glazed-chicken-wings-640.webp"
+   }
+  },
+  "passion-chicken-wings": {
+   "s": "/tt/menu/item-passion-chicken-wings-192.webp",
+   "l": "/tt/menu/item-passion-chicken-wings-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-passion-chicken-wings-640.webp"
+   }
+  },
+  "spiced-beef-skewers-5-pcs": {
+   "s": "/tt/menu/item-spiced-beef-skewers-5-pcs-192.webp",
+   "l": "/tt/menu/item-spiced-beef-skewers-5-pcs-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-spiced-beef-skewers-5-pcs-640.webp"
+   }
+  },
+  "chili-beef-strips": {
+   "s": "/tt/menu/item-chili-beef-strips-192.webp",
+   "l": "/tt/menu/item-chili-beef-strips-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-chili-beef-strips-640.webp"
+   }
+  },
+  "teriyaki-choma-sausage": {
+   "s": "/tt/menu/item-teriyaki-choma-sausage-192.webp",
+   "l": "/tt/menu/item-teriyaki-choma-sausage-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-teriyaki-choma-sausage-640.webp"
+   }
+  },
+  "pork-ndani": {
+   "s": "/tt/menu/item-pork-ndani-192.webp",
+   "l": "/tt/menu/item-pork-ndani-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-pork-ndani-640.webp"
+   }
+  },
+  "fish-fingers": {
+   "s": "/tt/menu/item-fish-fingers-192.webp",
+   "l": "/tt/menu/item-fish-fingers-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-fish-fingers-640.webp"
+   }
+  },
+  "poussin-fish": {
+   "s": "/tt/menu/item-poussin-fish-192.webp",
+   "l": "/tt/menu/item-poussin-fish-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-poussin-fish-640.webp"
+   }
+  },
+  "chicken-nuggets": {
+   "s": "/tt/menu/item-chicken-nuggets-192.webp",
+   "l": "/tt/menu/item-chicken-nuggets-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-chicken-nuggets-640.webp"
+   }
+  },
+  "whole-lake-tilapia-dry-or-wet": {
+   "s": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-192.webp",
+   "l": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-640.webp"
+   }
+  },
+  "traditional-fish-and-chips": {
+   "s": "/tt/menu/item-traditional-fish-and-chips-192.webp",
+   "l": "/tt/menu/item-traditional-fish-and-chips-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-traditional-fish-and-chips-640.webp"
+   }
+  },
+  "ocean-snapper-medallion": {
+   "s": "/tt/menu/item-ocean-snapper-medallion-192.webp",
+   "l": "/tt/menu/item-ocean-snapper-medallion-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-ocean-snapper-medallion-640.webp"
+   }
+  },
+  "fish-masala": {
+   "s": "/tt/menu/item-fish-masala-192.webp",
+   "l": "/tt/menu/item-fish-masala-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-fish-masala-640.webp"
+   }
+  },
+  "howling-wolf-salad": {
+   "s": "/tt/menu/item-howling-wolf-salad-192.webp",
+   "l": "/tt/menu/item-howling-wolf-salad-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-howling-wolf-salad-640.webp"
+   }
+  },
+  "chicken-caesar-salad": {
+   "s": "/tt/menu/item-chicken-caesar-salad-192.webp",
+   "l": "/tt/menu/item-chicken-caesar-salad-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-chicken-caesar-salad-640.webp"
+   }
+  },
+  "chicken-salad": {
+   "s": "/tt/menu/item-chicken-salad-192.webp",
+   "l": "/tt/menu/item-chicken-salad-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-chicken-salad-640.webp"
+   }
+  },
+  "greek-salad": {
+   "s": "/tt/menu/item-greek-salad-192.webp",
+   "l": "/tt/menu/item-greek-salad-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-greek-salad-640.webp"
+   }
+  },
+  "tomato-cappuccino-with-basil": {
+   "s": "/tt/menu/item-tomato-cappuccino-with-basil-192.webp",
+   "l": "/tt/menu/item-tomato-cappuccino-with-basil-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-tomato-cappuccino-with-basil-640.webp"
+   }
+  },
+  "chicken-mushroom-soup": {
+   "s": "/tt/menu/item-chicken-mushroom-soup-192.webp",
+   "l": "/tt/menu/item-chicken-mushroom-soup-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-chicken-mushroom-soup-640.webp"
+   }
+  },
+  "butter-nut-soup": {
+   "s": "/tt/menu/item-butter-nut-soup-192.webp",
+   "l": "/tt/menu/item-butter-nut-soup-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-butter-nut-soup-640.webp"
+   }
+  },
+  "crunchy-slim-fries": {
+   "s": "/tt/menu/item-crunchy-slim-fries-192.webp",
+   "l": "/tt/menu/item-crunchy-slim-fries-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-crunchy-slim-fries-640.webp"
+   }
+  },
+  "poussin-chips": {
+   "s": "/tt/menu/item-poussin-chips-192.webp",
+   "l": "/tt/menu/item-poussin-chips-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-poussin-chips-640.webp"
+   }
+  },
+  "potato-wedges": {
+   "s": "/tt/menu/item-potato-wedges-192.webp",
+   "l": "/tt/menu/item-potato-wedges-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-potato-wedges-640.webp"
+   }
+  },
+  "roast-potatoes": {
+   "s": "/tt/menu/item-roast-potatoes-192.webp",
+   "l": "/tt/menu/item-roast-potatoes-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-roast-potatoes-640.webp"
+   }
+  },
+  "mashed-potatoes": {
+   "s": "/tt/menu/item-mashed-potatoes-192.webp",
+   "l": "/tt/menu/item-mashed-potatoes-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-mashed-potatoes-640.webp"
+   }
+  },
+  "saute-potatoes": {
+   "s": "/tt/menu/item-saute-potatoes-192.webp",
+   "l": "/tt/menu/item-saute-potatoes-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-saute-potatoes-640.webp"
+   }
+  },
+  "maru-bhajia": {
+   "s": "/tt/menu/item-maru-bhajia-192.webp",
+   "l": "/tt/menu/item-maru-bhajia-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-maru-bhajia-640.webp"
+   }
+  },
+  "cleansing-green-elixir-with-sugarcane": {
+   "s": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-192.webp",
+   "l": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-640.webp"
+   }
+  },
+  "avocado-green-goddess": {
+   "s": "/tt/menu/item-avocado-green-goddess-192.webp",
+   "l": "/tt/menu/item-avocado-green-goddess-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-avocado-green-goddess-640.webp"
+   }
+  },
+  "pineapple-mint": {
+   "s": "/tt/menu/item-pineapple-mint-192.webp",
+   "l": "/tt/menu/item-pineapple-mint-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-pineapple-mint-640.webp"
+   }
+  },
+  "pain-go-away": {
+   "s": "/tt/menu/item-pain-go-away-192.webp",
+   "l": "/tt/menu/item-pain-go-away-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-pain-go-away-640.webp"
+   }
+  },
+  "tropic-citrus-burst": {
+   "s": "/tt/menu/item-tropic-citrus-burst-192.webp",
+   "l": "/tt/menu/item-tropic-citrus-burst-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-tropic-citrus-burst-640.webp"
+   }
+  },
+  "lemon-ginger-zinger": {
+   "s": "/tt/menu/item-lemon-ginger-zinger-192.webp",
+   "l": "/tt/menu/item-lemon-ginger-zinger-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-lemon-ginger-zinger-640.webp"
+   }
+  },
+  "sugarcane-citrus-cooler": {
+   "s": "/tt/menu/item-sugarcane-citrus-cooler-192.webp",
+   "l": "/tt/menu/item-sugarcane-citrus-cooler-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-sugarcane-citrus-cooler-640.webp"
+   }
+  },
+  "thorn-melon-delight": {
+   "s": "/tt/menu/item-thorn-melon-delight-192.webp",
+   "l": "/tt/menu/item-thorn-melon-delight-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-thorn-melon-delight-640.webp"
+   }
+  },
+  "passion-fruit-paradise": {
+   "s": "/tt/menu/item-passion-fruit-paradise-192.webp",
+   "l": "/tt/menu/item-passion-fruit-paradise-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-passion-fruit-paradise-640.webp"
+   }
+  },
+  "mango-tango": {
+   "s": "/tt/menu/item-mango-tango-192.webp",
+   "l": "/tt/menu/item-mango-tango-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-mango-tango-640.webp"
+   }
+  },
+  "awesome-immunity": {
+   "s": "/tt/menu/item-awesome-immunity-192.webp",
+   "l": "/tt/menu/item-awesome-immunity-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-awesome-immunity-640.webp"
+   }
+  },
+  "detoxifying-green-juice": {
+   "s": "/tt/menu/item-detoxifying-green-juice-192.webp",
+   "l": "/tt/menu/item-detoxifying-green-juice-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-detoxifying-green-juice-640.webp"
+   }
+  },
+  "hydrating-watermelon-refresher": {
+   "s": "/tt/menu/item-hydrating-watermelon-refresher-192.webp",
+   "l": "/tt/menu/item-hydrating-watermelon-refresher-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-hydrating-watermelon-refresher-640.webp"
+   }
+  },
+  "green-lemonade": {
+   "s": "/tt/menu/item-green-lemonade-192.webp",
+   "l": "/tt/menu/item-green-lemonade-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-green-lemonade-640.webp"
+   }
+  },
+  "weight-loss": {
+   "s": "/tt/menu/item-weight-loss-192.webp",
+   "l": "/tt/menu/item-weight-loss-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-weight-loss-640.webp"
+   }
+  },
+  "baobab-berry-blast": {
+   "s": "/tt/menu/item-baobab-berry-blast-192.webp",
+   "l": "/tt/menu/item-baobab-berry-blast-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-baobab-berry-blast-640.webp"
+   }
+  },
+  "stress-solution": {
+   "s": "/tt/menu/item-stress-solution-192.webp",
+   "l": "/tt/menu/item-stress-solution-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-stress-solution-640.webp"
+   }
+  },
+  "berry-antioxidant-blast": {
+   "s": "/tt/menu/item-berry-antioxidant-blast-192.webp",
+   "l": "/tt/menu/item-berry-antioxidant-blast-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-berry-antioxidant-blast-640.webp"
+   }
+  },
+  "banana-almond-butter-milkshake": {
+   "s": "/tt/menu/item-banana-almond-butter-milkshake-192.webp",
+   "l": "/tt/menu/item-banana-almond-butter-milkshake-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-banana-almond-butter-milkshake-640.webp"
+   }
+  },
+  "berry-oatmeal-milkshake": {
+   "s": "/tt/menu/item-berry-oatmeal-milkshake-192.webp",
+   "l": "/tt/menu/item-berry-oatmeal-milkshake-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-berry-oatmeal-milkshake-640.webp"
+   }
+  },
+  "peanut-butter-banana-oatmeal-milkshake": {
+   "s": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-192.webp",
+   "l": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-640.webp"
+   }
+  },
+  "green-kale-pineapple-milkshake": {
+   "s": "/tt/menu/item-green-kale-pineapple-milkshake-192.webp",
+   "l": "/tt/menu/item-green-kale-pineapple-milkshake-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-green-kale-pineapple-milkshake-640.webp"
+   }
+  },
+  "avocado-spinach-milkshake": {
+   "s": "/tt/menu/item-avocado-spinach-milkshake-192.webp",
+   "l": "/tt/menu/item-avocado-spinach-milkshake-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-avocado-spinach-milkshake-640.webp"
+   }
+  },
+  "herbal-tea": {
+   "s": "/tt/menu/item-herbal-tea-192.webp",
+   "l": "/tt/menu/item-herbal-tea-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-herbal-tea-640.webp"
+   }
+  },
+  "hibiscus-tea": {
+   "s": "/tt/menu/item-hibiscus-tea-192.webp",
+   "l": "/tt/menu/item-hibiscus-tea-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-hibiscus-tea-640.webp"
+   }
+  },
+  "purple-tea-with-lemon": {
+   "s": "/tt/menu/item-purple-tea-with-lemon-192.webp",
+   "l": "/tt/menu/item-purple-tea-with-lemon-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-purple-tea-with-lemon-640.webp"
+   }
+  },
+  "the-boss-burger": {
+   "s": "/tt/menu/item-the-boss-burger-192.webp",
+   "l": "/tt/menu/item-the-boss-burger-orig.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/item-the-boss-burger-cut.webp"
+   },
+   "own": true
+  },
+  "classic-cheese-burger": {
+   "s": "/tt/menu/item-classic-cheese-burger-192.webp",
+   "l": "/tt/menu/item-classic-cheese-burger-orig.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/item-classic-cheese-burger-cut.webp"
+   },
+   "own": true
+  },
+  "bacon-cheese-burger": {
+   "s": "/tt/menu/item-bacon-cheese-burger-192.webp",
+   "l": "/tt/menu/item-bacon-cheese-burger-orig.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/item-bacon-cheese-burger-cut.webp"
+   },
+   "own": true
+  },
+  "barbecue-bacon-cheese-burger": {
+   "s": "/tt/menu/item-barbecue-bacon-cheese-burger-192.webp",
+   "l": "/tt/menu/item-barbecue-bacon-cheese-burger-orig.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/item-barbecue-bacon-cheese-burger-cut.webp"
+   },
+   "own": true
+  },
+  "double-cheese-burger": {
+   "s": "/tt/menu/item-double-cheese-burger-192.webp",
+   "l": "/tt/menu/item-double-cheese-burger-orig.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/item-double-cheese-burger-cut.webp"
+   },
+   "own": true
+  },
+  "chicken-cheese-burger": {
+   "s": "/tt/menu/item-chicken-cheese-burger-192.webp",
+   "l": "/tt/menu/item-chicken-cheese-burger-orig.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/item-chicken-cheese-burger-cut.webp"
+   },
+   "own": true
+  },
+  "not-so-bitter-chicken": {
+   "s": "/tt/menu/item-not-so-bitter-chicken-192.webp",
+   "l": "/tt/menu/item-not-so-bitter-chicken-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-not-so-bitter-chicken-640.webp"
+   }
+  },
+  "beef": {
+   "s": "/tt/menu/item-beef-192.webp",
+   "l": "/tt/menu/item-beef-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-beef-640.webp"
+   }
+  },
+  "goat": {
+   "s": "/tt/menu/item-goat-192.webp",
+   "l": "/tt/menu/item-goat-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-goat-640.webp"
+   }
+  },
+  "palak-mutton": {
+   "s": "/tt/menu/item-palak-mutton-192.webp",
+   "l": "/tt/menu/item-palak-mutton-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-palak-mutton-640.webp"
+   }
+  },
+  "orange-juice": {
+   "s": "/tt/menu/item-orange-juice-192.webp",
+   "l": "/tt/menu/item-orange-juice-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-orange-juice-640.webp"
+   }
+  },
+  "refreshing-palm-fruit-punch": {
+   "s": "/tt/menu/item-refreshing-palm-fruit-punch-192.webp",
+   "l": "/tt/menu/item-refreshing-palm-fruit-punch-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-refreshing-palm-fruit-punch-640.webp"
+   }
+  },
+  "hot-lemon-water": {
+   "s": "/tt/menu/item-hot-lemon-water-192.webp",
+   "l": "/tt/menu/item-hot-lemon-water-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/item-hot-lemon-water-640.webp"
+   }
+  }
+ },
+ "cats": {
+  "flames": {
+   "s": "/tt/menu/cat-flames-192.webp",
+   "l": "/tt/menu/cat-flames-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-flames-640.webp"
+   }
+  },
+  "mains": {
+   "s": "/tt/menu/cat-mains-192.webp",
+   "l": "/tt/menu/cat-mains-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-mains-640.webp"
+   }
+  },
+  "comfort": {
+   "s": "/tt/menu/cat-comfort-192.webp",
+   "l": "/tt/menu/cat-comfort-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-comfort-640.webp"
+   }
+  },
+  "biting": {
+   "s": "/tt/menu/cat-biting-192.webp",
+   "l": "/tt/menu/cat-biting-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-biting-640.webp"
+   }
+  },
+  "seafood": {
+   "s": "/tt/menu/cat-seafood-192.webp",
+   "l": "/tt/menu/cat-seafood-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-seafood-640.webp"
+   }
+  },
+  "salads": {
+   "s": "/tt/menu/cat-salads-192.webp",
+   "l": "/tt/menu/cat-salads-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-salads-640.webp"
+   }
+  },
+  "soups": {
+   "s": "/tt/menu/cat-soups-192.webp",
+   "l": "/tt/menu/cat-soups-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-soups-640.webp"
+   }
+  },
+  "sides": {
+   "s": "/tt/menu/cat-sides-192.webp",
+   "l": "/tt/menu/cat-sides-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-sides-640.webp"
+   }
+  },
+  "juices": {
+   "s": "/tt/menu/cat-juices-192.webp",
+   "l": "/tt/menu/cat-juices-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-juices-640.webp"
+   }
+  },
+  "smoothies": {
+   "s": "/tt/menu/cat-smoothies-192.webp",
+   "l": "/tt/menu/cat-smoothies-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-smoothies-640.webp"
+   }
+  },
+  "hot-drinks": {
+   "s": "/tt/menu/cat-hot-drinks-192.webp",
+   "l": "/tt/menu/cat-hot-drinks-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-hot-drinks-640.webp"
+   }
+  },
+  "cocktails": {
+   "s": "/tt/menu/cat-cocktails-192.webp",
+   "l": "/tt/menu/cat-cocktails-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-cocktails-640.webp"
+   }
+  },
+  "shooters": {
+   "s": "/tt/menu/cat-shooters-192.webp",
+   "l": "/tt/menu/cat-shooters-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-shooters-640.webp"
+   }
+  },
+  "whisky": {
+   "s": "/tt/menu/cat-whisky-192.webp",
+   "l": "/tt/menu/cat-whisky-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-whisky-640.webp"
+   }
+  },
+  "single-malt": {
+   "s": "/tt/menu/cat-single-malt-192.webp",
+   "l": "/tt/menu/cat-single-malt-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-single-malt-640.webp"
+   }
+  },
+  "gin": {
+   "s": "/tt/menu/cat-gin-192.webp",
+   "l": "/tt/menu/cat-gin-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-gin-640.webp"
+   }
+  },
+  "vodka-tequila": {
+   "s": "/tt/menu/cat-vodka-tequila-192.webp",
+   "l": "/tt/menu/cat-vodka-tequila-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-vodka-tequila-640.webp"
+   }
+  },
+  "cognac": {
+   "s": "/tt/menu/cat-cognac-192.webp",
+   "l": "/tt/menu/cat-cognac-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-cognac-640.webp"
+   }
+  },
+  "liqueurs": {
+   "s": "/tt/menu/cat-liqueurs-192.webp",
+   "l": "/tt/menu/cat-liqueurs-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-liqueurs-640.webp"
+   }
+  },
+  "wine": {
+   "s": "/tt/menu/cat-wine-192.webp",
+   "l": "/tt/menu/cat-wine-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-wine-640.webp"
+   }
+  },
+  "soft-drinks": {
+   "s": "/tt/menu/cat-soft-drinks-192.webp",
+   "l": "/tt/menu/cat-soft-drinks-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-soft-drinks-640.webp"
+   }
+  },
+  "burgers": {
+   "s": "/tt/menu/item-the-boss-burger-192.webp",
+   "l": "/tt/menu/item-the-boss-burger-orig.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/item-the-boss-burger-cut.webp"
+   },
+   "own": true
+  },
+  "beer": {
+   "s": "/tt/menu/cat-beer-192.webp",
+   "l": "/tt/menu/cat-beer-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-beer-640.webp"
+   }
+  },
+  "specials": {
+   "s": "/tt/hero-bar-900.webp",
+   "l": "/tt/hero-bar-900.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/hero-bar-900.webp"
+   },
+   "own": true
+  },
+  "takeaways": {
+   "s": "/tt/menu/cat-takeaways-192.webp",
+   "l": "/tt/menu/cat-takeaways-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/cat-takeaways-640.webp"
+   }
+  }
+ },
+ "bar": {
+  "jack-daniels": {
+   "s": "/tt/menu/bar-jack-daniels-192.webp",
+   "l": "/tt/menu/bar-jack-daniels-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-jack-daniels-cut.webp"
+   }
+  },
+  "jw-red": {
+   "s": "/tt/menu/bar-jw-red-192.webp",
+   "l": "/tt/menu/bar-jw-red-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jw-red-640.webp"
+   }
+  },
+  "chivas": {
+   "s": "/tt/menu/bar-chivas-192.webp",
+   "l": "/tt/menu/bar-chivas-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-chivas-cut.webp"
+   }
+  },
+  "jameson": {
+   "s": "/tt/menu/bar-jameson-192.webp",
+   "l": "/tt/menu/bar-jameson-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jameson-640.webp"
+   }
+  },
+  "famous-grouse": {
+   "s": "/tt/menu/bar-famous-grouse-192.webp",
+   "l": "/tt/menu/bar-famous-grouse-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-famous-grouse-640.webp"
+   }
+  },
+  "ballantines": {
+   "s": "/tt/menu/bar-ballantines-192.webp",
+   "l": "/tt/menu/bar-ballantines-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-ballantines-640.webp"
+   }
+  },
+  "grants": {
+   "s": "/tt/menu/bar-grants-192.webp",
+   "l": "/tt/menu/bar-grants-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-grants-640.webp"
+   }
+  },
+  "jim-beam": {
+   "s": "/tt/menu/bar-jim-beam-192.webp",
+   "l": "/tt/menu/bar-jim-beam-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jim-beam-640.webp"
+   }
+  },
+  "talisker": {
+   "s": "/tt/menu/bar-talisker-192.webp",
+   "l": "/tt/menu/bar-talisker-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-talisker-640.webp"
+   }
+  },
+  "lagavulin": {
+   "s": "/tt/menu/bar-lagavulin-192.webp",
+   "l": "/tt/menu/bar-lagavulin-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-lagavulin-640.webp"
+   }
+  },
+  "macallan": {
+   "s": "/tt/menu/bar-macallan-192.webp",
+   "l": "/tt/menu/bar-macallan-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-macallan-640.webp"
+   }
+  },
+  "glenfiddich": {
+   "s": "/tt/menu/bar-glenfiddich-192.webp",
+   "l": "/tt/menu/bar-glenfiddich-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-glenfiddich-640.webp"
+   }
+  },
+  "singleton": {
+   "s": "/tt/menu/bar-singleton-192.webp",
+   "l": "/tt/menu/bar-singleton-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-singleton-cut.webp"
+   }
+  },
+  "grand-marnier": {
+   "s": "/tt/menu/bar-grand-marnier-192.webp",
+   "l": "/tt/menu/bar-grand-marnier-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-grand-marnier-640.webp"
+   }
+  },
+  "bombay": {
+   "s": "/tt/menu/bar-bombay-192.webp",
+   "l": "/tt/menu/bar-bombay-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-bombay-640.webp"
+   }
+  },
+  "gordons": {
+   "s": "/tt/menu/bar-gordons-192.webp",
+   "l": "/tt/menu/bar-gordons-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-gordons-640.webp"
+   }
+  },
+  "hendricks": {
+   "s": "/tt/menu/bar-hendricks-192.webp",
+   "l": "/tt/menu/bar-hendricks-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-hendricks-640.webp"
+   }
+  },
+  "malfy": {
+   "s": "/tt/menu/bar-malfy-192.webp",
+   "l": "/tt/menu/bar-malfy-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-malfy-640.webp"
+   }
+  },
+  "tanqueray-rangpur": {
+   "s": "/tt/menu/bar-tanqueray-rangpur-192.webp",
+   "l": "/tt/menu/bar-tanqueray-rangpur-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-tanqueray-rangpur-640.webp"
+   }
+  },
+  "tanqueray": {
+   "s": "/tt/menu/bar-tanqueray-192.webp",
+   "l": "/tt/menu/bar-tanqueray-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-tanqueray-640.webp"
+   }
+  },
+  "absolut": {
+   "s": "/tt/menu/bar-absolut-192.webp",
+   "l": "/tt/menu/bar-absolut-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-absolut-640.webp"
+   }
+  },
+  "belvedere": {
+   "s": "/tt/menu/bar-belvedere-192.webp",
+   "l": "/tt/menu/bar-belvedere-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-belvedere-640.webp"
+   }
+  },
+  "grey-goose": {
+   "s": "/tt/menu/bar-grey-goose-192.webp",
+   "l": "/tt/menu/bar-grey-goose-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-grey-goose-640.webp"
+   }
+  },
+  "smirnoff": {
+   "s": "/tt/menu/bar-smirnoff-192.webp",
+   "l": "/tt/menu/bar-smirnoff-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-smirnoff-640.webp"
+   }
+  },
+  "jose-cuervo": {
+   "s": "/tt/menu/bar-jose-cuervo-192.webp",
+   "l": "/tt/menu/bar-jose-cuervo-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jose-cuervo-640.webp"
+   }
+  },
+  "martell": {
+   "s": "/tt/menu/bar-martell-192.webp",
+   "l": "/tt/menu/bar-martell-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-martell-640.webp"
+   }
+  },
+  "baileys": {
+   "s": "/tt/menu/bar-baileys-192.webp",
+   "l": "/tt/menu/bar-baileys-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-baileys-640.webp"
+   }
+  },
+  "bacardi": {
+   "s": "/tt/menu/bar-bacardi-192.webp",
+   "l": "/tt/menu/bar-bacardi-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-bacardi-cut.webp"
+   }
+  },
+  "campari": {
+   "s": "/tt/menu/bar-campari-192.webp",
+   "l": "/tt/menu/bar-campari-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-campari-640.webp"
+   }
+  },
+  "captain-spiced": {
+   "s": "/tt/menu/bar-captain-spiced-192.webp",
+   "l": "/tt/menu/bar-captain-spiced-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-captain-spiced-640.webp"
+   }
+  },
+  "captain-gold": {
+   "s": "/tt/menu/bar-captain-gold-192.webp",
+   "l": "/tt/menu/bar-captain-gold-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-captain-gold-640.webp"
+   }
+  },
+  "drambuie": {
+   "s": "/tt/menu/bar-drambuie-192.webp",
+   "l": "/tt/menu/bar-drambuie-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-drambuie-640.webp"
+   }
+  },
+  "fernet": {
+   "s": "/tt/menu/bar-fernet-192.webp",
+   "l": "/tt/menu/bar-fernet-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-fernet-cut.webp"
+   }
+  },
+  "jagermeister": {
+   "s": "/tt/menu/bar-jagermeister-192.webp",
+   "l": "/tt/menu/bar-jagermeister-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-jagermeister-cut.webp"
+   }
+  },
+  "malibu": {
+   "s": "/tt/menu/bar-malibu-192.webp",
+   "l": "/tt/menu/bar-malibu-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-malibu-640.webp"
+   }
+  },
+  "martini-bianco": {
+   "s": "/tt/menu/bar-martini-bianco-192.webp",
+   "l": "/tt/menu/bar-martini-bianco-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-martini-bianco-cut.webp"
+   }
+  },
+  "martini-rosso": {
+   "s": "/tt/menu/bar-martini-rosso-192.webp",
+   "l": "/tt/menu/bar-martini-rosso-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-martini-rosso-640.webp"
+   }
+  },
+  "southern-comfort": {
+   "s": "/tt/menu/bar-southern-comfort-192.webp",
+   "l": "/tt/menu/bar-southern-comfort-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-southern-comfort-640.webp"
+   }
+  },
+  "sambuca": {
+   "s": "/tt/menu/bar-sambuca-192.webp",
+   "l": "/tt/menu/bar-sambuca-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-sambuca-cut.webp"
+   }
+  },
+  "guinness": {
+   "s": "/tt/menu/bar-guinness-192.webp",
+   "l": "/tt/menu/bar-guinness-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-guinness-640.webp"
+   }
+  },
+  "heineken-zero": {
+   "s": "/tt/menu/bar-heineken-zero-192.webp",
+   "l": "/tt/menu/bar-heineken-zero-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-heineken-zero-640.webp"
+   }
+  },
+  "heineken": {
+   "s": "/tt/menu/bar-heineken-192.webp",
+   "l": "/tt/menu/bar-heineken-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-heineken-640.webp"
+   }
+  },
+  "corona": {
+   "s": "/tt/menu/bar-corona-192.webp",
+   "l": "/tt/menu/bar-corona-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-corona-cut.webp"
+   }
+  },
+  "desperados": {
+   "s": "/tt/menu/bar-desperados-192.webp",
+   "l": "/tt/menu/bar-desperados-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-desperados-640.webp"
+   }
+  },
+  "savanna": {
+   "s": "/tt/menu/bar-savanna-192.webp",
+   "l": "/tt/menu/bar-savanna-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-savanna-640.webp"
+   }
+  },
+  "smirnoff-ice": {
+   "s": "/tt/menu/bar-smirnoff-ice-192.webp",
+   "l": "/tt/menu/bar-smirnoff-ice-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-smirnoff-ice-640.webp"
+   }
+  },
+  "coca-cola-zero": {
+   "s": "/tt/menu/bar-coca-cola-zero-192.webp",
+   "l": "/tt/menu/bar-coca-cola-zero-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-coca-cola-zero-640.webp"
+   }
+  },
+  "pepsi": {
+   "s": "/tt/menu/bar-pepsi-192.webp",
+   "l": "/tt/menu/bar-pepsi-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-pepsi-640.webp"
+   }
+  },
+  "mirinda": {
+   "s": "/tt/menu/bar-mirinda-192.webp",
+   "l": "/tt/menu/bar-mirinda-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-mirinda-640.webp"
+   }
+  },
+  "seven-up": {
+   "s": "/tt/menu/bar-seven-up-192.webp",
+   "l": "/tt/menu/bar-seven-up-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-seven-up-640.webp"
+   }
+  },
+  "mountain-dew": {
+   "s": "/tt/menu/bar-mountain-dew-192.webp",
+   "l": "/tt/menu/bar-mountain-dew-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-mountain-dew-cut.webp"
+   }
+  },
+  "red-bull": {
+   "s": "/tt/menu/bar-red-bull-192.webp",
+   "l": "/tt/menu/bar-red-bull-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-red-bull-640.webp"
+   }
+  },
+  "delmonte": {
+   "s": "/tt/menu/bar-delmonte-192.webp",
+   "l": "/tt/menu/bar-delmonte-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-delmonte-640.webp"
+   }
+  },
+  "club-soda": {
+   "s": "/tt/menu/bar-club-soda-192.webp",
+   "l": "/tt/menu/bar-club-soda-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-club-soda-640.webp"
+   }
+  },
+  "c-negroni": {
+   "s": "/tt/menu/bar-c-negroni-192.webp",
+   "l": "/tt/menu/bar-c-negroni-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-negroni-640.webp"
+   }
+  },
+  "c-old-fashioned": {
+   "s": "/tt/menu/bar-c-old-fashioned-192.webp",
+   "l": "/tt/menu/bar-c-old-fashioned-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-old-fashioned-640.webp"
+   }
+  },
+  "c-margarita": {
+   "s": "/tt/menu/bar-c-margarita-192.webp",
+   "l": "/tt/menu/bar-c-margarita-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-margarita-640.webp"
+   }
+  },
+  "c-mojito": {
+   "s": "/tt/menu/bar-c-mojito-192.webp",
+   "l": "/tt/menu/bar-c-mojito-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-mojito-640.webp"
+   }
+  },
+  "c-cosmopolitan": {
+   "s": "/tt/menu/bar-c-cosmopolitan-192.webp",
+   "l": "/tt/menu/bar-c-cosmopolitan-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-cosmopolitan-640.webp"
+   }
+  },
+  "c-long-island": {
+   "s": "/tt/menu/bar-c-long-island-192.webp",
+   "l": "/tt/menu/bar-c-long-island-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-long-island-640.webp"
+   }
+  },
+  "c-whiskey-sour": {
+   "s": "/tt/menu/bar-c-whiskey-sour-192.webp",
+   "l": "/tt/menu/bar-c-whiskey-sour-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-whiskey-sour-640.webp"
+   }
+  },
+  "c-gin-tonic": {
+   "s": "/tt/menu/bar-c-gin-tonic-192.webp",
+   "l": "/tt/menu/bar-c-gin-tonic-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-gin-tonic-640.webp"
+   }
+  },
+  "c-cuba-libre": {
+   "s": "/tt/menu/bar-c-cuba-libre-192.webp",
+   "l": "/tt/menu/bar-c-cuba-libre-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-cuba-libre-640.webp"
+   }
+  },
+  "c-daiquiri": {
+   "s": "/tt/menu/bar-c-daiquiri-192.webp",
+   "l": "/tt/menu/bar-c-daiquiri-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-daiquiri-640.webp"
+   }
+  },
+  "c-tequila-sunrise": {
+   "s": "/tt/menu/bar-c-tequila-sunrise-192.webp",
+   "l": "/tt/menu/bar-c-tequila-sunrise-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-tequila-sunrise-640.webp"
+   }
+  },
+  "c-blue-lagoon": {
+   "s": "/tt/menu/bar-c-blue-lagoon-192.webp",
+   "l": "/tt/menu/bar-c-blue-lagoon-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-blue-lagoon-640.webp"
+   }
+  },
+  "c-bramble": {
+   "s": "/tt/menu/bar-c-bramble-192.webp",
+   "l": "/tt/menu/bar-c-bramble-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-bramble-640.webp"
+   }
+  },
+  "c-caipiroska": {
+   "s": "/tt/menu/bar-c-caipiroska-192.webp",
+   "l": "/tt/menu/bar-c-caipiroska-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-caipiroska-640.webp"
+   }
+  },
+  "c-screwdriver": {
+   "s": "/tt/menu/bar-c-screwdriver-192.webp",
+   "l": "/tt/menu/bar-c-screwdriver-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-screwdriver-640.webp"
+   }
+  },
+  "c-sangria": {
+   "s": "/tt/menu/bar-c-sangria-192.webp",
+   "l": "/tt/menu/bar-c-sangria-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-sangria-640.webp"
+   }
+  },
+  "c-mule": {
+   "s": "/tt/menu/bar-c-mule-192.webp",
+   "l": "/tt/menu/bar-c-mule-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-mule-640.webp"
+   }
+  },
+  "c-gold-rush": {
+   "s": "/tt/menu/bar-c-gold-rush-192.webp",
+   "l": "/tt/menu/bar-c-gold-rush-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-gold-rush-640.webp"
+   }
+  },
+  "c-pink-lady": {
+   "s": "/tt/menu/bar-c-pink-lady-192.webp",
+   "l": "/tt/menu/bar-c-pink-lady-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-pink-lady-640.webp"
+   }
+  },
+  "c-sparkling": {
+   "s": "/tt/menu/bar-c-sparkling-192.webp",
+   "l": "/tt/menu/bar-c-sparkling-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-sparkling-640.webp"
+   }
+  },
+  "c-jagerbomb": {
+   "s": "/tt/menu/bar-c-jagerbomb-192.webp",
+   "l": "/tt/menu/bar-c-jagerbomb-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-jagerbomb-640.webp"
+   }
+  },
+  "c-ginger": {
+   "s": "/tt/menu/bar-c-ginger-192.webp",
+   "l": "/tt/menu/bar-c-ginger-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-ginger-640.webp"
+   }
+  },
+  "jd-honey": {
+   "s": "/tt/menu/bar-jd-honey-192.webp",
+   "l": "/tt/menu/bar-jd-honey-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jd-honey-640.webp"
+   }
+  },
+  "gentleman-jack": {
+   "s": "/tt/menu/bar-gentleman-jack-192.webp",
+   "l": "/tt/menu/bar-gentleman-jack-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-gentleman-jack-640.webp"
+   }
+  },
+  "jw-black": {
+   "s": "/tt/menu/bar-jw-black-192.webp",
+   "l": "/tt/menu/bar-jw-black-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jw-black-640.webp"
+   }
+  },
+  "olmeca": {
+   "s": "/tt/menu/bar-olmeca-192.webp",
+   "l": "/tt/menu/bar-olmeca-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-olmeca-640.webp"
+   }
+  },
+  "amarula": {
+   "s": "/tt/menu/bar-amarula-192.webp",
+   "l": "/tt/menu/bar-amarula-640.webp",
+   "stage": {
+    "kind": "cut",
+    "src": "/tt/menu/bar-amarula-cut.webp"
+   }
+  },
+  "sheridans": {
+   "s": "/tt/menu/bar-sheridans-192.webp",
+   "l": "/tt/menu/bar-sheridans-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-sheridans-640.webp"
+   }
+  },
+  "archers": {
+   "s": "/tt/menu/bar-archers-192.webp",
+   "l": "/tt/menu/bar-archers-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-archers-640.webp"
+   }
+  },
+  "windhoek": {
+   "s": "/tt/menu/bar-windhoek-192.webp",
+   "l": "/tt/menu/bar-windhoek-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-windhoek-640.webp"
+   }
+  },
+  "jw-blue": {
+   "s": "/tt/menu/bar-jw-blue-192.webp",
+   "l": "/tt/menu/bar-jw-blue-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jw-blue-640.webp"
+   }
+  },
+  "monkey-shoulder": {
+   "s": "/tt/menu/bar-monkey-shoulder-192.webp",
+   "l": "/tt/menu/bar-monkey-shoulder-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-monkey-shoulder-640.webp"
+   }
+  },
+  "vat69": {
+   "s": "/tt/menu/bar-vat69-192.webp",
+   "l": "/tt/menu/bar-vat69-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-vat69-640.webp"
+   }
+  },
+  "glenmorangie": {
+   "s": "/tt/menu/bar-glenmorangie-192.webp",
+   "l": "/tt/menu/bar-glenmorangie-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-glenmorangie-640.webp"
+   }
+  },
+  "bushmills": {
+   "s": "/tt/menu/bar-bushmills-192.webp",
+   "l": "/tt/menu/bar-bushmills-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-bushmills-640.webp"
+   }
+  },
+  "beefeater": {
+   "s": "/tt/menu/bar-beefeater-192.webp",
+   "l": "/tt/menu/bar-beefeater-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-beefeater-640.webp"
+   }
+  },
+  "botanist": {
+   "s": "/tt/menu/bar-botanist-192.webp",
+   "l": "/tt/menu/bar-botanist-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-botanist-640.webp"
+   }
+  },
+  "ciroc": {
+   "s": "/tt/menu/bar-ciroc-192.webp",
+   "l": "/tt/menu/bar-ciroc-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-ciroc-640.webp"
+   }
+  },
+  "ketel-one": {
+   "s": "/tt/menu/bar-ketel-one-192.webp",
+   "l": "/tt/menu/bar-ketel-one-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-ketel-one-640.webp"
+   }
+  },
+  "pilsner": {
+   "s": "/tt/menu/bar-pilsner-192.webp",
+   "l": "/tt/menu/bar-pilsner-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-pilsner-640.webp"
+   }
+  },
+  "tusker": {
+   "s": "/tt/menu/bar-tusker-192.webp",
+   "l": "/tt/menu/bar-tusker-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-tusker-640.webp"
+   }
+  },
+  "jw-gold": {
+   "s": "/tt/menu/bar-jw-gold-192.webp",
+   "l": "/tt/menu/bar-jw-gold-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jw-gold-640.webp"
+   }
+  },
+  "jw-green": {
+   "s": "/tt/menu/bar-jw-green-192.webp",
+   "l": "/tt/menu/bar-jw-green-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-jw-green-640.webp"
+   }
+  },
+  "tullamore": {
+   "s": "/tt/menu/bar-tullamore-192.webp",
+   "l": "/tt/menu/bar-tullamore-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-tullamore-640.webp"
+   }
+  },
+  "c-spritz": {
+   "s": "/tt/menu/bar-c-spritz-192.webp",
+   "l": "/tt/menu/bar-c-spritz-640.webp",
+   "stage": {
+    "kind": "card",
+    "src": "/tt/menu/bar-c-spritz-640.webp"
+   }
+  }
+ },
+ "brands": [
+  {
+   "key": "jd-honey",
+   "match": "(jack d|jd).*honey",
+   "cocktail": false
+  },
+  {
+   "key": "gentleman-jack",
+   "match": "gentleman jack",
+   "cocktail": false
+  },
+  {
+   "key": "jack-daniels",
+   "match": "^(jack daniel|jd)$",
+   "cocktail": false
+  },
+  {
+   "key": "jw-blue",
+   "match": "bl?e? label",
+   "cocktail": false
+  },
+  {
+   "key": "jw-black",
+   "match": "^black label|double black",
+   "cocktail": false
+  },
+  {
+   "key": "jw-red",
+   "match": "^red label",
+   "cocktail": false
+  },
+  {
+   "key": "jw-gold",
+   "match": "jw gold",
+   "cocktail": false
+  },
+  {
+   "key": "jw-green",
+   "match": "jw green",
+   "cocktail": false
+  },
+  {
+   "key": "chivas",
+   "match": "chivas",
+   "cocktail": false
+  },
+  {
+   "key": "jameson",
+   "match": "jameson|black barrell",
+   "cocktail": false
+  },
+  {
+   "key": "famous-grouse",
+   "match": "famous grouse",
+   "cocktail": false
+  },
+  {
+   "key": "ballantines",
+   "match": "balentine",
+   "cocktail": false
+  },
+  {
+   "key": "grants",
+   "match": "^grants",
+   "cocktail": false
+  },
+  {
+   "key": "jim-beam",
+   "match": "jim beam",
+   "cocktail": false
+  },
+  {
+   "key": "monkey-shoulder",
+   "match": "monkey shoulder",
+   "cocktail": false
+  },
+  {
+   "key": "tullamore",
+   "match": "tullamore",
+   "cocktail": false
+  },
+  {
+   "key": "vat69",
+   "match": "^vat",
+   "cocktail": false
+  },
+  {
+   "key": "talisker",
+   "match": "talisker",
+   "cocktail": false
+  },
+  {
+   "key": "lagavulin",
+   "match": "lagavulin",
+   "cocktail": false
+  },
+  {
+   "key": "macallan",
+   "match": "macallan",
+   "cocktail": false
+  },
+  {
+   "key": "glenfiddich",
+   "match": "glenfid",
+   "cocktail": false
+  },
+  {
+   "key": "glenmorangie",
+   "match": "glenmorangie",
+   "cocktail": false
+  },
+  {
+   "key": "singleton",
+   "match": "singleton",
+   "cocktail": false
+  },
+  {
+   "key": "bushmills",
+   "match": "bushmill",
+   "cocktail": false
+  },
+  {
+   "key": "grand-marnier",
+   "match": "grandmarn",
+   "cocktail": false
+  },
+  {
+   "key": "beefeater",
+   "match": "beefeater",
+   "cocktail": false
+  },
+  {
+   "key": "bombay",
+   "match": "bombay",
+   "cocktail": false
+  },
+  {
+   "key": "gordons",
+   "match": "^gordons",
+   "cocktail": false
+  },
+  {
+   "key": "hendricks",
+   "match": "hendrick",
+   "cocktail": false
+  },
+  {
+   "key": "malfy",
+   "match": "malfy",
+   "cocktail": false
+  },
+  {
+   "key": "tanqueray-rangpur",
+   "match": "(tanq|tq).*r[au]n?gpu?r",
+   "cocktail": false
+  },
+  {
+   "key": "tanqueray",
+   "match": "tanq",
+   "cocktail": false
+  },
+  {
+   "key": "botanist",
+   "match": "botanist",
+   "cocktail": false
+  },
+  {
+   "key": "absolut",
+   "match": "absolut",
+   "cocktail": false
+  },
+  {
+   "key": "belvedere",
+   "match": "belvedere",
+   "cocktail": false
+  },
+  {
+   "key": "ciroc",
+   "match": "ciroc",
+   "cocktail": false
+  },
+  {
+   "key": "grey-goose",
+   "match": "grey goose",
+   "cocktail": false
+  },
+  {
+   "key": "ketel-one",
+   "match": "ketel",
+   "cocktail": false
+  },
+  {
+   "key": "smirnoff",
+   "match": "smirnoff",
+   "cocktail": false
+  },
+  {
+   "key": "jose-cuervo",
+   "match": "cuervo",
+   "cocktail": false
+  },
+  {
+   "key": "olmeca",
+   "match": "olmeca",
+   "cocktail": false
+  },
+  {
+   "key": "martell",
+   "match": "martell?",
+   "cocktail": false
+  },
+  {
+   "key": "amarula",
+   "match": "amarula",
+   "cocktail": false
+  },
+  {
+   "key": "baileys",
+   "match": "baileys",
+   "cocktail": false
+  },
+  {
+   "key": "bacardi",
+   "match": "ba[rc]+adi",
+   "cocktail": false
+  },
+  {
+   "key": "campari",
+   "match": "campari",
+   "cocktail": false
+  },
+  {
+   "key": "captain-spiced",
+   "match": "captain spiced",
+   "cocktail": false
+  },
+  {
+   "key": "captain-gold",
+   "match": "captain",
+   "cocktail": false
+  },
+  {
+   "key": "drambuie",
+   "match": "drambuie",
+   "cocktail": false
+  },
+  {
+   "key": "fernet",
+   "match": "fernet",
+   "cocktail": false
+  },
+  {
+   "key": "jagermeister",
+   "match": "jag+e?r",
+   "cocktail": false
+  },
+  {
+   "key": "malibu",
+   "match": "malibu",
+   "cocktail": false
+  },
+  {
+   "key": "martini-bianco",
+   "match": "martini bianco",
+   "cocktail": false
+  },
+  {
+   "key": "martini-rosso",
+   "match": "martini rosso",
+   "cocktail": false
+  },
+  {
+   "key": "sheridans",
+   "match": "sheridan",
+   "cocktail": false
+  },
+  {
+   "key": "southern-comfort",
+   "match": "southern comfort",
+   "cocktail": false
+  },
+  {
+   "key": "archers",
+   "match": "archers",
+   "cocktail": false
+  },
+  {
+   "key": "sambuca",
+   "match": "zappa|sambuca",
+   "cocktail": false
+  },
+  {
+   "key": "tusker",
+   "match": "tusker",
+   "cocktail": false
+  },
+  {
+   "key": "pilsner",
+   "match": "pilsner",
+   "cocktail": false
+  },
+  {
+   "key": "guinness",
+   "match": "guin+es+",
+   "cocktail": false
+  },
+  {
+   "key": "heineken-zero",
+   "match": "heineken zero",
+   "cocktail": false
+  },
+  {
+   "key": "heineken",
+   "match": "heineken",
+   "cocktail": false
+  },
+  {
+   "key": "corona",
+   "match": "corona",
+   "cocktail": false
+  },
+  {
+   "key": "desperados",
+   "match": "desp",
+   "cocktail": false
+  },
+  {
+   "key": "windhoek",
+   "match": "windhoek",
+   "cocktail": false
+  },
+  {
+   "key": "savanna",
+   "match": "savan+ah?",
+   "cocktail": false
+  },
+  {
+   "key": "smirnoff-ice",
+   "match": "black ice|s\\. ice",
+   "cocktail": false
+  },
+  {
+   "key": "coca-cola-zero",
+   "match": "coke zero",
+   "cocktail": false
+  },
+  {
+   "key": "pepsi",
+   "match": "pepsi",
+   "cocktail": false
+  },
+  {
+   "key": "mirinda",
+   "match": "mirinda",
+   "cocktail": false
+  },
+  {
+   "key": "seven-up",
+   "match": "7 ?up",
+   "cocktail": false
+  },
+  {
+   "key": "mountain-dew",
+   "match": "mountain dew",
+   "cocktail": false
+  },
+  {
+   "key": "red-bull",
+   "match": "red ?bull",
+   "cocktail": false
+  },
+  {
+   "key": "delmonte",
+   "match": "delmonte|del monte",
+   "cocktail": false
+  },
+  {
+   "key": "club-soda",
+   "match": "club soda|^soda$|tonic",
+   "cocktail": false
+  },
+  {
+   "key": "c-negroni",
+   "match": "negroni",
+   "cocktail": true
+  },
+  {
+   "key": "c-old-fashioned",
+   "match": "old fashioned",
+   "cocktail": true
+  },
+  {
+   "key": "c-margarita",
+   "match": "margarita",
+   "cocktail": true
+  },
+  {
+   "key": "c-mojito",
+   "match": "mojito",
+   "cocktail": true
+  },
+  {
+   "key": "c-cosmopolitan",
+   "match": "cosmopolitan",
+   "cocktail": true
+  },
+  {
+   "key": "c-long-island",
+   "match": "long island",
+   "cocktail": true
+  },
+  {
+   "key": "c-whiskey-sour",
+   "match": "whiske?y sour",
+   "cocktail": true
+  },
+  {
+   "key": "c-gin-tonic",
+   "match": "gin and tonic|gin& tonic",
+   "cocktail": true
+  },
+  {
+   "key": "c-cuba-libre",
+   "match": "cuba libre",
+   "cocktail": true
+  },
+  {
+   "key": "c-daiquiri",
+   "match": "daq?u?iri|daquiri",
+   "cocktail": true
+  },
+  {
+   "key": "c-tequila-sunrise",
+   "match": "sunrise|subnrise|sunburn",
+   "cocktail": true
+  },
+  {
+   "key": "c-blue-lagoon",
+   "match": "blue lagoon",
+   "cocktail": true
+  },
+  {
+   "key": "c-bramble",
+   "match": "bramble",
+   "cocktail": true
+  },
+  {
+   "key": "c-caipiroska",
+   "match": "caipri?ska|caipiroska",
+   "cocktail": true
+  },
+  {
+   "key": "c-screwdriver",
+   "match": "screwdriver",
+   "cocktail": true
+  },
+  {
+   "key": "c-sangria",
+   "match": "sangria",
+   "cocktail": true
+  },
+  {
+   "key": "c-mule",
+   "match": "mule",
+   "cocktail": true
+  },
+  {
+   "key": "c-gold-rush",
+   "match": "gold rush",
+   "cocktail": true
+  },
+  {
+   "key": "c-spritz",
+   "match": "spritz",
+   "cocktail": true
+  },
+  {
+   "key": "c-pink-lady",
+   "match": "pink ?lady",
+   "cocktail": true
+  },
+  {
+   "key": "c-sparkling",
+   "match": "sparkling wine|prosecco|champagne",
+   "cocktail": true
+  },
+  {
+   "key": "c-jagerbomb",
+   "match": "jag+er ?bomb",
+   "cocktail": true
+  },
+  {
+   "key": "c-ginger",
+   "match": "ginger",
+   "cocktail": true
+  }
+ ],
+ "credits": [
+  {
+   "photo": "/tt/menu/item-chicken-kienyeji-192.webp",
+   "title": "Ugali, Traditional Greens and Kienyeji Chicken (Kisii)",
+   "creator": "Napendakukula",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=36753547",
+   "license": "by-sa",
+   "version": "4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "photo": "/tt/menu/item-pork-192.webp",
+   "title": "Homemade BBQ Ribs",
+   "creator": "snowpea&bokchoi",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/28531775@N06/4663047787",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-thai-chicken-wrap-192.webp",
+   "title": "vegetarian buffalo chicken wrap",
+   "creator": "Thriving Vegetarian",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/90155432@N02/8462205332",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-192.webp",
+   "title": "Flatfish curry",
+   "creator": "pelican",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/85936780@N00/2062513870",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-masala-chicken-192.webp",
+   "title": "Butter Chicken, Beef Masala, Spinach+Potato, rice, roti - Zam Zam AUD8.50",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/4833724931",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-pepper-steak-192.webp",
+   "title": "black pepper steak",
+   "creator": "stu_spivack",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35034346243@N01/3265260139",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-butter-chicken-mains-192.webp",
+   "title": "Palak Paneer AUD14.90, Butter Chicken AUD17.90, Dal Makhani AUD12.90 Bombay Beat",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/3751603633",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-honey-mustard-chicken-sandwich-192.webp",
+   "title": "buffalo chicken sandwich",
+   "creator": "ginnerobot",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/78011127@N00/2865868577",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-pasta-primo-192.webp",
+   "title": "Macarrones con salsa de setas",
+   "creator": "Lablascovegmenu",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35022955@N06/5416956806",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-chicken-campagnola-192.webp",
+   "title": "Roasted Chicken Penne Asiago",
+   "creator": "Geoff Peters 604",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/54359128@N00/3374729757",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-sweet-and-sour-chicken-192.webp",
+   "title": "Sweet and Sour Chicken on Rice - Spicy Noodle AUD8.90",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/4117279252",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-butter-chicken-192.webp",
+   "title": "Butter Chicken and Naan",
+   "creator": "Joshua Rappeneker",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/41894167210@N01/416383475",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-paneer-butter-masala-192.webp",
+   "title": "Paneer-Butter-Masala-2-1-1024x671 (1)",
+   "creator": "IndianFoodClub",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/183055524@N06/48421740752",
+   "license": "pdm",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "photo": "/tt/menu/item-spaghetti-bolognese-192.webp",
+   "title": "Spaghetti Bolognese - Michaelangelo, Aspendale Gardens",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/2145112149",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-english-breakfast-192.webp",
+   "title": "Full English Breakfast - Breakfast Of Champions",
+   "creator": "peasap",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/21314760@N00/3016306391",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-prime-burger-192.webp",
+   "title": "Calgary Alberta Fat Burger Deerfoot Heritage Meadows Triple King Mushroom Swiss Beef Burger",
+   "creator": "Calgary Reviews",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/51930963@N02/5250230959",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-cajun-chicken-wrap-192.webp",
+   "title": "Chicken wrap from Great Wraps, Tysons Corner Center Mall",
+   "creator": "m01229",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/39908901@N06/7069590155",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-classic-chicken-burger-192.webp",
+   "title": "Chicken Burger and Vegie Caesar Salad - Dicky Knees Cafe, Falls Creek",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/1039357715",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-glazed-chicken-wings-192.webp",
+   "title": "Honey Soy Glazed Chicken Wings",
+   "creator": "TheDeliciousLife",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/33715728@N05/4206872282",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-passion-chicken-wings-192.webp",
+   "title": "Fried Chicken Wings",
+   "creator": "arnold | inuyaki",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/58819758@N00/4116997928",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-spiced-beef-skewers-5-pcs-192.webp",
+   "title": "Teriyaki Beef Skewers - Chocolate Buddha",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/100765796",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-chili-beef-strips-192.webp",
+   "title": "干遍牛肉丝 Spicy Crispy Fried Beef Strips - Dainty Sichuan",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/2267768617",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-teriyaki-choma-sausage-192.webp",
+   "title": "Cooking tonight: spinach w romano, sauteed mushrooms, sesame quinoa and grilled sausage",
+   "creator": "mauitimeweekly",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/41014897@N08/4940936616",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-pork-ndani-192.webp",
+   "title": "Smoked tofu, pepper, pork stir-fry",
+   "creator": "Andrea_Nguyen",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/41993463@N08/7306390452",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-fish-fingers-192.webp",
+   "title": "Fish. Finger. Sandwiches. Win.",
+   "creator": "whatleydude",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/85318305@N00/6147567181",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-poussin-fish-192.webp",
+   "title": "Fried Fish Fillet",
+   "creator": "chooyutshing",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/25802865@N08/52508340602",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-chicken-nuggets-192.webp",
+   "title": "chicken nuggets of KFC",
+   "creator": "yoppy",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/44124362019@N01/639108699",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-192.webp",
+   "title": "Fried Tilapia",
+   "creator": "coolmikeol",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/44094498@N03/6632166865",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-traditional-fish-and-chips-192.webp",
+   "title": "Fish and Chips + Chris' head - The Lounge Downstairs AUD14",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/3469714129",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-ocean-snapper-medallion-192.webp",
+   "title": "Grilled Snapper and Sardines",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/4091835039",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-fish-masala-192.webp",
+   "title": "Mutton, Spanish Mackerel, Vegetable Curries, Channa Masala, rice papadum - Rich Maha, Melbourne AUD9",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/3528386734",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-howling-wolf-salad-192.webp",
+   "title": "Avocado Deluxe salad",
+   "creator": "Loozrboy",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/30624156@N00/4006599595",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-chicken-caesar-salad-192.webp",
+   "title": "Smoked Chicken Caesar Salad - Attitudes",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/521246021",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-chicken-salad-192.webp",
+   "title": "Isabel and Andrew's Teriyaki Chicken Salad",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/497785866",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-greek-salad-192.webp",
+   "title": "greek salad",
+   "creator": "ozmafan",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35735307@N00/5863586770",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-tomato-cappuccino-with-basil-192.webp",
+   "title": "Fire Roasted Tomato Basil Soup",
+   "creator": "Chris Potako",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/51771794@N07/5185527669",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-chicken-mushroom-soup-192.webp",
+   "title": "Chicken Mushroom Soup",
+   "creator": "cajsa.lilliehook",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/14514578@N08/8600631957",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-butter-nut-soup-192.webp",
+   "title": "curry butternut squash soup with fresh bread & baked pumpkin seeds",
+   "creator": "valkyrieh116",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/54357435@N00/4112229246",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-crunchy-slim-fries-192.webp",
+   "title": "french fries",
+   "creator": "waferboard",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/60944931@N00/5729028796",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-poussin-chips-192.webp",
+   "title": "french fries",
+   "creator": "stu_spivack",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35034346243@N01/2932206250",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-potato-wedges-192.webp",
+   "title": "Potato Wedges with Lemon and Rosemary",
+   "creator": "megan.chromik",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/17796522@N08/3462956070",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-roast-potatoes-192.webp",
+   "title": "roasted potatoes",
+   "creator": "Stacy Spensley",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/21001756@N06/3464841961",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-mashed-potatoes-192.webp",
+   "title": "mashed potatoes with mushroom gravy",
+   "creator": "robanhk",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35747367@N00/3078527658",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-saute-potatoes-192.webp",
+   "title": "sauteed potatoes",
+   "creator": "Stacy Spensley",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/21001756@N06/8002038974",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-maru-bhajia-192.webp",
+   "title": "Onion Bhajia @ Old Delhi",
+   "creator": "David Berkowitz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/25897810@N00/6201509952",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-192.webp",
+   "title": "Green Smoothie Juice Recipe from Breville",
+   "creator": "Breville USA",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/38102750@N06/8735307609",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-avocado-green-goddess-192.webp",
+   "title": "avocado smoothie",
+   "creator": "tristankenney",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/14764065@N02/4992779598",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-pineapple-mint-192.webp",
+   "title": "Caipirinhas",
+   "creator": "andybullock77",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/94549249@N00/4607609510",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-pain-go-away-192.webp",
+   "title": "fresh carrot pineapple juice",
+   "creator": "rick",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35034361412@N01/2075395304",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-tropic-citrus-burst-192.webp",
+   "title": "Winter-Smoothie",
+   "creator": "Katrin Gilger",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/26242865@N04/4178574292",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-lemon-ginger-zinger-192.webp",
+   "title": "Juice 8",
+   "creator": "kurmanstaff",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/62558987@N07/9704270549",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-sugarcane-citrus-cooler-192.webp",
+   "title": "Sugarcane Juice",
+   "creator": "Food Trails",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/36075285@N00/168926505",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-thorn-melon-delight-192.webp",
+   "title": "Halved Kiwano Melon and Slop",
+   "creator": "kellinahandbasket",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/29482491@N00/2105522207",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-passion-fruit-paradise-192.webp",
+   "title": "Passion fruit juice",
+   "creator": "lucytoon",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/32552299@N04/6923998449",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-mango-tango-192.webp",
+   "title": "Mango juice",
+   "creator": "GinkgoTelegraph",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/40998509@N02/8397119665",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-awesome-immunity-192.webp",
+   "title": "Carrot, apple, and beetroot juice.",
+   "creator": "Lachlan Hardy",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/98983159@N00/15206042695",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-detoxifying-green-juice-192.webp",
+   "title": "Carrot, Celery, Spinach and Watercress Juice",
+   "creator": "tamara_smith_",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/65671368@N03/5980079247",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-hydrating-watermelon-refresher-192.webp",
+   "title": "Watermelon Juice",
+   "creator": "Sikachu!",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/68535680@N00/4782853161",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-green-lemonade-192.webp",
+   "title": "Green Tea Mojito",
+   "creator": "PersonalCreations.com",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/127294011@N07/15072446911",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-weight-loss-192.webp",
+   "title": "radish-cucumber-juice",
+   "creator": "sahua",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/93873453@N00/4327793226",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-baobab-berry-blast-192.webp",
+   "title": "berry smoothie",
+   "creator": "my little red suitcase",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/76603286@N08/16679249190",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-stress-solution-192.webp",
+   "title": "Healthy kiwi juice summer recipe",
+   "creator": "Rawpixel Ltd",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/147875007@N03/45739250362",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-berry-antioxidant-blast-192.webp",
+   "title": "Mixed berry smoothie summer drink",
+   "creator": "Rawpixel Ltd",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/147875007@N03/44876309885",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-banana-almond-butter-milkshake-192.webp",
+   "title": "Banana Milkshake KCI_1478",
+   "creator": "kurmanstaff",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/62558987@N07/11740934863",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-berry-oatmeal-milkshake-192.webp",
+   "title": "Back to healthy again. Berry smoothy with sunflower, pumpkin, chia seeds & linseeds, with oats & oat milk. #smoothie #healthy #foodporn #rmr",
+   "creator": "elliemcc11",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/29959705@N08/19157715178",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-192.webp",
+   "title": "Chocolate banana milkshake ingredients",
+   "creator": "Alexandra E Rust",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/69670601@N05/9771001476",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-green-kale-pineapple-milkshake-192.webp",
+   "title": "Green smoothie",
+   "creator": "Lablascovegmenu",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35022955@N06/8222465502",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-avocado-spinach-milkshake-192.webp",
+   "title": "green smoothie",
+   "creator": "Stacy Spensley",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/21001756@N06/8761977445",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-herbal-tea-192.webp",
+   "title": "White Tea",
+   "creator": "Forban300",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/64277901@N08/5872068364",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-hibiscus-tea-192.webp",
+   "title": "roselle tea (hibiscus tea), ローゼルティー(ハイビスカスティー)",
+   "creator": "T.Kiya",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/38217580@N05/15689044632",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-purple-tea-with-lemon-192.webp",
+   "title": "tea mint lemon",
+   "creator": "FoodImage",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/147117376@N07/29709403721",
+   "license": "pdm",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-flames-192.webp",
+   "title": "Nyama Choma @ Namanga",
+   "creator": "hktang",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/32054117@N02/4033034152",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-mains-192.webp",
+   "title": "Goan Fish Curry Rice plate",
+   "creator": "Joegoaukfishcurry2",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/51547452@N02/5790760526",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-comfort-192.webp",
+   "title": "Fried Chicken Wings",
+   "creator": "arnold | inuyaki",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/58819758@N00/4116997928",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-biting-192.webp",
+   "title": "Free grilling meat skewers photo",
+   "creator": null,
+   "source": "rawpixel",
+   "landing": "https://www.rawpixel.com/image/5904782/photo-image-public-domain-summer-food",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-seafood-192.webp",
+   "title": "Fried Fish",
+   "creator": "Rubber Dragon",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/65219016@N04/6069542301",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-salads-192.webp",
+   "title": "Free photo fresh salad bowl",
+   "creator": null,
+   "source": "rawpixel",
+   "landing": "https://www.rawpixel.com/image/5925656/photo-image-public-domain-plant-green",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-soups-192.webp",
+   "title": "Pumpkin soup bowl",
+   "creator": "Le living and co.",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/89292944@N05/8182668947",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-sides-192.webp",
+   "title": "french fries",
+   "creator": "waferboard",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/60944931@N00/5729028796",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-juices-192.webp",
+   "title": "Orange Juice",
+   "creator": "Yu. Samoilov",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/110751683@N02/13638538444",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-smoothies-192.webp",
+   "title": "Barcelona Smoothies",
+   "creator": "maltman23",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/67734410@N00/396284394",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-hot-drinks-192.webp",
+   "title": "Fresh cup of tea",
+   "creator": "DarkAura",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/81194226@N07/7740077532",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-cocktails-192.webp",
+   "title": "Strawberry Martini",
+   "creator": "daspunkt",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/30850308@N08/6957266058",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-shooters-192.webp",
+   "title": "Smirnoff and Shot Glass",
+   "creator": "wwarby",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/26782864@N00/11494010886",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-whisky-192.webp",
+   "title": "Whisky glasses",
+   "creator": "pilonjea",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/57796686@N00/8449824755",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-single-malt-192.webp",
+   "title": "Scapa 16 Year Old Single Malt Whisky, the Orkney Islands",
+   "creator": "Fareham Wine",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/62243473@N05/9953004026",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-gin-192.webp",
+   "title": "Gin and tonic at Morris Jones",
+   "creator": "ultrakml",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/34948727@N00/8207239477",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-vodka-tequila-192.webp",
+   "title": "Tequila Shot",
+   "creator": "Prayitno / Thank you for (12 millions +) view",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/34128007@N04/5296401970",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-cognac-192.webp",
+   "title": "Cognac Glasses",
+   "creator": "Didriks",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49889671@N03/10945076274",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-liqueurs-192.webp",
+   "title": "whiskey",
+   "creator": "canmustafaozdemir",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/128916554@N08/15561483507",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-wine-192.webp",
+   "title": "Red Wine Glass",
+   "creator": "André Karwath aka Aka",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=35268",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-soft-drinks-192.webp",
+   "title": "Basic Bar Selection Soft Drink",
+   "creator": "Didriks",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49889671@N03/14741609228",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-not-so-bitter-chicken-192.webp",
+   "title": "Confit Duck Leg and Slow Cooked Duck Breast with Cabbage - Bistro Vue",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/2460429343",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-beef-192.webp",
+   "title": "Meat Platter - Dips Tavern",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/414511038",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-goat-192.webp",
+   "title": "Wet-roasted Kid Goat - Tea Rooms of Yarck",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/2864627063",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-palak-mutton-192.webp",
+   "title": "Chicken spinach curry",
+   "creator": "pelican",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/85936780@N00/2518044089",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-orange-juice-192.webp",
+   "title": "There's no better start in the day than with a fresh glass of orange juice! 😁😋🍊",
+   "creator": "@yakobusan Jakob Montrasio",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/37803129@N00/22927732374",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-refreshing-palm-fruit-punch-192.webp",
+   "title": "coco 51 cocktails",
+   "creator": "goodiesfirst",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49215102@N00/4431304224",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/item-hot-lemon-water-192.webp",
+   "title": "Fit Splash",
+   "creator": "byJoeLodge",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/93223484@N00/4875205073",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-beer-192.webp",
+   "title": "Beer",
+   "creator": "Bjarte Sivertsen",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/44630577@N02/5078944899",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jack-daniels-192.webp",
+   "title": "xx:Jack Daniel's,xx:Jack Daniel's Old No. 7 Jack Daniel's Whiskey",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5099873089798",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jw-red-192.webp",
+   "title": "xx:JOHNNIE WALKER Johnnie Walker Red Scotch whisky",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000267014203",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-chivas-192.webp",
+   "title": "xx:Chivas Chivas Regal 12",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0080432400432",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jameson-192.webp",
+   "title": "xx:Jameson Jameson Irish Whiskey",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5011007003814",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-famous-grouse-192.webp",
+   "title": "xx:the-famous-grouse-scotch-whisky The Famous Grouse Scotch Whisky",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010314750008",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-ballantines-192.webp",
+   "title": "xx:Ballantine's Ballantine's Finest",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000299606070",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-grants-192.webp",
+   "title": "xx:william Grant Grant's Triple Wood Blended Scotch Whisky",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010327250007",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jim-beam-192.webp",
+   "title": "xx:Jim Beam Jim Beam Kentucky Straight Bourbon Whiskey",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0008068602536",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-talisker-192.webp",
+   "title": "xx:Talisker Storm Single Malt Scotch Whisky Talisker Storm",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000281032733",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-lagavulin-192.webp",
+   "title": "xx:Lagavulin Lagavulin 16 Year Old",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000281003627",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-macallan-192.webp",
+   "title": "Macallan 12 Years",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010314306946",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-glenfiddich-192.webp",
+   "title": "xx:Glenfiddich Glenfiddich 12 yr old Single Malt Scotch Whisky",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010327000176",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-singleton-192.webp",
+   "title": "xx:Dufftown Distillery,xx:THE SINGLETON The Singleton Single Malt Scotch Whisky Of Dufftown",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000281021621",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-grand-marnier-192.webp",
+   "title": "xx:grand-marnier Grand Marnier Cordon Rouge",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3018300004748",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-bombay-192.webp",
+   "title": "xx:Bombay Sapphire Bombay Sapphire London Dry Gin",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/7640175740030",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-gordons-192.webp",
+   "title": "xx:gordon-s Gordon’s Gin special london dry",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000289931502",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-hendricks-192.webp",
+   "title": "xx:Hendrick's Gin",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010327755014",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-malfy-192.webp",
+   "title": "xx:Pernod Ricard Italia Malfy",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000299296028",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-tanqueray-rangpur-192.webp",
+   "title": "xx:tanqueray Tanqueray Rangpur Lime",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000291025930",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-tanqueray-192.webp",
+   "title": "xx:Tanqueray Tanqueray Gin",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000281015248",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-absolut-192.webp",
+   "title": "xx:Absolut Absolut",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/7312040017355",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-belvedere-192.webp",
+   "title": "xx:Vodka Belvedere Organic Vodka",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5901867816641",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-grey-goose-192.webp",
+   "title": "xx:GREY GOOSE Vodka",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010677850100",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-smirnoff-192.webp",
+   "title": "xx:Smirnoff Smirnoff Red Vodka 700mL",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/9310495084067",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jose-cuervo-192.webp",
+   "title": "xx:José Cuervo Tequila Especial",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/7501035042131",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-martell-192.webp",
+   "title": "xx:MARTELL Cognac VSOP",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3219820005899",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-baileys-192.webp",
+   "title": "xx:Baileys Baileys",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5011013100217",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-bacardi-192.webp",
+   "title": "xx:Bacardi Barcadi Carta Blanca",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010677012638",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-campari-192.webp",
+   "title": "xx:campari Campari",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3057770000508",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-captain-spiced-192.webp",
+   "title": "xx:Captain Morgan Captain Morgan Spiced Gold",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000281025346",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-captain-gold-192.webp",
+   "title": "xx:Captain Morgan Captain Morgan Spiced Rum",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0087000002715",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-drambuie-192.webp",
+   "title": "xx:Drambuie Drambuie",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010391100703",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-fernet-192.webp",
+   "title": "xx:fernet-branca,xx:fratelli-branca Fernet Branca",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/8004400001317",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jagermeister-192.webp",
+   "title": "xx:jagermeister",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5998227598774",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-malibu-192.webp",
+   "title": "xx:Malibu Malibu",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010284100032",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-martini-bianco-192.webp",
+   "title": "xx:Bacardi-Martini Limited,xx:Martini Martini Bianco",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010677925006",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-martini-rosso-192.webp",
+   "title": "xx:martini &quot;50CL Martini Rosso 14.4 °&quot;",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3011932003301",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-southern-comfort-192.webp",
+   "title": "xx:jack-daniel-s,xx:southern-comfort Southern Comfort",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5099873015490",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-sambuca-192.webp",
+   "title": "xx:RAMAZZOTTI,xx:Ramazzotti Sambuca",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/8006550317089",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-guinness-192.webp",
+   "title": "xx:Guinness Guinness Foreign Extra Stout",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000213012017",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-heineken-zero-192.webp",
+   "title": "xx:Heineken Heineken 0.0",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/7802100003270",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-heineken-192.webp",
+   "title": "xx:Heineken Heineken Lager Beer",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0072890000224",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-corona-192.webp",
+   "title": "xx:Corona Corona Extra",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5014379014457",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-desperados-192.webp",
+   "title": "xx:Desperados BLE 65CL DESPERADOS 5.90%",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3119780266463",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-savanna-192.webp",
+   "title": "xx:Savanna Savanna Dry Premium 330Ml",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/6001108028044",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-smirnoff-ice-192.webp",
+   "title": "xx:Smirnoff Ice original",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5410316947053",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-coca-cola-zero-192.webp",
+   "title": "xx:Coca-Cola Coca-Cola Zero Sugar Kofeiiniton",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/6415600567220",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-pepsi-192.webp",
+   "title": "xx:pepsi Pepsi Wild Cherry Cola 20 Fluid Ounce Plastic Bottle",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0012000005596",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-mirinda-192.webp",
+   "title": "xx:Mirinda Mirinda Orange",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0012000002588",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-seven-up-192.webp",
+   "title": "xx:PepsiCo 7up",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/8902080002290",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-mountain-dew-192.webp",
+   "title": "xx:mountain-dew Mountain Dew Citrus Flavor Drink",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/4800016055375",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-red-bull-192.webp",
+   "title": "xx:Red Bull Red Bull Energy Drink",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/90162602",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-delmonte-192.webp",
+   "title": "xx:del-monte Del Monte orange juice",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010663807323",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-club-soda-192.webp",
+   "title": "xx:Schweppes Schweppes Slimline Tonic Water",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5449000133380",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-negroni-192.webp",
+   "title": "The start to this eve's Italian Affair: an Orangcio Negroni #cocktail",
+   "creator": "hanspetermeyer.com",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/9522129@N03/9229136148",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-old-fashioned-192.webp",
+   "title": "Old Fashioned cocktail at Kogo",
+   "creator": "Bex.Walton",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/7831824@N04/33466918454",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-margarita-192.webp",
+   "title": "Margarita-Cocktail mit Limette",
+   "creator": "ccnull.de Bilddatenbank",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/115225894@N07/54572119990",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-mojito-192.webp",
+   "title": "Mojito Cocktail",
+   "creator": "Dave Meier",
+   "source": "stocksnap",
+   "landing": "https://stocksnap.io/photo/mojito-cocktail-4178415E1A",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-cosmopolitan-192.webp",
+   "title": "Cosmopolitan Cocktail",
+   "creator": "}{enry",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/7891030@N08/52101277613",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-long-island-192.webp",
+   "title": "Long Island Iced Tea Cocktail",
+   "creator": "ccnull.de Bilddatenbank",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/115225894@N07/53471596251",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-whiskey-sour-192.webp",
+   "title": "Whiskey sour cocktail. A coupe glass with a tall thin stem, a dried orange slice floating on top, decorated with bitters drops.",
+   "creator": "Topher",
+   "source": "wordpress",
+   "landing": "https://wordpress.org/photos/photo/4866536b93/",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-gin-tonic-192.webp",
+   "title": "Gin and tonic at Morris Jones",
+   "creator": "ultrakml",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/34948727@N00/8207239477",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-cuba-libre-192.webp",
+   "title": "Cuba Libre Cocktail",
+   "creator": "ccnull.de Bilddatenbank",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/115225894@N07/54005485808",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-daiquiri-192.webp",
+   "title": "Daiquiri Cocktail",
+   "creator": "ccnull.de Bilddatenbank",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/115225894@N07/53441883099",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-tequila-sunrise-192.webp",
+   "title": "Tequila Sunrise",
+   "creator": "TheCulinaryGeek",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/72949902@N00/5084102035",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-blue-lagoon-192.webp",
+   "title": "Blue Lagoon",
+   "creator": "ptc24",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/66526627@N00/14736461582",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-bramble-192.webp",
+   "title": "Foraged bramble cocktail at Fallow",
+   "creator": "Bex.Walton",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/7831824@N04/51351650205",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-caipiroska-192.webp",
+   "title": "Caipirinha brasiliana, cocktail",
+   "creator": "Wine Dharma",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/31027007@N08/31469917712",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-screwdriver-192.webp",
+   "title": "Screwdriver cocktail, cocktail illustration",
+   "creator": null,
+   "source": "rawpixel",
+   "landing": "https://www.rawpixel.com/image/6754838/image-public-domain-illustrations-orange",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-sangria-192.webp",
+   "title": "Sangria",
+   "creator": "TheCulinaryGeek",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/72949902@N00/5084101513",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-mule-192.webp",
+   "title": "Moscow Mule cocktail, Wine Dharma",
+   "creator": "Wine Dharma",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/31027007@N08/41676218451",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-gold-rush-192.webp",
+   "title": "The appropriately named Gold Rush #cocktail: #Bourbon, lemon juice, honey syrup. Augmented with homemade lemon bitters.",
+   "creator": "Bryan Maleszyk",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/75573394@N00/26778229226",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-pink-lady-192.webp",
+   "title": "Pink Lady",
+   "creator": "WxMom",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/39456527@N00/6133696398",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-sparkling-192.webp",
+   "title": "Toasting Champagne",
+   "creator": "Waldo Jaquith",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/72362970@N00/89050759",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-jagerbomb-192.webp",
+   "title": "Jagerbombs",
+   "creator": "Ed.ward",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/44423341@N00/5696887715",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-ginger-192.webp",
+   "title": "Gin and Tonic cocktail with rosemary basil lemon peel, gin tonic drink recipe, free pic",
+   "creator": "Wine Dharma",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/31027007@N08/35441594065",
+   "license": "pdm",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "photo": "/tt/menu/cat-takeaways-192.webp",
+   "title": "Spaghetti Bolognese - Michaelangelo, Aspendale Gardens",
+   "creator": "avlxyz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10559879@N00/2145112149",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jd-honey-192.webp",
+   "title": "xx:Jack Daniel's Jack Daniels Honey 50ML",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0082184000359",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-gentleman-jack-192.webp",
+   "title": "Gentleman Jack doubke mellowed tennessee whiskey",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0082184038741",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jw-black-192.webp",
+   "title": "xx:Johnnie Walker Blended Scotch Whisky",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5000267024233",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-olmeca-192.webp",
+   "title": "xx:OLMECA olmeca tequila reposado",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0080432404270",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-amarula-192.webp",
+   "title": "xx:Amarula Amarula Raspberry",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/6001108101891",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-sheridans-192.webp",
+   "title": "File:Sheridan's.jpg",
+   "creator": "Adrião",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=1957539",
+   "license": "by-sa",
+   "version": "2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/"
+  },
+  {
+   "photo": "/tt/menu/bar-archers-192.webp",
+   "title": "Archers Peach Schnapps and Lemonade",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/5010103932592",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-windhoek-192.webp",
+   "title": "xx:Namibia Breweries Windhoek Premium Draught",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/6001760005391",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jw-blue-192.webp",
+   "title": "Merry Xmas Johnny Walker",
+   "creator": "Robert Varga Photographer",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/22080430@N03/2140159876",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-monkey-shoulder-192.webp",
+   "title": "Monkey Shoulder 1",
+   "creator": "PruittAllen",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/29609115@N07/14926300548",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-vat69-192.webp",
+   "title": "VAT 69",
+   "creator": "Ashok666",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/10222491@N06/5164418361",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-glenmorangie-192.webp",
+   "title": "Glenmorangie Companta Private Release Highland Single Malt Whisky",
+   "creator": "Fareham Wine",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/62243473@N05/12121066656",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-bushmills-192.webp",
+   "title": "Bushmills Black Bush Irish Whisky",
+   "creator": "Fareham Wine",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/62243473@N05/14433346208",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-beefeater-192.webp",
+   "title": "Bottle of dry gin.",
+   "creator": "tripleigrek",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/11473185@N03/1294602847",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-botanist-192.webp",
+   "title": "The Botanist Islay Dry Gin, Bruichladdich Distillery 46% 70cl",
+   "creator": "Fareham Wine",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/62243473@N05/19149991285",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-ciroc-192.webp",
+   "title": "Red Berry Ciroc with Cherry Splash",
+   "creator": "AJ Photographic Art",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/82448203@N04/8276678943",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-ketel-one-192.webp",
+   "title": "Ketel One ice sculptures",
+   "creator": "Didriks",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49889671@N03/5146444956",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-pilsner-192.webp",
+   "title": "Kenyan beer: Pilsner",
+   "creator": "shankar s.",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/77742560@N06/7512997918",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-tusker-192.webp",
+   "title": "Tusker Lager",
+   "creator": "Floydcommatyke",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=151613942",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en/"
+  },
+  {
+   "photo": "/tt/menu/bar-jw-gold-192.webp",
+   "title": "Johnnie Walker Gold Label Reserve",
+   "creator": "Iceman7840",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=16533504",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-jw-green-192.webp",
+   "title": "JW Greens",
+   "creator": "Iceman7840",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=16215679",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-tullamore-192.webp",
+   "title": "Tullamore DEW and Rocks Tumbler",
+   "creator": "Justin Ronan",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=74386378",
+   "license": "by-sa",
+   "version": "4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+   "photo": "/tt/menu/bar-c-spritz-192.webp",
+   "title": "Aperol spritz as the sun goes down",
+   "creator": "Winniepix",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/18181501@N00/16537178567",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  }
+ ]
+}
