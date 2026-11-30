@@ -1,6 +1,6 @@
 // Small, fast web copies of Triple Two's own photos and logo (public/tt/).
 // Source files: public/hero.jpeg (the bar), public/logo.jpg (white on black),
-// plus any photos dropped in public/tt/src/. Re-run after adding photos.
+// plus a folder of venue photos (see below). Re-run after adding photos.
 //   node scripts/brand/make-assets.mjs
 
 import { mkdirSync, readdirSync, existsSync } from 'node:fs';
@@ -51,12 +51,17 @@ for (const s of [48, 192, 512]) {
     .png().toFile(pub(`tt/icon-${s}.png`));
 }
 
-// Extra photos (Instagram exports etc.): public/tt/src/*.jpg → public/tt/photos/<name>-{640,1200}.webp
-if (existsSync(pub('tt/src'))) {
+// Venue photos: a folder of JPEGs (iPhone HEIC → JPEG first; originals stay out of the repo)
+// → public/tt/photos/<name>-{480,960}.webp. Pass the folder as the first argument; defaults
+// to public/tt/src/. File names become the photo names (pool-table.jpg → pool-table-960.webp).
+const srcDir = process.argv[2] ?? pub('tt/src');
+if (existsSync(srcDir)) {
   mkdirSync(pub('tt/photos'), { recursive: true });
-  for (const f of readdirSync(pub('tt/src')).filter((f) => /\.(jpe?g|png|webp|heic)$/i.test(f))) {
+  for (const f of readdirSync(srcDir).filter((f) => /\.(jpe?g|png|webp)$/i.test(f))) {
     const name = f.replace(/\.[^.]+$/, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
-    for (const w of [640, 1200]) await sharp(pub(`tt/src/${f}`)).rotate().resize({ width: w, withoutEnlargement: true }).webp({ quality: 72 }).toFile(pub(`tt/photos/${name}-${w}.webp`));
+    for (const w of [480, 960]) {
+      await sharp(`${srcDir}/${f}`).rotate().resize({ width: w, withoutEnlargement: true }).webp({ quality: 70 }).toFile(pub(`tt/photos/${name}-${w}.webp`));
+    }
   }
 }
 console.log('done');

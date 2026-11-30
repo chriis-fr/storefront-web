@@ -12,6 +12,14 @@ import { BRAND, instagram, telHref, whatsappLink } from '@/lib/brand';
 
 export const revalidate = 60;
 
+// Triple Two's own photos of the venue (public/tt/photos, made by scripts/brand/make-assets.mjs).
+const SPACES = [
+  { photo: 'lounge', title: 'The lounge', line: 'High tables, low lights, the bar close by', alt: 'The lounge with high tables and the bar' },
+  { photo: 'pool-table', title: 'Pool & games', line: 'A table that never stays empty for long', alt: 'Guests playing pool under the lamps' },
+  { photo: 'terrace', title: 'The terrace', line: 'Barrel tables and fresh air', alt: 'Outdoor terrace with barrel tables' },
+  { photo: 'courtyard', title: 'The courtyard', line: 'String lights and evenings outside', alt: 'The courtyard at night under string lights' },
+];
+
 // Menu sections featured on the home page, in this order (only those that exist).
 const FEATURED_TABS = ['flames', 'mains', 'burgers', 'cocktails', 'juices', 'whisky', 'wine', 'smoothies', 'seafood'];
 
@@ -104,7 +112,7 @@ export default async function HomePage() {
 
       {/* ── 222 Flames feature ── */}
       <section className="tt-split">
-        <div className="tt-split__media"><img src="/tt/hero-bar-900.webp" alt="" loading="lazy" /></div>
+        <div className="tt-split__media"><img src="/tt/menu/cat-flames-640.webp" alt="Nyama choma with greens" loading="lazy" /></div>
         <div className="tt-split__copy">
           <span className="tt-eyebrow">222 Flames</span>
           <h2>Nyama choma, done properly</h2>
@@ -112,6 +120,40 @@ export default async function HomePage() {
           <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
             <Link href="/menu/flames" className="button">See 222 Flames</Link>
             <Link href="/menu/cocktails" className="button secondary">Bar menu</Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ── Spaces ── */}
+      <section className="tt-section">
+        <div className="container">
+          <div className="tt-section__head">
+            <div>
+              <span className="tt-eyebrow">Inside and out</span>
+              <h2>Pick your spot</h2>
+            </div>
+          </div>
+          <div className="tt-spaces">
+            {SPACES.map((s) => (
+              <figure key={s.photo} className="tt-space">
+                <img src={`/tt/photos/${s.photo}-480.webp`} srcSet={`/tt/photos/${s.photo}-480.webp 480w, /tt/photos/${s.photo}-960.webp 960w`} sizes="(max-width: 640px) 80vw, 25vw" alt={s.alt} loading="lazy" decoding="async" />
+                <figcaption><strong>{s.title}</strong><span>{s.line}</span></figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── The bar ── */}
+      <section className="tt-split tt-split--flip">
+        <div className="tt-split__media"><img src="/tt/photos/back-bar-960.webp" alt="The lit back bar, shelves of spirits and wine" loading="lazy" /></div>
+        <div className="tt-split__copy">
+          <span className="tt-eyebrow">The bar</span>
+          <h2>A wall of good bottles</h2>
+          <p className="muted">Whisky by the tot or the bottle, gin and tonics, wine, ice-cold beer and cocktails — every price straight from our till.</p>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+            <Link href="/menu/cocktails" className="button">Cocktails</Link>
+            <Link href="/menu/whisky" className="button secondary">Whisky</Link>
           </div>
         </div>
       </section>
@@ -146,7 +188,14 @@ export default async function HomePage() {
               })}
             </div>
           ) : (
-            <p className="muted tt-empty">Events and special nights are announced here and on Instagram.</p>
+            <div className="tt-whatson-empty">
+              <img src="/tt/photos/pool-night-480.webp" alt="Friends playing pool at Triple Two" loading="lazy" decoding="async" />
+              <div>
+                <h3>Rack them up</h3>
+                <p className="muted">The pool table is open and the game is on the big screen. Events and special nights are announced here and on Instagram.</p>
+                {instagram && <a className="tt-link" href={instagram.url} target="_blank" rel="noopener noreferrer">Follow @{instagram.handle} →</a>}
+              </div>
+            </div>
           )}
         </div>
       </section>
@@ -181,9 +230,13 @@ export default async function HomePage() {
               </a>
             )}
           </div>
-          <div className="tt-gallery">
-            {content.gallery.slice(0, 8).map((p, i) => <img key={p.src + i} src={p.src} alt={p.alt ?? ''} loading="lazy" />)}
-          </div>
+          {content.gallery.length > 0 ? (
+            <div className="tt-gallery">
+              {content.gallery.slice(0, 8).map((p, i) => <img key={p.src + i} src={p.src} alt={p.alt ?? ''} loading="lazy" decoding="async" />)}
+            </div>
+          ) : (
+            <p className="muted tt-empty">New photos from the floor go up on Instagram first — follow along for tonight&rsquo;s plates, pours and parties.</p>
+          )}
         </div>
       </section>
 
@@ -191,6 +244,7 @@ export default async function HomePage() {
       <section className="tt-section tt-section--alt" id="visit">
         <div className="container tt-visit">
           <div>
+            <img className="tt-visit__photo" src="/tt/photos/courtyard-evening-960.webp" alt="Evening in the courtyard under string lights" loading="lazy" decoding="async" />
             <span className="tt-eyebrow">Find us</span>
             <h2>Visit {BRAND.name}</h2>
             <p className="muted" style={{ fontSize: '1.05rem' }}>{BRAND.address}</p>

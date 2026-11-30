@@ -1,13 +1,8 @@
 {
-  "_note": "Fallback only. Live content is edited from the duka Telegram bot and read from SITE_CONTENT_URL. Opening hours stay empty (hidden on the site) until Triple Two confirms them.",
+  "_note": "Fallback only. Live content is edited from the duka Telegram bot and read from SITE_CONTENT_URL. Opening hours stay empty (hidden on the site) until Triple Two confirms them. The gallery shows only photos staff send to the bot (/photo); the venue photos are already used in the page's own sections.",
   "banner": null,
   "specials": [],
   "events": [],
   "hours": [],
-  "gallery": [
-    {
-      "src": "/tt/hero-bar-900.webp",
-      "alt": "The bar at night"
-    }
-  ]
+  "gallery": []
 }

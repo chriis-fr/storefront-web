@@ -45,7 +45,7 @@ function normalise(raw: Partial<SiteContent> | null | undefined): SiteContent {
     specials: Array.isArray(raw?.specials) ? raw!.specials : [],
     events: Array.isArray(raw?.events) ? raw!.events : [],
     hours: Array.isArray(raw?.hours) && raw!.hours.length ? raw!.hours : base.hours,
-    gallery: Array.isArray(raw?.gallery) && raw!.gallery.length ? raw!.gallery : base.gallery,
+    gallery: Array.isArray(raw?.gallery) ? raw!.gallery : base.gallery,
     updatedAt: raw?.updatedAt ?? null,
   };
 }

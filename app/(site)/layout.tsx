@@ -1,3 +1,4 @@
+import '../tt-landing.css';
 import { Header } from '@/components/layout/header';
 import { Footer } from '@/components/layout/footer';
 import { PwaRegister } from '@/components/pwa-register';
