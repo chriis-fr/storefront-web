@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
-import { Cormorant_Garamond, Inter, Oswald } from 'next/font/google';
+import { Inter, Oswald } from 'next/font/google';
+import localFont from 'next/font/local';
 import './globals.css';
 import './tt.css';
 import './lux.css';
@@ -14,7 +15,18 @@ export const viewport: Viewport = {
 };
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
-const serif = Cormorant_Garamond({ subsets: ['latin'], display: 'swap', variable: '--font-serif', weight: ['500', '600'], style: ['normal', 'italic'] });
+// The menu's serif, self-hosted (SIL Open Font License) so builds never depend on
+// reaching fonts.googleapis.com — the duka build server failed to fetch it once.
+const serif = localFont({
+  src: [
+    { path: './fonts/cormorant-garamond-latin-500-normal.woff2', weight: '500', style: 'normal' },
+    { path: './fonts/cormorant-garamond-latin-600-normal.woff2', weight: '600', style: 'normal' },
+    { path: './fonts/cormorant-garamond-latin-500-italic.woff2', weight: '500', style: 'italic' },
+  ],
+  display: 'swap',
+  variable: '--font-serif',
+  fallback: ['Georgia', 'Times New Roman', 'serif'],
+});
 const oswald = Oswald({ subsets: ['latin'], display: 'swap', variable: '--font-oswald', weight: ['400', '500', '600'] });
 
 const title = `${BRAND.longName} — ${BRAND.tagline}`;
