@@ -16,6 +16,11 @@ export const MENU_TAG = 'chains-menu';
 type OnlineItem = { id: string; name: string; description?: string | null; price: number; imageUrl?: string | null; categoryName?: string | null; subcategoryName?: string | null; stock?: number | null };
 
 async function loadBoard(): Promise<BoardItem[] | null> {
+  // Development only: preview the menu from a saved till price list (e.g. tests/fixtures/tripletwo-pos.json).
+  if (process.env.NODE_ENV !== 'production' && process.env.MENU_BOARD_FILE) {
+    const { readFile } = await import('node:fs/promises');
+    return JSON.parse(await readFile(process.env.MENU_BOARD_FILE, 'utf8')) as BoardItem[];
+  }
   if (!HAS_CHAINS) return null;
   try {
     const board = await chainsGet<{ items: BoardItem[] }>('/pos/public/menu/board', { revalidate: 60, tags: [MENU_TAG] });

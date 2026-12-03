@@ -4,7 +4,7 @@
 import printed from './printed.json';
 import links from './links.json';
 import photos from './photos.json';
-import { GROUP_LABEL, HIDE_FROM_MENU, MISFILED, POS_TABS, PRINTED_TABS, UNMATCHED_PRICE, type MenuGroup } from './config';
+import { GROUP_LABEL, HIDE_FROM_MENU, MISFILED, POS_TABS, sectionFor, sectionRank, PRINTED_TABS, UNMATCHED_PRICE, type MenuGroup } from './config';
 import { bestMatch, displayName, splitSize, type BoardItem } from './match';
 
 export type MenuPrice = {
@@ -28,10 +28,10 @@ export type MenuItem = {
   imageGeneric?: boolean;
   /** Triple Two's own photo, exactly as printed: shown whole, never cropped. */
   imageOwn?: boolean;
-  /** What the 3D view shows: a cut-out standing on the pedestal, or the photo as a floating card. */
-  stage?: { kind: 'cut' | 'card'; src: string } | null;
   /** Till id when the same item can be ordered on the online shop. */
   orderId?: string;
+  /** Sub-heading inside a bar tab (Scotch / Irish, Red / White…), set by sectionFor. */
+  section?: string;
 };
 
 export type MenuTab = { id: string; name: string; group: MenuGroup; blurb?: string; items: MenuItem[] };
@@ -156,21 +156,22 @@ function tillTab(items: BoardItem[], idPrefix: string, tabId: string): MenuItem[
       };
     })
     .filter((r) => r.prices.some((p) => !p.soldOut))
-    .sort((a, b) => a.name.localeCompare(b.name));
+    .map((r) => ({ ...r, section: sectionFor(tabId, r.name) }))
+    .sort((a, b) => sectionRank(tabId, a.section) - sectionRank(tabId, b.section) || a.name.localeCompare(b.name));
 }
 
 // ─── Photos ───────────────────────────────────────────────────────────────────
 
-type Photo = { s: string; l: string; stage?: { kind: 'cut' | 'card'; src: string }; own?: boolean };
+type Photo = { s: string; l: string; own?: boolean };
 type Photos = Record<string, Photo>;
 const BRANDS = (photos.brands as Array<{ key: string; match: string; cocktail: boolean }>).map((b) => ({ ...b, re: new RegExp(b.match, 'i') }));
 
 /** The till's own photo first, then the item's photo, then the category's. */
-function photoFor(tabId: string, tillImage: string | null | undefined, own: Photo | undefined): Pick<MenuItem, 'image' | 'imageLarge' | 'imageGeneric' | 'imageOwn' | 'stage'> {
-  if (tillImage) return { image: tillImage, imageLarge: tillImage, stage: { kind: 'card', src: tillImage } };
-  if (own) return { image: own.s, imageLarge: own.l, imageOwn: own.own, stage: own.stage ?? { kind: 'card', src: own.l } };
+function photoFor(tabId: string, tillImage: string | null | undefined, own: Photo | undefined): Pick<MenuItem, 'image' | 'imageLarge' | 'imageGeneric' | 'imageOwn'> {
+  if (tillImage) return { image: tillImage, imageLarge: tillImage };
+  if (own) return { image: own.s, imageLarge: own.l, imageOwn: own.own };
   const cat = (photos.cats as Photos)[tabId];
-  return cat ? { image: cat.s, imageLarge: cat.l, imageGeneric: true, imageOwn: cat.own, stage: cat.stage ?? { kind: 'card', src: cat.l } } : { image: null };
+  return cat ? { image: cat.s, imageLarge: cat.l, imageGeneric: true, imageOwn: cat.own } : { image: null };
 }
 
 /** Bottle or cocktail photo for a bar row, by its till name (cocktail photos only in cocktail tabs). */

@@ -2,30 +2,29 @@
 import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { BRAND, telHref } from '@/lib/brand';
-import { StageScript } from '@/components/tt/menu-parts';
 
-// The QR menu's own frame: logo, call, order online. No shop header, cart or
-// client scripts, so it opens fast on a weak phone signal.
+// The QR menu's own frame: the 222 mark, call, and a way back to the site. No shop
+// header, cart or client scripts, so it opens fast on a weak phone signal.
 export default function MenuLayout({ children }: { children: React.ReactNode }) {
   const phone = BRAND.phones[0];
   return (
-    <div className="tt-menu">
-      <header className="tt-menu__top">
-        <Link href="/menu" className="tt-menu__brand" aria-label="Menu home">
-          <img src={BRAND.logo.whiteSmall} alt={BRAND.longName} width={48} height={40} />
-          <span>Menu</span>
+    <div className="lx-menu">
+      <header className="lx-top">
+        <Link href="/menu" className="lx-top__brand" aria-label="The menu">
+          <img src={BRAND.logo.whiteSmall} alt={BRAND.longName} width={40} height={48} />
         </Link>
-        <div className="tt-menu__actions">
-          {phone && <a href={telHref(phone)} className="tt-icon-btn" aria-label={`Call ${phone}`}><Phone size={17} /></a>}
-          <Link href="/" className="tt-menu__site" prefetch={false}>Our site</Link>
+        <Link href="/menu" className="lx-top__title">Menu</Link>
+        <div className="lx-top__actions">
+          {phone && <a href={telHref(phone)} className="lx-icon-btn" aria-label={`Call ${phone}`}><Phone size={16} /></a>}
+          <Link href="/" className="lx-textlink" prefetch={false}>Our site</Link>
         </div>
       </header>
       <main>{children}</main>
-      <footer className="tt-menu__foot">
-        <p>Prices in Kenya shillings, as charged at the till. Ask your server about allergens.</p>
+      <footer className="lx-foot">
+        <img src={BRAND.logo.whiteSmall} alt="" width={32} height={38} />
+        <p>Prices in Kenya shillings, as charged at the till. Please tell your server about any allergies.</p>
         <p><Link href="/" prefetch={false}>{BRAND.longName}</Link> · {BRAND.address} · <Link href="/menu/credits" prefetch={false}>Photo credits</Link></p>
       </footer>
-      <StageScript />
     </div>
   );
 }

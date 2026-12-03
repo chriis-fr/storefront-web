@@ -53,7 +53,7 @@ export const POS_TABS: BarTab[] = [
  * Till items that are never menu items, whatever category they were filed under
  * (the till has "ROOM DISCOUNT 4000" under BEERS and "ROOM" under CANS).
  */
-export const HIDE_FROM_MENU: RegExp[] = [/\broom\b/i, /corkage|cockage|corckage/i, /\bdisc(ount)?\b\.?/i, /refundable/i, /breakage/i, /\bfee\b/i, /\bvape\b/i];
+export const HIDE_FROM_MENU: RegExp[] = [/\broom\b/i, /corkage|cockage|corckage/i, /\bdisc(ount)?\b\.?/i, /refundable/i, /breakage/i, /\bfee\b/i, /\bvape\b/i, /\bfree\b/i];
 
 /**
  * Food the till files under a drinks category ("Chicken Curry" under GIN, "Fish Fillet"
@@ -68,3 +68,41 @@ export const GROUP_LABEL: Record<MenuGroup, string> = { food: 'Food', drinks: 'J
  * sees a price the till won't charge. 'printed' falls back to the printed price.
  */
 export const UNMATCHED_PRICE: 'hide' | 'printed' = 'hide';
+
+// ─── Sub-headings inside bar tabs ────────────────────────────────────────────
+// A hotel-style drinks list: whisky by origin, wine by colour, beer by bottle or can.
+// First matching rule wins; a tab without rules has no sub-headings.
+
+type SectionRule = [label: string, match: RegExp];
+const SECTIONS: Record<string, SectionRule[]> = {
+  whisky: [
+    ['Irish', /jameson|tullamore|bushmill|black barrel/i],
+    ['American', /jack|jd\b|jim beam|bourbon|gentleman/i],
+    ['Scotch', /./],
+  ],
+  wine: [
+    ['Sparkling', /sparkling|prosecco|brut|champagne|spumante|moscato d|cava/i],
+    ['Rosé', /ros[eé]\b|blush|pink/i],
+    ['White', /white|blanc|chardonnay|cardonnay|sauvignon|pinot gri|riesling|trebbiano|trebiano|bianco|chenin|semillon/i],
+    ['Red', /./],
+  ],
+  beer: [
+    ['Alcohol-free', /zero|0\.0|non.?alc/i],
+    ['Ciders & premixes', /cider|savann|hunters|snapp?\b|\bice\b|gin|\bko\b|guarana|punch|ndimu|gordon/i],
+    ['Stouts & malts', /guin+es+|stout|malt/i],
+    ['Lagers', /./],
+  ],
+  'vodka-tequila': [
+    ['Tequila', /tequila|patron|don ?julio|cuervo|olmeca|camino/i],
+    ['Vodka', /./],
+  ],
+};
+
+export function sectionFor(tabId: string, name: string): string | undefined {
+  return SECTIONS[tabId]?.find(([, re]) => re.test(name))?.[0];
+}
+
+export function sectionRank(tabId: string, section: string | undefined): number {
+  const i = SECTIONS[tabId]?.findIndex(([label]) => label === section) ?? -1;
+  return i < 0 ? 99 : i;
+}

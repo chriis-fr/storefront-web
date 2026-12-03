@@ -59,12 +59,11 @@ describe('without a till (demo)', () => {
 });
 
 describe('photos', () => {
-  it('Triple Two’s own burger photos are used as printed, whole and uncut in the list', () => {
+  it('Triple Two’s own burger photos are used as printed, whole, in the list and enlarged', () => {
     const boss = item('burgers', 'the-boss-burger');
     expect(boss.image).toBe('/tt/menu/item-the-boss-burger-192.webp');
     expect(boss.imageLarge).toBe('/tt/menu/item-the-boss-burger-orig.webp');
     expect(boss.imageOwn).toBe(true);
-    expect(boss.stage).toEqual({ kind: 'cut', src: '/tt/menu/item-the-boss-burger-cut.webp' });
   });
   it('bar rows get their brand photo from the till name', () => {
     const captain = tab('liqueurs').items.find((i) => i.name === 'Captain Gold')!;
@@ -83,7 +82,7 @@ describe('photos', () => {
   });
   it('every photo file the menu points at exists', async () => {
     const { existsSync } = await import('node:fs');
-    const all = menu.tabs.flatMap((t) => t.items.flatMap((i) => [i.image, i.imageLarge, i.stage?.src])).filter(Boolean) as string[];
+    const all = menu.tabs.flatMap((t) => t.items.flatMap((i) => [i.image, i.imageLarge])).filter(Boolean) as string[];
     const missing = [...new Set(all)].filter((src) => src.startsWith('/') && !existsSync(`public${src}`));
     expect(missing).toEqual([]);
   });

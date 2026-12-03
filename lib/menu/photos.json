@@ -2,1679 +2,847 @@
  "items": {
   "chicken-kienyeji": {
    "s": "/tt/menu/item-chicken-kienyeji-192.webp",
-   "l": "/tt/menu/item-chicken-kienyeji-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-chicken-kienyeji-640.webp"
-   }
+   "l": "/tt/menu/item-chicken-kienyeji-640.webp"
   },
   "pork": {
    "s": "/tt/menu/item-pork-192.webp",
-   "l": "/tt/menu/item-pork-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-pork-640.webp"
-   }
+   "l": "/tt/menu/item-pork-640.webp"
   },
   "thai-chicken-wrap": {
    "s": "/tt/menu/item-thai-chicken-wrap-192.webp",
-   "l": "/tt/menu/item-thai-chicken-wrap-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-thai-chicken-wrap-640.webp"
-   }
+   "l": "/tt/menu/item-thai-chicken-wrap-640.webp"
   },
   "zanzibari-coconut-curry-fish-or-chicken": {
    "s": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-192.webp",
-   "l": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-640.webp"
-   }
+   "l": "/tt/menu/item-zanzibari-coconut-curry-fish-or-chicken-640.webp"
   },
   "masala-chicken": {
    "s": "/tt/menu/item-masala-chicken-192.webp",
-   "l": "/tt/menu/item-masala-chicken-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-masala-chicken-640.webp"
-   }
+   "l": "/tt/menu/item-masala-chicken-640.webp"
   },
   "pepper-steak": {
    "s": "/tt/menu/item-pepper-steak-192.webp",
-   "l": "/tt/menu/item-pepper-steak-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-pepper-steak-640.webp"
-   }
+   "l": "/tt/menu/item-pepper-steak-640.webp"
   },
   "butter-chicken-mains": {
    "s": "/tt/menu/item-butter-chicken-mains-192.webp",
-   "l": "/tt/menu/item-butter-chicken-mains-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-butter-chicken-mains-640.webp"
-   }
+   "l": "/tt/menu/item-butter-chicken-mains-640.webp"
   },
   "honey-mustard-chicken-sandwich": {
    "s": "/tt/menu/item-honey-mustard-chicken-sandwich-192.webp",
-   "l": "/tt/menu/item-honey-mustard-chicken-sandwich-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-honey-mustard-chicken-sandwich-640.webp"
-   }
+   "l": "/tt/menu/item-honey-mustard-chicken-sandwich-640.webp"
   },
   "pasta-primo": {
    "s": "/tt/menu/item-pasta-primo-192.webp",
-   "l": "/tt/menu/item-pasta-primo-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-pasta-primo-640.webp"
-   }
+   "l": "/tt/menu/item-pasta-primo-640.webp"
   },
   "chicken-campagnola": {
    "s": "/tt/menu/item-chicken-campagnola-192.webp",
-   "l": "/tt/menu/item-chicken-campagnola-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-chicken-campagnola-640.webp"
-   }
+   "l": "/tt/menu/item-chicken-campagnola-640.webp"
   },
   "sweet-and-sour-chicken": {
    "s": "/tt/menu/item-sweet-and-sour-chicken-192.webp",
-   "l": "/tt/menu/item-sweet-and-sour-chicken-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-sweet-and-sour-chicken-640.webp"
-   }
+   "l": "/tt/menu/item-sweet-and-sour-chicken-640.webp"
   },
   "butter-chicken": {
    "s": "/tt/menu/item-butter-chicken-192.webp",
-   "l": "/tt/menu/item-butter-chicken-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-butter-chicken-640.webp"
-   }
+   "l": "/tt/menu/item-butter-chicken-640.webp"
   },
   "paneer-butter-masala": {
    "s": "/tt/menu/item-paneer-butter-masala-192.webp",
-   "l": "/tt/menu/item-paneer-butter-masala-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-paneer-butter-masala-640.webp"
-   }
+   "l": "/tt/menu/item-paneer-butter-masala-640.webp"
   },
   "spaghetti-bolognese": {
    "s": "/tt/menu/item-spaghetti-bolognese-192.webp",
-   "l": "/tt/menu/item-spaghetti-bolognese-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-spaghetti-bolognese-640.webp"
-   }
+   "l": "/tt/menu/item-spaghetti-bolognese-640.webp"
   },
   "english-breakfast": {
    "s": "/tt/menu/item-english-breakfast-192.webp",
-   "l": "/tt/menu/item-english-breakfast-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-english-breakfast-640.webp"
-   }
+   "l": "/tt/menu/item-english-breakfast-640.webp"
   },
   "prime-burger": {
    "s": "/tt/menu/item-prime-burger-192.webp",
-   "l": "/tt/menu/item-prime-burger-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-prime-burger-640.webp"
-   }
+   "l": "/tt/menu/item-prime-burger-640.webp"
   },
   "cajun-chicken-wrap": {
    "s": "/tt/menu/item-cajun-chicken-wrap-192.webp",
-   "l": "/tt/menu/item-cajun-chicken-wrap-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-cajun-chicken-wrap-640.webp"
-   }
+   "l": "/tt/menu/item-cajun-chicken-wrap-640.webp"
   },
   "classic-chicken-burger": {
    "s": "/tt/menu/item-classic-chicken-burger-192.webp",
-   "l": "/tt/menu/item-classic-chicken-burger-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-classic-chicken-burger-640.webp"
-   }
+   "l": "/tt/menu/item-classic-chicken-burger-640.webp"
   },
   "glazed-chicken-wings": {
    "s": "/tt/menu/item-glazed-chicken-wings-192.webp",
-   "l": "/tt/menu/item-glazed-chicken-wings-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-glazed-chicken-wings-640.webp"
-   }
+   "l": "/tt/menu/item-glazed-chicken-wings-640.webp"
   },
   "passion-chicken-wings": {
    "s": "/tt/menu/item-passion-chicken-wings-192.webp",
-   "l": "/tt/menu/item-passion-chicken-wings-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-passion-chicken-wings-640.webp"
-   }
+   "l": "/tt/menu/item-passion-chicken-wings-640.webp"
   },
   "spiced-beef-skewers-5-pcs": {
    "s": "/tt/menu/item-spiced-beef-skewers-5-pcs-192.webp",
-   "l": "/tt/menu/item-spiced-beef-skewers-5-pcs-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-spiced-beef-skewers-5-pcs-640.webp"
-   }
+   "l": "/tt/menu/item-spiced-beef-skewers-5-pcs-640.webp"
   },
   "chili-beef-strips": {
    "s": "/tt/menu/item-chili-beef-strips-192.webp",
-   "l": "/tt/menu/item-chili-beef-strips-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-chili-beef-strips-640.webp"
-   }
+   "l": "/tt/menu/item-chili-beef-strips-640.webp"
   },
   "teriyaki-choma-sausage": {
    "s": "/tt/menu/item-teriyaki-choma-sausage-192.webp",
-   "l": "/tt/menu/item-teriyaki-choma-sausage-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-teriyaki-choma-sausage-640.webp"
-   }
+   "l": "/tt/menu/item-teriyaki-choma-sausage-640.webp"
   },
   "pork-ndani": {
    "s": "/tt/menu/item-pork-ndani-192.webp",
-   "l": "/tt/menu/item-pork-ndani-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-pork-ndani-640.webp"
-   }
+   "l": "/tt/menu/item-pork-ndani-640.webp"
   },
   "fish-fingers": {
    "s": "/tt/menu/item-fish-fingers-192.webp",
-   "l": "/tt/menu/item-fish-fingers-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-fish-fingers-640.webp"
-   }
+   "l": "/tt/menu/item-fish-fingers-640.webp"
   },
   "poussin-fish": {
    "s": "/tt/menu/item-poussin-fish-192.webp",
-   "l": "/tt/menu/item-poussin-fish-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-poussin-fish-640.webp"
-   }
+   "l": "/tt/menu/item-poussin-fish-640.webp"
   },
   "chicken-nuggets": {
    "s": "/tt/menu/item-chicken-nuggets-192.webp",
-   "l": "/tt/menu/item-chicken-nuggets-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-chicken-nuggets-640.webp"
-   }
+   "l": "/tt/menu/item-chicken-nuggets-640.webp"
   },
   "whole-lake-tilapia-dry-or-wet": {
    "s": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-192.webp",
-   "l": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-640.webp"
-   }
+   "l": "/tt/menu/item-whole-lake-tilapia-dry-or-wet-640.webp"
   },
   "traditional-fish-and-chips": {
    "s": "/tt/menu/item-traditional-fish-and-chips-192.webp",
-   "l": "/tt/menu/item-traditional-fish-and-chips-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-traditional-fish-and-chips-640.webp"
-   }
+   "l": "/tt/menu/item-traditional-fish-and-chips-640.webp"
   },
   "ocean-snapper-medallion": {
    "s": "/tt/menu/item-ocean-snapper-medallion-192.webp",
-   "l": "/tt/menu/item-ocean-snapper-medallion-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-ocean-snapper-medallion-640.webp"
-   }
+   "l": "/tt/menu/item-ocean-snapper-medallion-640.webp"
   },
   "fish-masala": {
    "s": "/tt/menu/item-fish-masala-192.webp",
-   "l": "/tt/menu/item-fish-masala-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-fish-masala-640.webp"
-   }
+   "l": "/tt/menu/item-fish-masala-640.webp"
   },
   "howling-wolf-salad": {
    "s": "/tt/menu/item-howling-wolf-salad-192.webp",
-   "l": "/tt/menu/item-howling-wolf-salad-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-howling-wolf-salad-640.webp"
-   }
+   "l": "/tt/menu/item-howling-wolf-salad-640.webp"
   },
   "chicken-caesar-salad": {
    "s": "/tt/menu/item-chicken-caesar-salad-192.webp",
-   "l": "/tt/menu/item-chicken-caesar-salad-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-chicken-caesar-salad-640.webp"
-   }
+   "l": "/tt/menu/item-chicken-caesar-salad-640.webp"
   },
   "chicken-salad": {
    "s": "/tt/menu/item-chicken-salad-192.webp",
-   "l": "/tt/menu/item-chicken-salad-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-chicken-salad-640.webp"
-   }
+   "l": "/tt/menu/item-chicken-salad-640.webp"
   },
   "greek-salad": {
    "s": "/tt/menu/item-greek-salad-192.webp",
-   "l": "/tt/menu/item-greek-salad-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-greek-salad-640.webp"
-   }
+   "l": "/tt/menu/item-greek-salad-640.webp"
   },
   "tomato-cappuccino-with-basil": {
    "s": "/tt/menu/item-tomato-cappuccino-with-basil-192.webp",
-   "l": "/tt/menu/item-tomato-cappuccino-with-basil-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-tomato-cappuccino-with-basil-640.webp"
-   }
+   "l": "/tt/menu/item-tomato-cappuccino-with-basil-640.webp"
   },
   "chicken-mushroom-soup": {
    "s": "/tt/menu/item-chicken-mushroom-soup-192.webp",
-   "l": "/tt/menu/item-chicken-mushroom-soup-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-chicken-mushroom-soup-640.webp"
-   }
+   "l": "/tt/menu/item-chicken-mushroom-soup-640.webp"
   },
   "butter-nut-soup": {
    "s": "/tt/menu/item-butter-nut-soup-192.webp",
-   "l": "/tt/menu/item-butter-nut-soup-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-butter-nut-soup-640.webp"
-   }
+   "l": "/tt/menu/item-butter-nut-soup-640.webp"
   },
   "crunchy-slim-fries": {
    "s": "/tt/menu/item-crunchy-slim-fries-192.webp",
-   "l": "/tt/menu/item-crunchy-slim-fries-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-crunchy-slim-fries-640.webp"
-   }
+   "l": "/tt/menu/item-crunchy-slim-fries-640.webp"
   },
   "poussin-chips": {
    "s": "/tt/menu/item-poussin-chips-192.webp",
-   "l": "/tt/menu/item-poussin-chips-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-poussin-chips-640.webp"
-   }
+   "l": "/tt/menu/item-poussin-chips-640.webp"
   },
   "potato-wedges": {
    "s": "/tt/menu/item-potato-wedges-192.webp",
-   "l": "/tt/menu/item-potato-wedges-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-potato-wedges-640.webp"
-   }
+   "l": "/tt/menu/item-potato-wedges-640.webp"
   },
   "roast-potatoes": {
    "s": "/tt/menu/item-roast-potatoes-192.webp",
-   "l": "/tt/menu/item-roast-potatoes-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-roast-potatoes-640.webp"
-   }
+   "l": "/tt/menu/item-roast-potatoes-640.webp"
   },
   "mashed-potatoes": {
    "s": "/tt/menu/item-mashed-potatoes-192.webp",
-   "l": "/tt/menu/item-mashed-potatoes-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-mashed-potatoes-640.webp"
-   }
+   "l": "/tt/menu/item-mashed-potatoes-640.webp"
   },
   "saute-potatoes": {
    "s": "/tt/menu/item-saute-potatoes-192.webp",
-   "l": "/tt/menu/item-saute-potatoes-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-saute-potatoes-640.webp"
-   }
+   "l": "/tt/menu/item-saute-potatoes-640.webp"
   },
   "maru-bhajia": {
    "s": "/tt/menu/item-maru-bhajia-192.webp",
-   "l": "/tt/menu/item-maru-bhajia-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-maru-bhajia-640.webp"
-   }
+   "l": "/tt/menu/item-maru-bhajia-640.webp"
   },
   "cleansing-green-elixir-with-sugarcane": {
    "s": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-192.webp",
-   "l": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-640.webp"
-   }
+   "l": "/tt/menu/item-cleansing-green-elixir-with-sugarcane-640.webp"
   },
   "avocado-green-goddess": {
    "s": "/tt/menu/item-avocado-green-goddess-192.webp",
-   "l": "/tt/menu/item-avocado-green-goddess-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-avocado-green-goddess-640.webp"
-   }
+   "l": "/tt/menu/item-avocado-green-goddess-640.webp"
   },
   "pineapple-mint": {
    "s": "/tt/menu/item-pineapple-mint-192.webp",
-   "l": "/tt/menu/item-pineapple-mint-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-pineapple-mint-640.webp"
-   }
+   "l": "/tt/menu/item-pineapple-mint-640.webp"
   },
   "pain-go-away": {
    "s": "/tt/menu/item-pain-go-away-192.webp",
-   "l": "/tt/menu/item-pain-go-away-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-pain-go-away-640.webp"
-   }
+   "l": "/tt/menu/item-pain-go-away-640.webp"
   },
   "tropic-citrus-burst": {
    "s": "/tt/menu/item-tropic-citrus-burst-192.webp",
-   "l": "/tt/menu/item-tropic-citrus-burst-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-tropic-citrus-burst-640.webp"
-   }
+   "l": "/tt/menu/item-tropic-citrus-burst-640.webp"
   },
   "lemon-ginger-zinger": {
    "s": "/tt/menu/item-lemon-ginger-zinger-192.webp",
-   "l": "/tt/menu/item-lemon-ginger-zinger-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-lemon-ginger-zinger-640.webp"
-   }
+   "l": "/tt/menu/item-lemon-ginger-zinger-640.webp"
   },
   "sugarcane-citrus-cooler": {
    "s": "/tt/menu/item-sugarcane-citrus-cooler-192.webp",
-   "l": "/tt/menu/item-sugarcane-citrus-cooler-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-sugarcane-citrus-cooler-640.webp"
-   }
+   "l": "/tt/menu/item-sugarcane-citrus-cooler-640.webp"
   },
   "thorn-melon-delight": {
    "s": "/tt/menu/item-thorn-melon-delight-192.webp",
-   "l": "/tt/menu/item-thorn-melon-delight-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-thorn-melon-delight-640.webp"
-   }
+   "l": "/tt/menu/item-thorn-melon-delight-640.webp"
   },
   "passion-fruit-paradise": {
    "s": "/tt/menu/item-passion-fruit-paradise-192.webp",
-   "l": "/tt/menu/item-passion-fruit-paradise-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-passion-fruit-paradise-640.webp"
-   }
+   "l": "/tt/menu/item-passion-fruit-paradise-640.webp"
   },
   "mango-tango": {
    "s": "/tt/menu/item-mango-tango-192.webp",
-   "l": "/tt/menu/item-mango-tango-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-mango-tango-640.webp"
-   }
+   "l": "/tt/menu/item-mango-tango-640.webp"
   },
   "awesome-immunity": {
    "s": "/tt/menu/item-awesome-immunity-192.webp",
-   "l": "/tt/menu/item-awesome-immunity-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-awesome-immunity-640.webp"
-   }
+   "l": "/tt/menu/item-awesome-immunity-640.webp"
   },
   "detoxifying-green-juice": {
    "s": "/tt/menu/item-detoxifying-green-juice-192.webp",
-   "l": "/tt/menu/item-detoxifying-green-juice-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-detoxifying-green-juice-640.webp"
-   }
+   "l": "/tt/menu/item-detoxifying-green-juice-640.webp"
   },
   "hydrating-watermelon-refresher": {
    "s": "/tt/menu/item-hydrating-watermelon-refresher-192.webp",
-   "l": "/tt/menu/item-hydrating-watermelon-refresher-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-hydrating-watermelon-refresher-640.webp"
-   }
+   "l": "/tt/menu/item-hydrating-watermelon-refresher-640.webp"
   },
   "green-lemonade": {
    "s": "/tt/menu/item-green-lemonade-192.webp",
-   "l": "/tt/menu/item-green-lemonade-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-green-lemonade-640.webp"
-   }
+   "l": "/tt/menu/item-green-lemonade-640.webp"
   },
   "weight-loss": {
    "s": "/tt/menu/item-weight-loss-192.webp",
-   "l": "/tt/menu/item-weight-loss-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-weight-loss-640.webp"
-   }
+   "l": "/tt/menu/item-weight-loss-640.webp"
   },
   "baobab-berry-blast": {
    "s": "/tt/menu/item-baobab-berry-blast-192.webp",
-   "l": "/tt/menu/item-baobab-berry-blast-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-baobab-berry-blast-640.webp"
-   }
+   "l": "/tt/menu/item-baobab-berry-blast-640.webp"
   },
   "stress-solution": {
    "s": "/tt/menu/item-stress-solution-192.webp",
-   "l": "/tt/menu/item-stress-solution-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-stress-solution-640.webp"
-   }
+   "l": "/tt/menu/item-stress-solution-640.webp"
   },
   "berry-antioxidant-blast": {
    "s": "/tt/menu/item-berry-antioxidant-blast-192.webp",
-   "l": "/tt/menu/item-berry-antioxidant-blast-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-berry-antioxidant-blast-640.webp"
-   }
+   "l": "/tt/menu/item-berry-antioxidant-blast-640.webp"
   },
   "banana-almond-butter-milkshake": {
    "s": "/tt/menu/item-banana-almond-butter-milkshake-192.webp",
-   "l": "/tt/menu/item-banana-almond-butter-milkshake-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-banana-almond-butter-milkshake-640.webp"
-   }
+   "l": "/tt/menu/item-banana-almond-butter-milkshake-640.webp"
   },
   "berry-oatmeal-milkshake": {
    "s": "/tt/menu/item-berry-oatmeal-milkshake-192.webp",
-   "l": "/tt/menu/item-berry-oatmeal-milkshake-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-berry-oatmeal-milkshake-640.webp"
-   }
+   "l": "/tt/menu/item-berry-oatmeal-milkshake-640.webp"
   },
   "peanut-butter-banana-oatmeal-milkshake": {
    "s": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-192.webp",
-   "l": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-640.webp"
-   }
+   "l": "/tt/menu/item-peanut-butter-banana-oatmeal-milkshake-640.webp"
   },
   "green-kale-pineapple-milkshake": {
    "s": "/tt/menu/item-green-kale-pineapple-milkshake-192.webp",
-   "l": "/tt/menu/item-green-kale-pineapple-milkshake-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-green-kale-pineapple-milkshake-640.webp"
-   }
+   "l": "/tt/menu/item-green-kale-pineapple-milkshake-640.webp"
   },
   "avocado-spinach-milkshake": {
    "s": "/tt/menu/item-avocado-spinach-milkshake-192.webp",
-   "l": "/tt/menu/item-avocado-spinach-milkshake-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-avocado-spinach-milkshake-640.webp"
-   }
+   "l": "/tt/menu/item-avocado-spinach-milkshake-640.webp"
   },
   "herbal-tea": {
    "s": "/tt/menu/item-herbal-tea-192.webp",
-   "l": "/tt/menu/item-herbal-tea-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-herbal-tea-640.webp"
-   }
+   "l": "/tt/menu/item-herbal-tea-640.webp"
   },
   "hibiscus-tea": {
    "s": "/tt/menu/item-hibiscus-tea-192.webp",
-   "l": "/tt/menu/item-hibiscus-tea-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-hibiscus-tea-640.webp"
-   }
+   "l": "/tt/menu/item-hibiscus-tea-640.webp"
   },
   "purple-tea-with-lemon": {
    "s": "/tt/menu/item-purple-tea-with-lemon-192.webp",
-   "l": "/tt/menu/item-purple-tea-with-lemon-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-purple-tea-with-lemon-640.webp"
-   }
+   "l": "/tt/menu/item-purple-tea-with-lemon-640.webp"
   },
   "the-boss-burger": {
    "s": "/tt/menu/item-the-boss-burger-192.webp",
    "l": "/tt/menu/item-the-boss-burger-orig.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/item-the-boss-burger-cut.webp"
-   },
    "own": true
   },
   "classic-cheese-burger": {
    "s": "/tt/menu/item-classic-cheese-burger-192.webp",
    "l": "/tt/menu/item-classic-cheese-burger-orig.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/item-classic-cheese-burger-cut.webp"
-   },
    "own": true
   },
   "bacon-cheese-burger": {
    "s": "/tt/menu/item-bacon-cheese-burger-192.webp",
    "l": "/tt/menu/item-bacon-cheese-burger-orig.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/item-bacon-cheese-burger-cut.webp"
-   },
    "own": true
   },
   "barbecue-bacon-cheese-burger": {
    "s": "/tt/menu/item-barbecue-bacon-cheese-burger-192.webp",
    "l": "/tt/menu/item-barbecue-bacon-cheese-burger-orig.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/item-barbecue-bacon-cheese-burger-cut.webp"
-   },
    "own": true
   },
   "double-cheese-burger": {
    "s": "/tt/menu/item-double-cheese-burger-192.webp",
    "l": "/tt/menu/item-double-cheese-burger-orig.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/item-double-cheese-burger-cut.webp"
-   },
    "own": true
   },
   "chicken-cheese-burger": {
    "s": "/tt/menu/item-chicken-cheese-burger-192.webp",
    "l": "/tt/menu/item-chicken-cheese-burger-orig.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/item-chicken-cheese-burger-cut.webp"
-   },
    "own": true
   },
   "not-so-bitter-chicken": {
    "s": "/tt/menu/item-not-so-bitter-chicken-192.webp",
-   "l": "/tt/menu/item-not-so-bitter-chicken-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-not-so-bitter-chicken-640.webp"
-   }
+   "l": "/tt/menu/item-not-so-bitter-chicken-640.webp"
   },
   "beef": {
    "s": "/tt/menu/item-beef-192.webp",
-   "l": "/tt/menu/item-beef-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-beef-640.webp"
-   }
+   "l": "/tt/menu/item-beef-640.webp"
   },
   "goat": {
    "s": "/tt/menu/item-goat-192.webp",
-   "l": "/tt/menu/item-goat-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-goat-640.webp"
-   }
+   "l": "/tt/menu/item-goat-640.webp"
   },
   "palak-mutton": {
    "s": "/tt/menu/item-palak-mutton-192.webp",
-   "l": "/tt/menu/item-palak-mutton-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-palak-mutton-640.webp"
-   }
+   "l": "/tt/menu/item-palak-mutton-640.webp"
   },
   "orange-juice": {
    "s": "/tt/menu/item-orange-juice-192.webp",
-   "l": "/tt/menu/item-orange-juice-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-orange-juice-640.webp"
-   }
+   "l": "/tt/menu/item-orange-juice-640.webp"
   },
   "refreshing-palm-fruit-punch": {
    "s": "/tt/menu/item-refreshing-palm-fruit-punch-192.webp",
-   "l": "/tt/menu/item-refreshing-palm-fruit-punch-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-refreshing-palm-fruit-punch-640.webp"
-   }
+   "l": "/tt/menu/item-refreshing-palm-fruit-punch-640.webp"
   },
   "hot-lemon-water": {
    "s": "/tt/menu/item-hot-lemon-water-192.webp",
-   "l": "/tt/menu/item-hot-lemon-water-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/item-hot-lemon-water-640.webp"
-   }
+   "l": "/tt/menu/item-hot-lemon-water-640.webp"
   }
  },
  "cats": {
   "flames": {
    "s": "/tt/menu/cat-flames-192.webp",
-   "l": "/tt/menu/cat-flames-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-flames-640.webp"
-   }
+   "l": "/tt/menu/cat-flames-640.webp"
   },
   "mains": {
    "s": "/tt/menu/cat-mains-192.webp",
-   "l": "/tt/menu/cat-mains-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-mains-640.webp"
-   }
+   "l": "/tt/menu/cat-mains-640.webp"
   },
   "comfort": {
    "s": "/tt/menu/cat-comfort-192.webp",
-   "l": "/tt/menu/cat-comfort-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-comfort-640.webp"
-   }
+   "l": "/tt/menu/cat-comfort-640.webp"
   },
   "biting": {
    "s": "/tt/menu/cat-biting-192.webp",
-   "l": "/tt/menu/cat-biting-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-biting-640.webp"
-   }
+   "l": "/tt/menu/cat-biting-640.webp"
   },
   "seafood": {
    "s": "/tt/menu/cat-seafood-192.webp",
-   "l": "/tt/menu/cat-seafood-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-seafood-640.webp"
-   }
+   "l": "/tt/menu/cat-seafood-640.webp"
   },
   "salads": {
    "s": "/tt/menu/cat-salads-192.webp",
-   "l": "/tt/menu/cat-salads-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-salads-640.webp"
-   }
+   "l": "/tt/menu/cat-salads-640.webp"
   },
   "soups": {
    "s": "/tt/menu/cat-soups-192.webp",
-   "l": "/tt/menu/cat-soups-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-soups-640.webp"
-   }
+   "l": "/tt/menu/cat-soups-640.webp"
   },
   "sides": {
    "s": "/tt/menu/cat-sides-192.webp",
-   "l": "/tt/menu/cat-sides-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-sides-640.webp"
-   }
+   "l": "/tt/menu/cat-sides-640.webp"
   },
   "juices": {
    "s": "/tt/menu/cat-juices-192.webp",
-   "l": "/tt/menu/cat-juices-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-juices-640.webp"
-   }
+   "l": "/tt/menu/cat-juices-640.webp"
   },
   "smoothies": {
    "s": "/tt/menu/cat-smoothies-192.webp",
-   "l": "/tt/menu/cat-smoothies-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-smoothies-640.webp"
-   }
+   "l": "/tt/menu/cat-smoothies-640.webp"
   },
   "hot-drinks": {
    "s": "/tt/menu/cat-hot-drinks-192.webp",
-   "l": "/tt/menu/cat-hot-drinks-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-hot-drinks-640.webp"
-   }
+   "l": "/tt/menu/cat-hot-drinks-640.webp"
   },
   "cocktails": {
    "s": "/tt/menu/cat-cocktails-192.webp",
-   "l": "/tt/menu/cat-cocktails-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-cocktails-640.webp"
-   }
+   "l": "/tt/menu/cat-cocktails-640.webp"
   },
   "shooters": {
    "s": "/tt/menu/cat-shooters-192.webp",
-   "l": "/tt/menu/cat-shooters-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-shooters-640.webp"
-   }
+   "l": "/tt/menu/cat-shooters-640.webp"
   },
   "whisky": {
    "s": "/tt/menu/cat-whisky-192.webp",
-   "l": "/tt/menu/cat-whisky-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-whisky-640.webp"
-   }
+   "l": "/tt/menu/cat-whisky-640.webp"
   },
   "single-malt": {
    "s": "/tt/menu/cat-single-malt-192.webp",
-   "l": "/tt/menu/cat-single-malt-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-single-malt-640.webp"
-   }
+   "l": "/tt/menu/cat-single-malt-640.webp"
   },
   "gin": {
    "s": "/tt/menu/cat-gin-192.webp",
-   "l": "/tt/menu/cat-gin-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-gin-640.webp"
-   }
+   "l": "/tt/menu/cat-gin-640.webp"
   },
   "vodka-tequila": {
    "s": "/tt/menu/cat-vodka-tequila-192.webp",
-   "l": "/tt/menu/cat-vodka-tequila-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-vodka-tequila-640.webp"
-   }
+   "l": "/tt/menu/cat-vodka-tequila-640.webp"
   },
   "cognac": {
    "s": "/tt/menu/cat-cognac-192.webp",
-   "l": "/tt/menu/cat-cognac-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-cognac-640.webp"
-   }
+   "l": "/tt/menu/cat-cognac-640.webp"
   },
   "liqueurs": {
    "s": "/tt/menu/cat-liqueurs-192.webp",
-   "l": "/tt/menu/cat-liqueurs-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-liqueurs-640.webp"
-   }
+   "l": "/tt/menu/cat-liqueurs-640.webp"
   },
   "wine": {
    "s": "/tt/menu/cat-wine-192.webp",
-   "l": "/tt/menu/cat-wine-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-wine-640.webp"
-   }
+   "l": "/tt/menu/cat-wine-640.webp"
   },
   "soft-drinks": {
    "s": "/tt/menu/cat-soft-drinks-192.webp",
-   "l": "/tt/menu/cat-soft-drinks-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-soft-drinks-640.webp"
-   }
+   "l": "/tt/menu/cat-soft-drinks-640.webp"
   },
   "burgers": {
    "s": "/tt/menu/item-the-boss-burger-192.webp",
    "l": "/tt/menu/item-the-boss-burger-orig.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/item-the-boss-burger-cut.webp"
-   },
    "own": true
   },
   "beer": {
    "s": "/tt/menu/cat-beer-192.webp",
-   "l": "/tt/menu/cat-beer-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-beer-640.webp"
-   }
+   "l": "/tt/menu/cat-beer-640.webp"
   },
   "specials": {
    "s": "/tt/hero-bar-900.webp",
    "l": "/tt/hero-bar-900.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/hero-bar-900.webp"
-   },
    "own": true
   },
   "takeaways": {
    "s": "/tt/menu/cat-takeaways-192.webp",
-   "l": "/tt/menu/cat-takeaways-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/cat-takeaways-640.webp"
-   }
+   "l": "/tt/menu/cat-takeaways-640.webp"
   }
  },
  "bar": {
   "jack-daniels": {
    "s": "/tt/menu/bar-jack-daniels-192.webp",
-   "l": "/tt/menu/bar-jack-daniels-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-jack-daniels-cut.webp"
-   }
+   "l": "/tt/menu/bar-jack-daniels-640.webp"
   },
   "jw-red": {
    "s": "/tt/menu/bar-jw-red-192.webp",
-   "l": "/tt/menu/bar-jw-red-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jw-red-640.webp"
-   }
+   "l": "/tt/menu/bar-jw-red-640.webp"
   },
   "chivas": {
    "s": "/tt/menu/bar-chivas-192.webp",
-   "l": "/tt/menu/bar-chivas-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-chivas-cut.webp"
-   }
+   "l": "/tt/menu/bar-chivas-640.webp"
   },
   "jameson": {
    "s": "/tt/menu/bar-jameson-192.webp",
-   "l": "/tt/menu/bar-jameson-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jameson-640.webp"
-   }
+   "l": "/tt/menu/bar-jameson-640.webp"
   },
   "famous-grouse": {
    "s": "/tt/menu/bar-famous-grouse-192.webp",
-   "l": "/tt/menu/bar-famous-grouse-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-famous-grouse-640.webp"
-   }
+   "l": "/tt/menu/bar-famous-grouse-640.webp"
   },
   "ballantines": {
    "s": "/tt/menu/bar-ballantines-192.webp",
-   "l": "/tt/menu/bar-ballantines-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-ballantines-640.webp"
-   }
+   "l": "/tt/menu/bar-ballantines-640.webp"
   },
   "grants": {
    "s": "/tt/menu/bar-grants-192.webp",
-   "l": "/tt/menu/bar-grants-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-grants-640.webp"
-   }
+   "l": "/tt/menu/bar-grants-640.webp"
   },
   "jim-beam": {
    "s": "/tt/menu/bar-jim-beam-192.webp",
-   "l": "/tt/menu/bar-jim-beam-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jim-beam-640.webp"
-   }
+   "l": "/tt/menu/bar-jim-beam-640.webp"
   },
   "talisker": {
    "s": "/tt/menu/bar-talisker-192.webp",
-   "l": "/tt/menu/bar-talisker-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-talisker-640.webp"
-   }
+   "l": "/tt/menu/bar-talisker-640.webp"
   },
   "lagavulin": {
    "s": "/tt/menu/bar-lagavulin-192.webp",
-   "l": "/tt/menu/bar-lagavulin-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-lagavulin-640.webp"
-   }
+   "l": "/tt/menu/bar-lagavulin-640.webp"
   },
   "macallan": {
    "s": "/tt/menu/bar-macallan-192.webp",
-   "l": "/tt/menu/bar-macallan-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-macallan-640.webp"
-   }
+   "l": "/tt/menu/bar-macallan-640.webp"
   },
   "glenfiddich": {
    "s": "/tt/menu/bar-glenfiddich-192.webp",
-   "l": "/tt/menu/bar-glenfiddich-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-glenfiddich-640.webp"
-   }
+   "l": "/tt/menu/bar-glenfiddich-640.webp"
   },
   "singleton": {
    "s": "/tt/menu/bar-singleton-192.webp",
-   "l": "/tt/menu/bar-singleton-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-singleton-cut.webp"
-   }
+   "l": "/tt/menu/bar-singleton-640.webp"
   },
   "grand-marnier": {
    "s": "/tt/menu/bar-grand-marnier-192.webp",
-   "l": "/tt/menu/bar-grand-marnier-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-grand-marnier-640.webp"
-   }
+   "l": "/tt/menu/bar-grand-marnier-640.webp"
   },
   "bombay": {
    "s": "/tt/menu/bar-bombay-192.webp",
-   "l": "/tt/menu/bar-bombay-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-bombay-640.webp"
-   }
+   "l": "/tt/menu/bar-bombay-640.webp"
   },
   "gordons": {
    "s": "/tt/menu/bar-gordons-192.webp",
-   "l": "/tt/menu/bar-gordons-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-gordons-640.webp"
-   }
+   "l": "/tt/menu/bar-gordons-640.webp"
   },
   "hendricks": {
    "s": "/tt/menu/bar-hendricks-192.webp",
-   "l": "/tt/menu/bar-hendricks-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-hendricks-640.webp"
-   }
+   "l": "/tt/menu/bar-hendricks-640.webp"
   },
   "malfy": {
    "s": "/tt/menu/bar-malfy-192.webp",
-   "l": "/tt/menu/bar-malfy-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-malfy-640.webp"
-   }
+   "l": "/tt/menu/bar-malfy-640.webp"
   },
   "tanqueray-rangpur": {
    "s": "/tt/menu/bar-tanqueray-rangpur-192.webp",
-   "l": "/tt/menu/bar-tanqueray-rangpur-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-tanqueray-rangpur-640.webp"
-   }
+   "l": "/tt/menu/bar-tanqueray-rangpur-640.webp"
   },
   "tanqueray": {
    "s": "/tt/menu/bar-tanqueray-192.webp",
-   "l": "/tt/menu/bar-tanqueray-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-tanqueray-640.webp"
-   }
+   "l": "/tt/menu/bar-tanqueray-640.webp"
   },
   "absolut": {
    "s": "/tt/menu/bar-absolut-192.webp",
-   "l": "/tt/menu/bar-absolut-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-absolut-640.webp"
-   }
+   "l": "/tt/menu/bar-absolut-640.webp"
   },
   "belvedere": {
    "s": "/tt/menu/bar-belvedere-192.webp",
-   "l": "/tt/menu/bar-belvedere-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-belvedere-640.webp"
-   }
+   "l": "/tt/menu/bar-belvedere-640.webp"
   },
   "grey-goose": {
    "s": "/tt/menu/bar-grey-goose-192.webp",
-   "l": "/tt/menu/bar-grey-goose-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-grey-goose-640.webp"
-   }
+   "l": "/tt/menu/bar-grey-goose-640.webp"
   },
   "smirnoff": {
    "s": "/tt/menu/bar-smirnoff-192.webp",
-   "l": "/tt/menu/bar-smirnoff-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-smirnoff-640.webp"
-   }
+   "l": "/tt/menu/bar-smirnoff-640.webp"
   },
   "jose-cuervo": {
    "s": "/tt/menu/bar-jose-cuervo-192.webp",
-   "l": "/tt/menu/bar-jose-cuervo-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jose-cuervo-640.webp"
-   }
+   "l": "/tt/menu/bar-jose-cuervo-640.webp"
   },
   "martell": {
    "s": "/tt/menu/bar-martell-192.webp",
-   "l": "/tt/menu/bar-martell-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-martell-640.webp"
-   }
+   "l": "/tt/menu/bar-martell-640.webp"
   },
   "baileys": {
    "s": "/tt/menu/bar-baileys-192.webp",
-   "l": "/tt/menu/bar-baileys-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-baileys-640.webp"
-   }
+   "l": "/tt/menu/bar-baileys-640.webp"
   },
   "bacardi": {
    "s": "/tt/menu/bar-bacardi-192.webp",
-   "l": "/tt/menu/bar-bacardi-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-bacardi-cut.webp"
-   }
+   "l": "/tt/menu/bar-bacardi-640.webp"
   },
   "campari": {
    "s": "/tt/menu/bar-campari-192.webp",
-   "l": "/tt/menu/bar-campari-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-campari-640.webp"
-   }
+   "l": "/tt/menu/bar-campari-640.webp"
   },
   "captain-spiced": {
    "s": "/tt/menu/bar-captain-spiced-192.webp",
-   "l": "/tt/menu/bar-captain-spiced-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-captain-spiced-640.webp"
-   }
+   "l": "/tt/menu/bar-captain-spiced-640.webp"
   },
   "captain-gold": {
    "s": "/tt/menu/bar-captain-gold-192.webp",
-   "l": "/tt/menu/bar-captain-gold-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-captain-gold-640.webp"
-   }
+   "l": "/tt/menu/bar-captain-gold-640.webp"
   },
   "drambuie": {
    "s": "/tt/menu/bar-drambuie-192.webp",
-   "l": "/tt/menu/bar-drambuie-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-drambuie-640.webp"
-   }
+   "l": "/tt/menu/bar-drambuie-640.webp"
   },
   "fernet": {
    "s": "/tt/menu/bar-fernet-192.webp",
-   "l": "/tt/menu/bar-fernet-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-fernet-cut.webp"
-   }
+   "l": "/tt/menu/bar-fernet-640.webp"
   },
   "jagermeister": {
    "s": "/tt/menu/bar-jagermeister-192.webp",
-   "l": "/tt/menu/bar-jagermeister-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-jagermeister-cut.webp"
-   }
+   "l": "/tt/menu/bar-jagermeister-640.webp"
   },
   "malibu": {
    "s": "/tt/menu/bar-malibu-192.webp",
-   "l": "/tt/menu/bar-malibu-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-malibu-640.webp"
-   }
+   "l": "/tt/menu/bar-malibu-640.webp"
   },
   "martini-bianco": {
    "s": "/tt/menu/bar-martini-bianco-192.webp",
-   "l": "/tt/menu/bar-martini-bianco-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-martini-bianco-cut.webp"
-   }
+   "l": "/tt/menu/bar-martini-bianco-640.webp"
   },
   "martini-rosso": {
    "s": "/tt/menu/bar-martini-rosso-192.webp",
-   "l": "/tt/menu/bar-martini-rosso-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-martini-rosso-640.webp"
-   }
+   "l": "/tt/menu/bar-martini-rosso-640.webp"
   },
   "southern-comfort": {
    "s": "/tt/menu/bar-southern-comfort-192.webp",
-   "l": "/tt/menu/bar-southern-comfort-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-southern-comfort-640.webp"
-   }
+   "l": "/tt/menu/bar-southern-comfort-640.webp"
   },
   "sambuca": {
    "s": "/tt/menu/bar-sambuca-192.webp",
-   "l": "/tt/menu/bar-sambuca-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-sambuca-cut.webp"
-   }
+   "l": "/tt/menu/bar-sambuca-640.webp"
   },
   "guinness": {
    "s": "/tt/menu/bar-guinness-192.webp",
-   "l": "/tt/menu/bar-guinness-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-guinness-640.webp"
-   }
+   "l": "/tt/menu/bar-guinness-640.webp"
   },
   "heineken-zero": {
    "s": "/tt/menu/bar-heineken-zero-192.webp",
-   "l": "/tt/menu/bar-heineken-zero-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-heineken-zero-640.webp"
-   }
+   "l": "/tt/menu/bar-heineken-zero-640.webp"
   },
   "heineken": {
    "s": "/tt/menu/bar-heineken-192.webp",
-   "l": "/tt/menu/bar-heineken-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-heineken-640.webp"
-   }
+   "l": "/tt/menu/bar-heineken-640.webp"
   },
   "corona": {
    "s": "/tt/menu/bar-corona-192.webp",
-   "l": "/tt/menu/bar-corona-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-corona-cut.webp"
-   }
+   "l": "/tt/menu/bar-corona-640.webp"
   },
   "desperados": {
    "s": "/tt/menu/bar-desperados-192.webp",
-   "l": "/tt/menu/bar-desperados-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-desperados-640.webp"
-   }
+   "l": "/tt/menu/bar-desperados-640.webp"
   },
   "savanna": {
    "s": "/tt/menu/bar-savanna-192.webp",
-   "l": "/tt/menu/bar-savanna-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-savanna-640.webp"
-   }
+   "l": "/tt/menu/bar-savanna-640.webp"
   },
   "smirnoff-ice": {
    "s": "/tt/menu/bar-smirnoff-ice-192.webp",
-   "l": "/tt/menu/bar-smirnoff-ice-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-smirnoff-ice-640.webp"
-   }
+   "l": "/tt/menu/bar-smirnoff-ice-640.webp"
   },
   "coca-cola-zero": {
    "s": "/tt/menu/bar-coca-cola-zero-192.webp",
-   "l": "/tt/menu/bar-coca-cola-zero-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-coca-cola-zero-640.webp"
-   }
+   "l": "/tt/menu/bar-coca-cola-zero-640.webp"
   },
   "pepsi": {
    "s": "/tt/menu/bar-pepsi-192.webp",
-   "l": "/tt/menu/bar-pepsi-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-pepsi-640.webp"
-   }
+   "l": "/tt/menu/bar-pepsi-640.webp"
   },
   "mirinda": {
    "s": "/tt/menu/bar-mirinda-192.webp",
-   "l": "/tt/menu/bar-mirinda-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-mirinda-640.webp"
-   }
+   "l": "/tt/menu/bar-mirinda-640.webp"
   },
   "seven-up": {
    "s": "/tt/menu/bar-seven-up-192.webp",
-   "l": "/tt/menu/bar-seven-up-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-seven-up-640.webp"
-   }
+   "l": "/tt/menu/bar-seven-up-640.webp"
   },
   "mountain-dew": {
    "s": "/tt/menu/bar-mountain-dew-192.webp",
-   "l": "/tt/menu/bar-mountain-dew-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-mountain-dew-cut.webp"
-   }
+   "l": "/tt/menu/bar-mountain-dew-640.webp"
   },
   "red-bull": {
    "s": "/tt/menu/bar-red-bull-192.webp",
-   "l": "/tt/menu/bar-red-bull-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-red-bull-640.webp"
-   }
+   "l": "/tt/menu/bar-red-bull-640.webp"
   },
   "delmonte": {
    "s": "/tt/menu/bar-delmonte-192.webp",
-   "l": "/tt/menu/bar-delmonte-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-delmonte-640.webp"
-   }
+   "l": "/tt/menu/bar-delmonte-640.webp"
   },
   "club-soda": {
    "s": "/tt/menu/bar-club-soda-192.webp",
-   "l": "/tt/menu/bar-club-soda-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-club-soda-640.webp"
-   }
+   "l": "/tt/menu/bar-club-soda-640.webp"
   },
   "c-negroni": {
    "s": "/tt/menu/bar-c-negroni-192.webp",
-   "l": "/tt/menu/bar-c-negroni-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-negroni-640.webp"
-   }
+   "l": "/tt/menu/bar-c-negroni-640.webp"
   },
   "c-old-fashioned": {
    "s": "/tt/menu/bar-c-old-fashioned-192.webp",
-   "l": "/tt/menu/bar-c-old-fashioned-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-old-fashioned-640.webp"
-   }
+   "l": "/tt/menu/bar-c-old-fashioned-640.webp"
   },
   "c-margarita": {
    "s": "/tt/menu/bar-c-margarita-192.webp",
-   "l": "/tt/menu/bar-c-margarita-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-margarita-640.webp"
-   }
+   "l": "/tt/menu/bar-c-margarita-640.webp"
   },
   "c-mojito": {
    "s": "/tt/menu/bar-c-mojito-192.webp",
-   "l": "/tt/menu/bar-c-mojito-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-mojito-640.webp"
-   }
+   "l": "/tt/menu/bar-c-mojito-640.webp"
   },
   "c-cosmopolitan": {
    "s": "/tt/menu/bar-c-cosmopolitan-192.webp",
-   "l": "/tt/menu/bar-c-cosmopolitan-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-cosmopolitan-640.webp"
-   }
+   "l": "/tt/menu/bar-c-cosmopolitan-640.webp"
   },
   "c-long-island": {
    "s": "/tt/menu/bar-c-long-island-192.webp",
-   "l": "/tt/menu/bar-c-long-island-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-long-island-640.webp"
-   }
+   "l": "/tt/menu/bar-c-long-island-640.webp"
   },
   "c-whiskey-sour": {
    "s": "/tt/menu/bar-c-whiskey-sour-192.webp",
-   "l": "/tt/menu/bar-c-whiskey-sour-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-whiskey-sour-640.webp"
-   }
+   "l": "/tt/menu/bar-c-whiskey-sour-640.webp"
   },
   "c-gin-tonic": {
    "s": "/tt/menu/bar-c-gin-tonic-192.webp",
-   "l": "/tt/menu/bar-c-gin-tonic-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-gin-tonic-640.webp"
-   }
+   "l": "/tt/menu/bar-c-gin-tonic-640.webp"
   },
   "c-cuba-libre": {
    "s": "/tt/menu/bar-c-cuba-libre-192.webp",
-   "l": "/tt/menu/bar-c-cuba-libre-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-cuba-libre-640.webp"
-   }
+   "l": "/tt/menu/bar-c-cuba-libre-640.webp"
   },
   "c-daiquiri": {
    "s": "/tt/menu/bar-c-daiquiri-192.webp",
-   "l": "/tt/menu/bar-c-daiquiri-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-daiquiri-640.webp"
-   }
+   "l": "/tt/menu/bar-c-daiquiri-640.webp"
   },
   "c-tequila-sunrise": {
    "s": "/tt/menu/bar-c-tequila-sunrise-192.webp",
-   "l": "/tt/menu/bar-c-tequila-sunrise-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-tequila-sunrise-640.webp"
-   }
+   "l": "/tt/menu/bar-c-tequila-sunrise-640.webp"
   },
   "c-blue-lagoon": {
    "s": "/tt/menu/bar-c-blue-lagoon-192.webp",
-   "l": "/tt/menu/bar-c-blue-lagoon-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-blue-lagoon-640.webp"
-   }
+   "l": "/tt/menu/bar-c-blue-lagoon-640.webp"
   },
   "c-bramble": {
    "s": "/tt/menu/bar-c-bramble-192.webp",
-   "l": "/tt/menu/bar-c-bramble-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-bramble-640.webp"
-   }
+   "l": "/tt/menu/bar-c-bramble-640.webp"
   },
   "c-caipiroska": {
    "s": "/tt/menu/bar-c-caipiroska-192.webp",
-   "l": "/tt/menu/bar-c-caipiroska-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-caipiroska-640.webp"
-   }
+   "l": "/tt/menu/bar-c-caipiroska-640.webp"
   },
   "c-screwdriver": {
    "s": "/tt/menu/bar-c-screwdriver-192.webp",
-   "l": "/tt/menu/bar-c-screwdriver-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-screwdriver-640.webp"
-   }
+   "l": "/tt/menu/bar-c-screwdriver-640.webp"
   },
   "c-sangria": {
    "s": "/tt/menu/bar-c-sangria-192.webp",
-   "l": "/tt/menu/bar-c-sangria-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-sangria-640.webp"
-   }
+   "l": "/tt/menu/bar-c-sangria-640.webp"
   },
   "c-mule": {
    "s": "/tt/menu/bar-c-mule-192.webp",
-   "l": "/tt/menu/bar-c-mule-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-mule-640.webp"
-   }
+   "l": "/tt/menu/bar-c-mule-640.webp"
   },
   "c-gold-rush": {
    "s": "/tt/menu/bar-c-gold-rush-192.webp",
-   "l": "/tt/menu/bar-c-gold-rush-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-gold-rush-640.webp"
-   }
+   "l": "/tt/menu/bar-c-gold-rush-640.webp"
   },
   "c-pink-lady": {
    "s": "/tt/menu/bar-c-pink-lady-192.webp",
-   "l": "/tt/menu/bar-c-pink-lady-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-pink-lady-640.webp"
-   }
+   "l": "/tt/menu/bar-c-pink-lady-640.webp"
   },
   "c-sparkling": {
    "s": "/tt/menu/bar-c-sparkling-192.webp",
-   "l": "/tt/menu/bar-c-sparkling-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-sparkling-640.webp"
-   }
+   "l": "/tt/menu/bar-c-sparkling-640.webp"
   },
   "c-jagerbomb": {
    "s": "/tt/menu/bar-c-jagerbomb-192.webp",
-   "l": "/tt/menu/bar-c-jagerbomb-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-jagerbomb-640.webp"
-   }
+   "l": "/tt/menu/bar-c-jagerbomb-640.webp"
   },
   "c-ginger": {
    "s": "/tt/menu/bar-c-ginger-192.webp",
-   "l": "/tt/menu/bar-c-ginger-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-ginger-640.webp"
-   }
+   "l": "/tt/menu/bar-c-ginger-640.webp"
   },
   "jd-honey": {
    "s": "/tt/menu/bar-jd-honey-192.webp",
-   "l": "/tt/menu/bar-jd-honey-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jd-honey-640.webp"
-   }
+   "l": "/tt/menu/bar-jd-honey-640.webp"
   },
   "gentleman-jack": {
    "s": "/tt/menu/bar-gentleman-jack-192.webp",
-   "l": "/tt/menu/bar-gentleman-jack-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-gentleman-jack-640.webp"
-   }
+   "l": "/tt/menu/bar-gentleman-jack-640.webp"
   },
   "jw-black": {
    "s": "/tt/menu/bar-jw-black-192.webp",
-   "l": "/tt/menu/bar-jw-black-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jw-black-640.webp"
-   }
+   "l": "/tt/menu/bar-jw-black-640.webp"
   },
   "olmeca": {
    "s": "/tt/menu/bar-olmeca-192.webp",
-   "l": "/tt/menu/bar-olmeca-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-olmeca-640.webp"
-   }
+   "l": "/tt/menu/bar-olmeca-640.webp"
   },
   "amarula": {
    "s": "/tt/menu/bar-amarula-192.webp",
-   "l": "/tt/menu/bar-amarula-640.webp",
-   "stage": {
-    "kind": "cut",
-    "src": "/tt/menu/bar-amarula-cut.webp"
-   }
+   "l": "/tt/menu/bar-amarula-640.webp"
   },
   "sheridans": {
    "s": "/tt/menu/bar-sheridans-192.webp",
-   "l": "/tt/menu/bar-sheridans-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-sheridans-640.webp"
-   }
+   "l": "/tt/menu/bar-sheridans-640.webp"
   },
   "archers": {
    "s": "/tt/menu/bar-archers-192.webp",
-   "l": "/tt/menu/bar-archers-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-archers-640.webp"
-   }
+   "l": "/tt/menu/bar-archers-640.webp"
   },
   "windhoek": {
    "s": "/tt/menu/bar-windhoek-192.webp",
-   "l": "/tt/menu/bar-windhoek-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-windhoek-640.webp"
-   }
+   "l": "/tt/menu/bar-windhoek-640.webp"
   },
   "jw-blue": {
    "s": "/tt/menu/bar-jw-blue-192.webp",
-   "l": "/tt/menu/bar-jw-blue-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jw-blue-640.webp"
-   }
+   "l": "/tt/menu/bar-jw-blue-640.webp"
   },
   "monkey-shoulder": {
    "s": "/tt/menu/bar-monkey-shoulder-192.webp",
-   "l": "/tt/menu/bar-monkey-shoulder-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-monkey-shoulder-640.webp"
-   }
+   "l": "/tt/menu/bar-monkey-shoulder-640.webp"
   },
   "vat69": {
    "s": "/tt/menu/bar-vat69-192.webp",
-   "l": "/tt/menu/bar-vat69-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-vat69-640.webp"
-   }
+   "l": "/tt/menu/bar-vat69-640.webp"
   },
   "glenmorangie": {
    "s": "/tt/menu/bar-glenmorangie-192.webp",
-   "l": "/tt/menu/bar-glenmorangie-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-glenmorangie-640.webp"
-   }
+   "l": "/tt/menu/bar-glenmorangie-640.webp"
   },
   "bushmills": {
    "s": "/tt/menu/bar-bushmills-192.webp",
-   "l": "/tt/menu/bar-bushmills-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-bushmills-640.webp"
-   }
+   "l": "/tt/menu/bar-bushmills-640.webp"
   },
   "beefeater": {
    "s": "/tt/menu/bar-beefeater-192.webp",
-   "l": "/tt/menu/bar-beefeater-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-beefeater-640.webp"
-   }
+   "l": "/tt/menu/bar-beefeater-640.webp"
   },
   "botanist": {
    "s": "/tt/menu/bar-botanist-192.webp",
-   "l": "/tt/menu/bar-botanist-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-botanist-640.webp"
-   }
+   "l": "/tt/menu/bar-botanist-640.webp"
   },
   "ciroc": {
    "s": "/tt/menu/bar-ciroc-192.webp",
-   "l": "/tt/menu/bar-ciroc-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-ciroc-640.webp"
-   }
+   "l": "/tt/menu/bar-ciroc-640.webp"
   },
   "ketel-one": {
    "s": "/tt/menu/bar-ketel-one-192.webp",
-   "l": "/tt/menu/bar-ketel-one-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-ketel-one-640.webp"
-   }
+   "l": "/tt/menu/bar-ketel-one-640.webp"
   },
   "pilsner": {
    "s": "/tt/menu/bar-pilsner-192.webp",
-   "l": "/tt/menu/bar-pilsner-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-pilsner-640.webp"
-   }
+   "l": "/tt/menu/bar-pilsner-640.webp"
   },
   "tusker": {
    "s": "/tt/menu/bar-tusker-192.webp",
-   "l": "/tt/menu/bar-tusker-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-tusker-640.webp"
-   }
+   "l": "/tt/menu/bar-tusker-640.webp"
   },
   "jw-gold": {
    "s": "/tt/menu/bar-jw-gold-192.webp",
-   "l": "/tt/menu/bar-jw-gold-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jw-gold-640.webp"
-   }
+   "l": "/tt/menu/bar-jw-gold-640.webp"
   },
   "jw-green": {
    "s": "/tt/menu/bar-jw-green-192.webp",
-   "l": "/tt/menu/bar-jw-green-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-jw-green-640.webp"
-   }
+   "l": "/tt/menu/bar-jw-green-640.webp"
   },
   "tullamore": {
    "s": "/tt/menu/bar-tullamore-192.webp",
-   "l": "/tt/menu/bar-tullamore-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-tullamore-640.webp"
-   }
+   "l": "/tt/menu/bar-tullamore-640.webp"
   },
   "c-spritz": {
    "s": "/tt/menu/bar-c-spritz-192.webp",
-   "l": "/tt/menu/bar-c-spritz-640.webp",
-   "stage": {
-    "kind": "card",
-    "src": "/tt/menu/bar-c-spritz-640.webp"
-   }
+   "l": "/tt/menu/bar-c-spritz-640.webp"
   }
  },
  "brands": [

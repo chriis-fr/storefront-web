@@ -1,11 +1,11 @@
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { getMenu } from '@/lib/menu/source';
 import { currentSpecials, getSiteContent } from '@/lib/content';
-import { CategoriesButton, MenuRow, SpecialCard, SwipeNav, TabStrip } from '@/components/tt/menu-parts';
-import { CategoryIcon } from '@/components/tt/category-tiles';
+import { BarTable, CategoriesButton, MenuRow, SpecialCard, SwipeNav, TabStrip, groupBySection, sizeColumns } from '@/components/tt/menu-parts';
+import { categoryPhoto } from '@/components/tt/category-tiles';
 import { lookFor } from '@/lib/menu/look';
 import { BRAND } from '@/lib/brand';
 
@@ -30,7 +30,7 @@ export default async function MenuTabPage({ params }: { params: Promise<{ tab: s
   const specials = currentSpecials(content.specials);
   const hasSpecials = specials.length > 0;
 
-  // Order used by the chips, swipes and prev/next cards.
+  // Order used by the tabs, swipes and previous/next links.
   const order = [...(hasSpecials ? ['specials'] : []), ...menu.groups.flatMap((g) => g.tabs)];
   const nameOf = (t: string) => (t === 'specials' ? 'Specials' : menu.tabs.find((x) => x.id === t)?.name ?? t);
   const at = order.indexOf(id);
@@ -40,40 +40,65 @@ export default async function MenuTabPage({ params }: { params: Promise<{ tab: s
   const tab = id === 'specials' ? null : menu.tabs.find((t) => t.id === id);
   if (id !== 'specials' && !tab) notFound();
 
+  const photo = tab ? categoryPhoto(tab) : null;
+  const cols = tab && tab.group !== 'food' ? sizeColumns(tab.items) : null;
+
   return (
     <>
       <TabStrip tabs={menu.tabs} groups={menu.groups} specials={hasSpecials} active={id} />
-      <div className="tt-menu__wrap">
-        {tab ? (
-          <>
-            <header className="tt-cat-head" style={{ ['--tint' as string]: lookFor(tab).tint }}>
-              <CategoryIcon tab={tab} size={30} />
-              <div>
-                <h1>{tab.name}</h1>
-                <p>{tab.blurb ?? lookFor(tab).line}</p>
-              </div>
-            </header>
-            <ul className="tt-dishes">{tab.items.map((item) => <MenuRow key={item.id} item={item} />)}</ul>
-          </>
-        ) : (
-          <>
-            <h1 className="tt-brush">Specials</h1>
-            {specials.length ? (
-              <div className="tt-special-list">{specials.map((s) => <SpecialCard key={s.id} s={s} />)}</div>
+      {tab ? (
+        <>
+          <header className={`lx-cover${photo ? '' : ' is-plain'}`}>
+            {photo && <img src={photo} alt="" fetchPriority="high" decoding="async" />}
+            <div className="lx-cover__text">
+              <span className="lx-eyebrow">{tab.group === 'food' ? 'From the kitchen' : tab.group === 'bar' ? 'The bar' : 'Pressed & poured'}</span>
+              <h1>{tab.name}</h1>
+              <p>{tab.blurb ?? lookFor(tab).line}</p>
+            </div>
+          </header>
+          <div className="lx-wrap">
+            <div className="lx-pagebar">
+              {tab.items.some((i) => i.orderId) ? <Link className="lx-textlink" href="/search" prefetch={false}>Order for delivery</Link> : <span />}
+              <p className="lx-currency">Prices in KSh</p>
+            </div>
+            {cols ? (
+              <BarTable items={tab.items} cols={cols} />
             ) : (
-              <p className="muted">No specials running right now. <Link className="tt-link" href="/menu">Back to the menu</Link></p>
+              groupBySection(tab.items).map(([section, items]) => (
+                <section key={section ?? 'all'}>
+                  {section && <h2 className="lx-subhead">{section}</h2>}
+                  <ul className="lx-items">{items.map((item) => <MenuRow key={item.id} item={item} />)}</ul>
+                </section>
+              ))
             )}
-          </>
-        )}
-
-        <nav className="tt-prevnext" aria-label="Other categories">
-          {prev ? <Link href={`/menu/${prev}`} className="tt-pn is-prev"><ChevronLeft size={18} /><span><small>Previous</small>{nameOf(prev)}</span></Link> : <span />}
-          {next ? <Link href={`/menu/${next}`} className="tt-pn is-next"><span><small>Next</small>{nameOf(next)}</span><ChevronRight size={18} /></Link> : <Link href="/menu" className="tt-pn is-next"><span><small>Back to</small>All categories</span><ChevronRight size={18} /></Link>}
-        </nav>
-        <p className="tt-swipe-hint">Swipe left or right for the next category</p>
-      </div>
+            <PrevNext prev={prev} next={next} nameOf={nameOf} />
+          </div>
+        </>
+      ) : (
+        <div className="lx-wrap">
+          <header className="lx-welcome">
+            <span className="lx-eyebrow">Today</span>
+            <h1>Specials</h1>
+          </header>
+          {specials.length ? (
+            <div className="lx-special-list">{specials.map((s) => <SpecialCard key={s.id} s={s} />)}</div>
+          ) : (
+            <p className="lx-note">No specials running right now. <Link className="lx-textlink" href="/menu">Back to the menu</Link></p>
+          )}
+          <PrevNext prev={prev} next={next} nameOf={nameOf} />
+        </div>
+      )}
       <CategoriesButton tabs={menu.tabs} groups={menu.groups} specials={hasSpecials} />
       <SwipeNav prev={prev ? `/menu/${prev}` : undefined} next={next ? `/menu/${next}` : undefined} />
     </>
+  );
+}
+
+function PrevNext({ prev, next, nameOf }: { prev?: string; next?: string; nameOf: (t: string) => string }) {
+  return (
+    <nav className="lx-prevnext" aria-label="Other sections">
+      {prev ? <Link href={`/menu/${prev}`}><small>Previous</small>{nameOf(prev)}</Link> : <span />}
+      {next ? <Link href={`/menu/${next}`} className="is-next"><small>Next</small>{nameOf(next)}</Link> : <Link href="/menu" className="is-next"><small>Back to</small>The menu</Link>}
+    </nav>
   );
 }

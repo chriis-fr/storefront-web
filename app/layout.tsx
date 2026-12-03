@@ -1,7 +1,8 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Oswald } from 'next/font/google';
+import { Cormorant_Garamond, Inter, Oswald } from 'next/font/google';
 import './globals.css';
 import './tt.css';
+import './lux.css';
 import config from '@/storefront.config';
 import { BRAND } from '@/lib/brand';
 
@@ -13,6 +14,7 @@ export const viewport: Viewport = {
 };
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
+const serif = Cormorant_Garamond({ subsets: ['latin'], display: 'swap', variable: '--font-serif', weight: ['500', '600'], style: ['normal', 'italic'] });
 const oswald = Oswald({ subsets: ['latin'], display: 'swap', variable: '--font-oswald', weight: ['400', '500', '600'] });
 
 const title = `${BRAND.longName} — ${BRAND.tagline}`;
@@ -36,7 +38,7 @@ export const metadata: Metadata = {
 // the QR menu keeps its own light frame in app/menu/layout.tsx.
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang={config.defaultLocale} className={`dark ${inter.variable} ${oswald.variable}`}>
+    <html lang={config.defaultLocale} className={`dark ${inter.variable} ${oswald.variable} ${serif.variable}`}>
       <body>{children}</body>
     </html>
   );

@@ -14,9 +14,12 @@ const LICENCE: Record<string, string> = { by: 'CC BY', 'by-sa': 'CC BY-SA', cc0:
 export default function PhotoCredits() {
   const credits = photos.credits as Credit[];
   return (
-    <div className="tt-menu__wrap">
-      <h1 className="tt-brush">Photo credits</h1>
-      <p className="muted" style={{ marginTop: 0 }}>
+    <div className="lx-wrap">
+      <header className="lx-welcome">
+        <span className="lx-eyebrow">The menu</span>
+        <h1>Photo credits</h1>
+      </header>
+      <p className="lx-note" style={{ textAlign: 'left', maxWidth: 'none' }}>
         The Uncle B&rsquo;s burger photos and the bar photos are Triple Two&rsquo;s own. Other dish and drink photos are openly
         licensed, shown here with their authors. They are cropped and resized for the menu; some show a similar dish or the
         same brand rather than Triple Two&rsquo;s own plate.
@@ -33,7 +36,7 @@ export default function PhotoCredits() {
           </li>
         ))}
       </ul>
-      <Link className="tt-link" href="/menu">← Back to the menu</Link>
+      <Link className="lx-textlink" href="/menu">← Back to the menu</Link>
     </div>
   );
 }
