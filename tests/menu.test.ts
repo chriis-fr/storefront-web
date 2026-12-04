@@ -87,3 +87,28 @@ describe('photos', () => {
     expect(missing).toEqual([]);
   });
 });
+
+describe('drinks on a till without detailed categories (the live Triple Two till)', () => {
+  it('places each drink by its name', async () => {
+    const { drinkTabByName } = await import('@/lib/menu/config');
+    const cases: Array<[string, string | undefined]> = [
+      ['ABSOLUT 350ML', 'vodka-tequila'], ['4TH STREET RED 750ML', 'wine'], ['58 Gin Tot', 'gin'],
+      ['BALOZI LAGER', 'beer'], ['Glenfiddich 12yrs', 'single-malt'], ['JAMESON TOTS', 'whisky'],
+      ['Hennessey VS', 'cognac'], ['BAILEYS TOTS', 'liqueurs'], ['Blue Lagoon', 'cocktails'],
+      ['Gin and Tonic', 'cocktails'], ['7 UP 500ML PET', 'soft-drinks'], ['Moet & chandon', 'wine'],
+      ['HOTTODDY', 'hot-drinks'], ['Chicken Pilau', undefined], ['BIC LIGHTER', undefined],
+    ];
+    for (const [name, tab] of cases) expect([name, drinkTabByName(name)]).toEqual([name, tab]);
+  });
+  it('made-to-order drinks are never "sold out" because the till counts no stock for them', () => {
+    const live = buildMenu([
+      { id: 'a', name: 'Blue Lagoon', price: 700, categoryName: null, stock: 0, online: true },
+      { id: 'b', name: 'CIROC 1L', price: 6500, categoryName: 'Drinks', stock: 0, online: true },
+      { id: 'c', name: 'TUSKER LAGER', price: 300, categoryName: 'Drinks', stock: 12, online: true },
+    ]);
+    const names = live.tabs.flatMap((t) => t.items.map((i) => `${t.id}:${i.name}`));
+    expect(names).toContain('cocktails:Blue Lagoon');
+    expect(names).toContain('beer:Tusker Lager');
+    expect(names.some((n) => n.includes('Ciroc'))).toBe(false); // a bottle with none left stays off
+  });
+});

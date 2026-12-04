@@ -4,7 +4,7 @@
 import printed from './printed.json';
 import links from './links.json';
 import photos from './photos.json';
-import { GROUP_LABEL, HIDE_FROM_MENU, MISFILED, POS_TABS, sectionFor, sectionRank, PRINTED_TABS, UNMATCHED_PRICE, type MenuGroup } from './config';
+import { GROUP_LABEL, HIDE_FROM_MENU, MADE_TO_ORDER_TABS, MISFILED, POS_TABS, drinkTabByName, sectionFor, sectionRank, PRINTED_TABS, UNMATCHED_PRICE, type MenuGroup } from './config';
 import { bestMatch, displayName, splitSize, type BoardItem } from './match';
 
 export type MenuPrice = {
@@ -108,12 +108,12 @@ export function buildMenu(board: BoardItem[] | null): Menu {
     for (const tab of tabs) {
       const from = PRINTED_TABS[tab.id]?.extraFrom;
       if (!from) continue;
-      const extra = tillTab(till.filter((b) => !used.has(b.id) && inCats(b, from)), `${tab.id}-`, tab.id);
+      const extra = tillTab(till.filter((b) => !used.has(b.id) && (inCats(b, from) || byName(b, tab.id))), `${tab.id}-`, tab.id);
       tab.items.push(...extra);
       extra.forEach((e) => e.prices.forEach((p) => p.posId && used.add(p.posId)));
     }
     for (const t of POS_TABS) {
-      const items = tillTab(till.filter((b) => !used.has(b.id) && inCats(b, t.from) && !isMisfiled(b)), '', t.id);
+      const items = tillTab(till.filter((b) => !used.has(b.id) && (inCats(b, t.from) || byName(b, t.id)) && !isMisfiled(b)), '', t.id);
       if (items.length) tabs.push({ id: t.id, name: t.name, group: t.group, blurb: t.blurb, items });
     }
   }
@@ -123,6 +123,18 @@ export function buildMenu(board: BoardItem[] | null): Menu {
     .filter((g) => g.tabs.length);
 
   return { tabs: tabs.filter((t) => t.items.length), groups, live, report };
+}
+
+/** Every till category some tab is built from: an item in one of these is placed by its category. */
+const DETAILED_CATS = new Set([
+  ...POS_TABS.flatMap((t) => t.from),
+  ...Object.values(PRINTED_TABS).flatMap((t) => t.extraFrom ?? []),
+].map((c) => c.toUpperCase()));
+
+/** A till without detailed categories (only "Drinks", "Food", or none): place the item by its name. */
+function byName(b: BoardItem, tabId: string) {
+  if (DETAILED_CATS.has((b.categoryName ?? '').trim().toUpperCase())) return false;
+  return drinkTabByName(b.name) === tabId;
 }
 
 function inCats(b: BoardItem, cats: string[]) {
@@ -139,7 +151,7 @@ function tillTab(items: BoardItem[], idPrefix: string, tabId: string): MenuItem[
     const key = base.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
     const row = rows.get(key) ?? { name: displayName(base), description: b.description ?? null, image: b.imageUrl ?? null, prices: [] };
     if (row.prices.some((p) => p.label === size.label)) continue; // same size typed twice: keep the first
-    row.prices.push({ label: size.label, price: b.price, posId: b.id, soldOut: b.stock === 0, order: size.order });
+    row.prices.push({ label: size.label, price: b.price, posId: b.id, soldOut: b.stock === 0 && !MADE_TO_ORDER_TABS.has(tabId), order: size.order });
     if (b.online && !row.online) row.online = b.id;
     rows.set(key, row);
   }

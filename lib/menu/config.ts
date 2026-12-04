@@ -106,3 +106,30 @@ export function sectionRank(tabId: string, section: string | undefined): number 
   const i = SECTIONS[tabId]?.findIndex(([label]) => label === section) ?? -1;
   return i < 0 ? 99 : i;
 }
+
+// ─── Drinks by name ──────────────────────────────────────────────────────────
+// The live Triple Two till has only broad categories (Drinks, Food, Snacks…) and many
+// items with none, so a drink that isn't in a detailed bar category is placed by its
+// name. First match wins; anything that matches nothing stays off the bar tabs.
+const DRINK_TABS_BY_NAME: Array<[tab: string, match: RegExp]> = [
+  ['hot-drinks', /\b(hot ?toddy|tea|coffee|latte|cappuccino|espresso|americano|macchiato|hot chocolate|hot milk|dawa)\b/i],
+  ['cocktails', /cocktail|mocktail|mojito|margarita|negroni|daiquiri|daquiri|cosmopolitan|long island|\bmule\b|sangria|spritz|old fashioned|whiske?y sour|\bsour\b|lagoon|bramble|caipi|screwdriver|sunrise|subnrise|sunburn|ranch water|pink ?lady|mikado|gold rush|cuba libre|shades of|[&+] ?tonic|and tonic|pina colada|mimosa|bellini|martini cocktail|espresso martini/i],
+  ['shooters', /shooter|jag+er ?bomb|brain damage|\bb-?52\b|kamikaze|tequila slammer/i],
+  ['soft-drinks', /\b(drunken ape|handas|pick n peel|perrier|soda|coke|coca|pepsi|fanta|sprite|mirinda|7 ?up|mountain dew|red ?bull|monster|predator|power play|keringet|aquamist|dasani|water|tonic|ginger ale|delmonte|del monte|minute maid|krest|stoney|alvaro|novida|ice tea|iced tea|juice)\b/i],
+  ['wine', /wine|champagne|mo[eë]t|veuve|esperance|mucho ?mas|katina|mara (red|white)|pac+he+c+o|fragolino|merlot|shiraz|cabernet|carbenet|sauvignon|chardonnay|cardonnay|pinot|malbec|\bros[eé]\b|prosecco|\bbrut\b|moscato|pinotage|bordeaux|chateau|4th street|four cousins|4 cousins|drosty|cellar cask|frontera|robertson|nederburg|\bkwv\b|jacob'?s? ?creek|trumpeter|opulenza|electio|argento|bianco|nobile|trebbiano|trebiano|allegro|clear waters|durban ?ville|dragon back|birds ?& ?bees|blackbird|hesketh|kadete|vondeling|mandala|vieille|bruce jack|carmela|canti|itinera|vinum|playa del sol|jourbert|joubert|dyukes|cilmor|asconi|bella storia|sweet red|dry red|dry white|sweet white/i],
+  ['single-malt', /glenfid+ich|glenfidich|glenlivet|glenmorangie|singleton|macallan|lagavulin|talisker|\boban\b|single malt|dalmore|glengrant|glen grant/i],
+  ['whisky', /whisk|johnnie|\bjw\b|black label|red label|blue label|ble label|double black|gold label|green label|chivas|jameson|jack d|\bjd\b|jim beam|famous grouse|grants?\b|balentine|ballantine|j ?& ?b\b|monkey shoulder|tullamore|bushmill|vat ?69|\bvat\b|gentleman jack|black barrel|black and white|black & white|\bkc\b|hunter'?s choice|best whisky|william lawson|dewar|teacher'?s|bond 7/i],
+  ['gin', /\bgin\b|gordon|tanq|\btq\b|beefeater|bombay|hendrick|malfy|gilbey|botanist|\bk\.?o\b|chrome|kenya cane citrus|58 orange/i],
+  ['vodka-tequila', /vodka|smirnoff(?! ice)|absolut|belvedere|ciroc|grey goose|ketel|tequila|patron|don ?julio|cuervo|olmeca|camino|astral|sierra|1800|casamigos/i],
+  ['cognac', /cognac|hennes+e?y|martell?|remy|camus|\bvsop\b|\bvs\b|\bxo\b|richot|viceroy|brandy|grand ?marn|grandmarn|courvoisier/i],
+  ['liqueurs', /\brum\b|captain|bacardi|barcadi|malibu|myers|myres|baileys|amarula|sheridan|jag+er(meister)?|campari|martini (rosso|bianco)|drambuie|fernet|archers|zappa|sambuca|southern comfort|liqu|kahlua|cointreau|tia maria|aperol|angostura|kenya cane|caribia|bols/i],
+  ['beer', /beer|lager|stout|tusker|tursker|white ?cap|pilsner|guin+es|heineken|corona|desp|windhoek|balozi|summit|savan+ah?|hunters|cider|snapp?\b|black ice|smirnoff ice|s\. ice|manyatta|mura tatu|jumping monk|asante|bucket|kubwa|\bcan\b|budweiser|stella|castle|\b254\b|tusker ndimu|kingfisher/i],
+];
+
+/** Bar (or hot-drinks) tab for a till item by its name, for tills without detailed categories. */
+export function drinkTabByName(name: string): string | undefined {
+  return DRINK_TABS_BY_NAME.find(([, re]) => re.test(name))?.[0];
+}
+
+/** Made to order: the till keeps no real stock for these, so 0 there doesn't mean sold out. */
+export const MADE_TO_ORDER_TABS = new Set(['cocktails', 'shooters', 'hot-drinks', 'juices', 'smoothies']);
