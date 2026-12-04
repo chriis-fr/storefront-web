@@ -10,6 +10,7 @@ export const SITE_NAV = [
   { href: '/menu', label: 'Menu' },
   { href: '/#specials', label: 'Specials' },
   { href: '/#whats-on', label: "What's on" },
+  { href: '/rooms', label: 'Rooms' },
   { href: '/search', label: 'Order online' },
   { href: '/#visit', label: 'Visit us' },
 ];
