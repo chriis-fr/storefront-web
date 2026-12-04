@@ -1,5 +1,4 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter, Oswald } from 'next/font/google';
 import localFont from 'next/font/local';
 import './globals.css';
 import './tt.css';
@@ -14,9 +13,10 @@ export const viewport: Viewport = {
   colorScheme: 'dark',
 };
 
-const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
-// The menu's serif, self-hosted (SIL Open Font License) so builds never depend on
-// reaching fonts.googleapis.com — the duka build server failed to fetch it once.
+// All three typefaces are self-hosted (SIL Open Font License): the duka build server's
+// connection to fonts.googleapis.com is unreliable and failed two deploys.
+const inter = localFont({ src: './fonts/inter-latin-wght-normal.woff2', weight: '100 900', display: 'swap', variable: '--font-inter', fallback: ['system-ui', 'Segoe UI', 'sans-serif'] });
+// The menu's serif.
 const serif = localFont({
   src: [
     { path: './fonts/cormorant-garamond-latin-500-normal.woff2', weight: '500', style: 'normal' },
@@ -27,7 +27,7 @@ const serif = localFont({
   variable: '--font-serif',
   fallback: ['Georgia', 'Times New Roman', 'serif'],
 });
-const oswald = Oswald({ subsets: ['latin'], display: 'swap', variable: '--font-oswald', weight: ['400', '500', '600'] });
+const oswald = localFont({ src: './fonts/oswald-latin-wght-normal.woff2', weight: '200 700', display: 'swap', variable: '--font-oswald', fallback: ['Arial Narrow', 'sans-serif'] });
 
 const title = `${BRAND.longName} — ${BRAND.tagline}`;
 
