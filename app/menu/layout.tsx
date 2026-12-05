@@ -2,6 +2,7 @@
 import Link from 'next/link';
 import { Phone } from 'lucide-react';
 import { BRAND, telHref } from '@/lib/brand';
+import { PoweredByChains } from '@/components/tt/powered-by-chains';
 
 // The QR menu's own frame: the 222 mark, call, and a way back to the site. No shop
 // header, cart or client scripts, so it opens fast on a weak phone signal.
@@ -24,6 +25,7 @@ export default function MenuLayout({ children }: { children: React.ReactNode }) 
         <img src={BRAND.logo.whiteSmall} alt="" width={32} height={38} />
         <p>Prices in Kenya shillings, as charged at the till. Please tell your server about any allergies.</p>
         <p><Link href="/" prefetch={false}>{BRAND.longName}</Link> · {BRAND.address} · <Link href="/menu/credits" prefetch={false}>Photo credits</Link></p>
+        <PoweredByChains />
       </footer>
     </div>
   );

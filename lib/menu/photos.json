@@ -845,6 +845,234 @@
    "l": "/tt/menu/bar-c-spritz-640.webp"
   }
  },
+ "drinks": {
+  "black-coffee": {
+   "s": "/tt/menu/drink-black-coffee-192.webp",
+   "l": "/tt/menu/drink-black-coffee-640.webp"
+  },
+  "black-tea": {
+   "s": "/tt/menu/drink-black-tea-192.webp",
+   "l": "/tt/menu/drink-black-tea-640.webp"
+  },
+  "ginger-tea": {
+   "s": "/tt/menu/drink-ginger-tea-192.webp",
+   "l": "/tt/menu/drink-ginger-tea-640.webp"
+  },
+  "green-tea": {
+   "s": "/tt/menu/drink-green-tea-192.webp",
+   "l": "/tt/menu/drink-green-tea-640.webp"
+  },
+  "hot-chocolate": {
+   "s": "/tt/menu/drink-hot-chocolate-192.webp",
+   "l": "/tt/menu/drink-hot-chocolate-640.webp"
+  },
+  "hot-milk": {
+   "s": "/tt/menu/drink-hot-milk-192.webp",
+   "l": "/tt/menu/drink-hot-milk-640.webp"
+  },
+  "hottoddy": {
+   "s": "/tt/menu/drink-hottoddy-192.webp",
+   "l": "/tt/menu/drink-hottoddy-640.webp"
+  },
+  "ice-tea": {
+   "s": "/tt/menu/drink-ice-tea-192.webp",
+   "l": "/tt/menu/drink-ice-tea-640.webp"
+  },
+  "lemon-tea": {
+   "s": "/tt/menu/drink-lemon-tea-192.webp",
+   "l": "/tt/menu/drink-lemon-tea-640.webp"
+  },
+  "tea-masala": {
+   "s": "/tt/menu/drink-tea-masala-192.webp",
+   "l": "/tt/menu/drink-tea-masala-640.webp"
+  },
+  "white-coffee": {
+   "s": "/tt/menu/drink-white-coffee-192.webp",
+   "l": "/tt/menu/drink-white-coffee-640.webp"
+  },
+  "white-tea": {
+   "s": "/tt/menu/drink-white-tea-192.webp",
+   "l": "/tt/menu/drink-white-tea-640.webp"
+  },
+  "dennis-cocktails": {
+   "s": "/tt/menu/drink-dennis-cocktails-192.webp",
+   "l": "/tt/menu/drink-dennis-cocktails-640.webp"
+  },
+  "mikado": {
+   "s": "/tt/menu/drink-mikado-192.webp",
+   "l": "/tt/menu/drink-mikado-640.webp"
+  },
+  "mikado-whiskey-cocktail": {
+   "s": "/tt/menu/drink-mikado-whiskey-cocktail-192.webp",
+   "l": "/tt/menu/drink-mikado-whiskey-cocktail-640.webp"
+  },
+  "mocktail": {
+   "s": "/tt/menu/drink-mocktail-192.webp",
+   "l": "/tt/menu/drink-mocktail-640.webp"
+  },
+  "ranch-water": {
+   "s": "/tt/menu/drink-ranch-water-192.webp",
+   "l": "/tt/menu/drink-ranch-water-640.webp"
+  },
+  "raspberry-cocktail": {
+   "s": "/tt/menu/drink-raspberry-cocktail-192.webp",
+   "l": "/tt/menu/drink-raspberry-cocktail-640.webp"
+  },
+  "tango-sour": {
+   "s": "/tt/menu/drink-tango-sour-192.webp",
+   "l": "/tt/menu/drink-tango-sour-640.webp"
+  },
+  "jack-daniels": {
+   "s": "/tt/menu/drink-jack-daniels-192.webp",
+   "l": "/tt/menu/drink-jack-daniels-640.webp"
+  },
+  "jack-daniels-single-barrel": {
+   "s": "/tt/menu/drink-jack-daniels-single-barrel-192.webp",
+   "l": "/tt/menu/drink-jack-daniels-single-barrel-640.webp"
+  },
+  "glenlivet-12-yrs": {
+   "s": "/tt/menu/drink-glenlivet-12-yrs-192.webp",
+   "l": "/tt/menu/drink-glenlivet-12-yrs-640.webp"
+  },
+  "don-julio": {
+   "s": "/tt/menu/drink-don-julio-192.webp",
+   "l": "/tt/menu/drink-don-julio-640.webp"
+  },
+  "don-julio-blanco": {
+   "s": "/tt/menu/drink-don-julio-blanco-192.webp",
+   "l": "/tt/menu/drink-don-julio-blanco-640.webp"
+  },
+  "don-julio-reposado": {
+   "s": "/tt/menu/drink-don-julio-reposado-192.webp",
+   "l": "/tt/menu/drink-don-julio-reposado-640.webp"
+  },
+  "patron-reposado": {
+   "s": "/tt/menu/drink-patron-reposado-192.webp",
+   "l": "/tt/menu/drink-patron-reposado-640.webp"
+  },
+  "patron-silver": {
+   "s": "/tt/menu/drink-patron-silver-192.webp",
+   "l": "/tt/menu/drink-patron-silver-640.webp"
+  },
+  "patron-xo": {
+   "s": "/tt/menu/drink-patron-xo-192.webp",
+   "l": "/tt/menu/drink-patron-xo-640.webp"
+  },
+  "patron-xo-cafe": {
+   "s": "/tt/menu/drink-patron-xo-cafe-192.webp",
+   "l": "/tt/menu/drink-patron-xo-cafe-640.webp"
+  },
+  "hennessy-vs": {
+   "s": "/tt/menu/drink-hennessy-vs-192.webp",
+   "l": "/tt/menu/drink-hennessy-vs-640.webp"
+  },
+  "hennessy-vsop": {
+   "s": "/tt/menu/drink-hennessy-vsop-192.webp",
+   "l": "/tt/menu/drink-hennessy-vsop-640.webp"
+  },
+  "rémy-martin": {
+   "s": "/tt/menu/drink-r-my-martin-192.webp",
+   "l": "/tt/menu/drink-r-my-martin-640.webp"
+  },
+  "sparkling-wine": {
+   "s": "/tt/menu/drink-sparkling-wine-192.webp",
+   "l": "/tt/menu/drink-sparkling-wine-640.webp"
+  },
+  "la-vieille-ferme-rose": {
+   "s": "/tt/menu/drink-la-vieille-ferme-rose-192.webp",
+   "l": "/tt/menu/drink-la-vieille-ferme-rose-640.webp"
+  },
+  "dry-wine-white": {
+   "s": "/tt/menu/drink-dry-wine-white-192.webp",
+   "l": "/tt/menu/drink-dry-wine-white-640.webp"
+  },
+  "robertson-white": {
+   "s": "/tt/menu/drink-robertson-white-192.webp",
+   "l": "/tt/menu/drink-robertson-white-640.webp"
+  },
+  "fragolino": {
+   "s": "/tt/menu/drink-fragolino-192.webp",
+   "l": "/tt/menu/drink-fragolino-640.webp"
+  },
+  "jacob-creek-shiraz": {
+   "s": "/tt/menu/drink-jacob-creek-shiraz-192.webp",
+   "l": "/tt/menu/drink-jacob-creek-shiraz-640.webp"
+  },
+  "moet-chandon": {
+   "s": "/tt/menu/drink-moet-chandon-192.webp",
+   "l": "/tt/menu/drink-moet-chandon-640.webp"
+  },
+  "robertson-sweet-red": {
+   "s": "/tt/menu/drink-robertson-sweet-red-192.webp",
+   "l": "/tt/menu/drink-robertson-sweet-red-640.webp"
+  },
+  "wine": {
+   "s": "/tt/menu/drink-wine-192.webp",
+   "l": "/tt/menu/drink-wine-640.webp"
+  },
+  "guarana": {
+   "s": "/tt/menu/drink-guarana-192.webp",
+   "l": "/tt/menu/drink-guarana-640.webp"
+  },
+  "hunters-dry": {
+   "s": "/tt/menu/drink-hunters-dry-192.webp",
+   "l": "/tt/menu/drink-hunters-dry-640.webp"
+  },
+  "254-beers": {
+   "s": "/tt/menu/drink-254-beers-192.webp",
+   "l": "/tt/menu/drink-254-beers-640.webp"
+  },
+  "apple-juice": {
+   "s": "/tt/menu/drink-apple-juice-192.webp",
+   "l": "/tt/menu/drink-apple-juice-640.webp"
+  },
+  "lime-juice": {
+   "s": "/tt/menu/drink-lime-juice-192.webp",
+   "l": "/tt/menu/drink-lime-juice-640.webp"
+  },
+  "maison-perrier-sparkling-water": {
+   "s": "/tt/menu/drink-maison-perrier-sparkling-water-192.webp",
+   "l": "/tt/menu/drink-maison-perrier-sparkling-water-640.webp"
+  },
+  "mango-juice": {
+   "s": "/tt/menu/drink-mango-juice-192.webp",
+   "l": "/tt/menu/drink-mango-juice-640.webp"
+  },
+  "orange-juice-fresh": {
+   "s": "/tt/menu/drink-orange-juice-fresh-192.webp",
+   "l": "/tt/menu/drink-orange-juice-fresh-640.webp"
+  },
+  "papaya-juice": {
+   "s": "/tt/menu/drink-papaya-juice-192.webp",
+   "l": "/tt/menu/drink-papaya-juice-640.webp"
+  },
+  "passion-juice": {
+   "s": "/tt/menu/drink-passion-juice-192.webp",
+   "l": "/tt/menu/drink-passion-juice-640.webp"
+  },
+  "pineapple-juice": {
+   "s": "/tt/menu/drink-pineapple-juice-192.webp",
+   "l": "/tt/menu/drink-pineapple-juice-640.webp"
+  },
+  "sugarcane-juice": {
+   "s": "/tt/menu/drink-sugarcane-juice-192.webp",
+   "l": "/tt/menu/drink-sugarcane-juice-640.webp"
+  },
+  "water": {
+   "s": "/tt/menu/drink-water-192.webp",
+   "l": "/tt/menu/drink-water-640.webp"
+  }
+ },
+ "styles": {
+  "wine-white": {
+   "s": "/tt/menu/style-wine-white-192.webp",
+   "l": "/tt/menu/style-wine-white-640.webp"
+  },
+  "wine-sparkling": {
+   "s": "/tt/menu/style-wine-sparkling-192.webp",
+   "l": "/tt/menu/style-wine-sparkling-640.webp"
+  }
+ },
  "brands": [
   {
    "key": "jd-honey",
@@ -858,7 +1086,7 @@
   },
   {
    "key": "jack-daniels",
-   "match": "^(jack daniel|jd)$",
+   "match": "jack daniel|\bjd\b",
    "cocktail": false
   },
   {
@@ -1273,7 +1501,7 @@
   },
   {
    "key": "c-daiquiri",
-   "match": "daq?u?iri|daquiri",
+   "match": "dai?q?u?iri|daquiri",
    "cocktail": true
   },
   {
@@ -3342,6 +3570,566 @@
    "license": "by",
    "version": "2.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-black-coffee-192.webp",
+   "title": "Free black coffee cup top",
+   "creator": null,
+   "source": "rawpixel",
+   "landing": "https://www.rawpixel.com/image/5915008/image-background-public-domain-wooden",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-black-tea-192.webp",
+   "title": "black tea",
+   "creator": "Marntzu cook",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/69701588@N05/8189272425",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-ginger-tea-192.webp",
+   "title": null,
+   "creator": "thevelvetbird",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/48887460@N08/5040698116",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-green-tea-192.webp",
+   "title": "Free hot green tea cup",
+   "creator": null,
+   "source": "rawpixel",
+   "landing": "https://www.rawpixel.com/image/5915419/image-public-domain-leaf-green",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-hot-chocolate-192.webp",
+   "title": "Hot chocolate mug with whipped cream",
+   "creator": "User Jonik on en.wikipedia",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=512646",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-hot-milk-192.webp",
+   "title": "A white cup of hot milk tea is placed beside a small green indoor plant in a white pot on a wooden cafe table.",
+   "creator": "Alina Kakshapati",
+   "source": "wordpress",
+   "landing": "https://wordpress.org/photos/photo/2976ae9829/",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-hottoddy-192.webp",
+   "title": "Apple cider with whisky",
+   "creator": "WarmSleepy",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/33498942@N04/8365287117",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-ice-tea-192.webp",
+   "title": "ice tea glass in vietnam trà đá việt nam",
+   "creator": "Saigon Time",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/117673294@N04/43670804651",
+   "license": "cc0",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-lemon-tea-192.webp",
+   "title": "Ice Tea Time, Sit down and Relax!",
+   "creator": "moonjazz",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/8398907@N02/2501107292",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-tea-masala-192.webp",
+   "title": "Finally tried masala chai @thechaicart it's tasty & they're friendly!",
+   "creator": "Shockingly Tasty",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49506223@N00/7755517420",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-white-coffee-192.webp",
+   "title": "chocolate milk chocolate milk chocolate milk",
+   "creator": "pheezy",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/51035644690@N01/96474336",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-white-tea-192.webp",
+   "title": "Tea",
+   "creator": "Glutnix",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/41894168820@N01/13816108",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-dennis-cocktails-192.webp",
+   "title": "Patrón cocktail bar (5807919992)",
+   "creator": "Financial Times",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=33307599",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-mikado-192.webp",
+   "title": "Red cocktail glass (1)",
+   "creator": "mulberrymedia25",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/204192551@N08/55052881536",
+   "license": "pdm",
+   "version": "1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-mikado-whiskey-cocktail-192.webp",
+   "title": "clover club improved whiskey cocktail",
+   "creator": "goodiesfirst",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49215102@N00/3285775820",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-mocktail-192.webp",
+   "title": "Closeup of decorated cocktail summer drink",
+   "creator": "Rawpixel Ltd",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/147875007@N03/40640198875",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-ranch-water-192.webp",
+   "title": "That Was Yesterday",
+   "creator": "Howdy, I'm HMK",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/48889115061@N01/54278971417",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-raspberry-cocktail-192.webp",
+   "title": "Ramble",
+   "creator": "StuartWebster",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/34883952@N02/4211945242",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-tango-sour-192.webp",
+   "title": "The Primrose",
+   "creator": "sarahstierch",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/7633518@N08/51964473457",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-jack-daniels-192.webp",
+   "title": "Jack Daniel's",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0082184081839",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-jack-daniels-single-barrel-192.webp",
+   "title": "xx:jack-daniel-s Jack Daniels Single barrel select",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0082184787182",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-glenlivet-12-yrs-192.webp",
+   "title": "File:The Glenlivet - 12 yr Single Malt.JPG",
+   "creator": "ChickenFalls",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=18317796",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-don-julio-192.webp",
+   "title": "xx:tequila Don julio",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0674545000063",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-don-julio-blanco-192.webp",
+   "title": "xx:tequila Don julio",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0674545000063",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-don-julio-reposado-192.webp",
+   "title": "Don julio",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0674545000414",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-patron-reposado-192.webp",
+   "title": "Anejo patron",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0721733000012",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-patron-silver-192.webp",
+   "title": "Patron",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0721733000210",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-patron-xo-192.webp",
+   "title": "Patron XO cafe dark",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0721733001286",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-patron-xo-cafe-192.webp",
+   "title": "Patron XO cafe dark",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0721733001286",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-hennessy-vs-192.webp",
+   "title": "xx:hennessy Hennessy VS COGNAC",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3245990255307",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-hennessy-vsop-192.webp",
+   "title": "hennessy vsop",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0081753832179",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-r-my-martin-192.webp",
+   "title": "Cognac Remy Martin Vsop Mature Cask (6) 40%",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3024480008797",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-sparkling-wine-192.webp",
+   "title": "Toasting Champagne",
+   "creator": "Waldo Jaquith",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/72362970@N00/89050759",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-la-vieille-ferme-rose-192.webp",
+   "title": "xx:la-vieille-ferme La Vieille Ferme Luberon Blanc 2015",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/3296180000047",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-dry-wine-white-192.webp",
+   "title": "Alessi Mami White Wine Glass",
+   "creator": "Didriks",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49889671@N03/18092074634",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-robertson-white-192.webp",
+   "title": "xx:Semi sweet red Robertson winery",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/6002039008204",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-fragolino-192.webp",
+   "title": "Fragolino",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/8004300257708",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-jacob-creek-shiraz-192.webp",
+   "title": "Jacob's Creek Shiraz Cabernet",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/9300727445117",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-moet-chandon-192.webp",
+   "title": "Moet Chandon",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0088076161658",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-robertson-sweet-red-192.webp",
+   "title": "xx:Semi sweet red Robertson winery",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/6002039008204",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-wine-192.webp",
+   "title": "Wine",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0742688000018",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-guarana-192.webp",
+   "title": "guarana",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/7658665100806",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-hunters-dry-192.webp",
+   "title": "Hunter's dry",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/6001108001481",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-254-beers-192.webp",
+   "title": "HaandBryggeriet Hesjeøl",
+   "creator": "Bernt Rostad",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/67975030@N00/5135094324",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-apple-juice-192.webp",
+   "title": "Apple juice glass",
+   "creator": "JeanBono",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=41967755",
+   "license": "by",
+   "version": "4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-lime-juice-192.webp",
+   "title": "Mojito",
+   "creator": "TheCulinaryGeek",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/72949902@N00/5084101811",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-maison-perrier-sparkling-water-192.webp",
+   "title": "xx:Maison perrier Maison perrier grapefruit",
+   "creator": "Open Food Facts contributors",
+   "source": "openfoodfacts",
+   "landing": "https://world.openfoodfacts.org/product/0055000209342",
+   "license": "by-sa",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-mango-juice-192.webp",
+   "title": "mango dream",
+   "creator": "Matthias Rhomberg",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/33772123@N03/3444207913",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-orange-juice-fresh-192.webp",
+   "title": "Orange Juice",
+   "creator": "Yu. Samoilov",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/110751683@N02/13638538444",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-papaya-juice-192.webp",
+   "title": "Papaya juice",
+   "creator": "Midori",
+   "source": "wikimedia",
+   "landing": "https://commons.wikimedia.org/w/index.php?curid=10491417",
+   "license": "by",
+   "version": "3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-passion-juice-192.webp",
+   "title": "Siem Reap: iced passion fruit juice",
+   "creator": "@felixtriller",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/21480682@N03/5057850765",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-pineapple-juice-192.webp",
+   "title": "Juiced",
+   "creator": "Rob.Bertholf",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/35297772@N00/14006604761",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-sugarcane-juice-192.webp",
+   "title": "Sugarcane juice",
+   "creator": "insatiablemunch",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/48041244@N05/14685760080",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/drink-water-192.webp",
+   "title": "Bottled water",
+   "creator": "TheDigitel Myrtle Beach",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/63360473@N08/6972595593",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/style-wine-white-192.webp",
+   "title": "Alessi Mami White Wine Glass",
+   "creator": "Didriks",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/49889671@N03/18092074634",
+   "license": "by",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  {
+   "photo": "/tt/menu/style-wine-sparkling-192.webp",
+   "title": "Toasting Champagne",
+   "creator": "Waldo Jaquith",
+   "source": "flickr",
+   "landing": "https://www.flickr.com/photos/72362970@N00/89050759",
+   "license": "by-sa",
+   "version": "2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
   }
  ]
 }

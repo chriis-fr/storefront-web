@@ -1,13 +1,16 @@
 import type { MetadataRoute } from 'next';
+import { siteUrl } from '@/lib/seo';
 
 export default function robots(): MetadataRoute.Robots {
-  const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
-
+  const url = siteUrl();
   return {
     rules: {
       userAgent: '*',
-      allow: '/'
+      allow: '/',
+      // Private or per-guest pages: nothing for a search engine there.
+      disallow: ['/api/', '/cart', '/checkout', '/account', '/orders', '/offline'],
     },
-    sitemap: `${siteUrl}/sitemap.xml`
+    sitemap: `${url}/sitemap.xml`,
+    host: url,
   };
 }

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { notFound } from 'next/navigation';
+import { redirect } from 'next/navigation';
 import { ProductDetail } from '@/components/catalog/product-detail';
 import { getProduct } from '@/lib/provider';
 
@@ -26,9 +26,9 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
   const { id } = await params;
   const product = await getProduct(id).catch(() => null);
 
-  if (!product) {
-    notFound();
-  }
+  // A product that is gone (sold out for good, renamed on the till): send the guest to the
+  // shop rather than a dead page.
+  if (!product) redirect('/search');
 
   return <ProductDetail product={product} />;
 }

@@ -4,6 +4,7 @@
 //   node scripts/menu/fetch-photos.mjs
 //
 // photo-picks.json keys:  item:<printed dish id>  cat:<menu tab id>  bar:<brand key from bar-photos.json>
+//                         drink:<menu id of a till drink>  style:<tab>-<section> (e.g. style:wine-white)
 //   { url, landing, title, creator, license, version, licenseUrl, source }   an openly licensed photo
 //   { local: "public/tt/menu/item-<id>", source: "printed-menu" }           Triple Two's own photo
 //                                                                             (files made by crop-burgers.mjs)
@@ -26,9 +27,10 @@ mkdirSync(OUT, { recursive: true });
 const UA = { 'User-Agent': 'TripleTwoMenu/1.0' };
 const ALLOWED = new Set(['by', 'by-sa', 'cc0', 'pdm']);
 const web = (f) => `/${f.replace(/^public\//, '')}`;
-const bucket = (ns) => (ns === 'item' ? 'items' : ns === 'cat' ? 'cats' : 'bar');
+const bucket = (ns) => ({ item: 'items', cat: 'cats', bar: 'bar', drink: 'drinks', style: 'styles' })[ns] ?? 'bar';
 
-const photos = { items: {}, cats: {}, bar: {}, brands: [], credits: [] };
+// drinks: one till drink by its canonical menu id; styles: a stand-in per style (white wine…).
+const photos = { items: {}, cats: {}, bar: {}, drinks: {}, styles: {}, brands: [], credits: [] };
 let fetched = 0;
 for (const [key, p] of Object.entries(picks)) {
   if (key.startsWith('_') || !p) continue;

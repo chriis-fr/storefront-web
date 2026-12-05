@@ -1,141 +1,779 @@
 {
   "_note": "Bar drinks → photo. Rows are matched top to bottom by `match` (case-insensitive regex on the till name), so specific lines come before general ones. `q` is the search, `src` off = Open Food Facts bottle photos, ov = Openverse (cocktails). Wines use the category photo.",
   "brands": [
-    { "key": "jd-honey", "match": "(jack d|jd).*honey", "q": "Jack Daniel's Tennessee Honey", "src": "off" },
-    { "key": "jd-fire", "match": "jack d.*fire", "q": "Jack Daniel's Tennessee Fire", "src": "off" },
-    { "key": "jd-single-barrel", "match": "jack d.*single", "q": "Jack Daniel's Single Barrel", "src": "off" },
-    { "key": "gentleman-jack", "match": "gentleman jack", "q": "Gentleman Jack whiskey", "src": "off" },
-    { "key": "jack-daniels", "match": "^(jack daniel|jd)$", "q": "Jack Daniel's Old No. 7", "src": "off" },
-    { "key": "jw-blue", "match": "bl?e? label", "q": "Johnnie Walker Blue Label", "src": "off" },
-    { "key": "jw-black", "match": "^black label|double black", "q": "Johnnie Walker Black Label", "src": "off" },
-    { "key": "jw-red", "match": "^red label", "q": "Johnnie Walker Red Label", "src": "off" },
-    { "key": "jw-gold", "match": "jw gold", "q": "Johnnie Walker Gold Label Reserve", "src": "off" },
-    { "key": "jw-green", "match": "jw green", "q": "Johnnie Walker Green Label", "src": "off" },
-    { "key": "chivas", "match": "chivas", "q": "Chivas Regal 12", "src": "off" },
-    { "key": "jameson", "match": "jameson|black barrell", "q": "Jameson Irish Whiskey", "src": "off" },
-    { "key": "famous-grouse", "match": "famous grouse", "q": "The Famous Grouse", "src": "off" },
-    { "key": "ballantines", "match": "balentine", "q": "Ballantine's Finest", "src": "off" },
-    { "key": "grants", "match": "^grants", "q": "Grant's Triple Wood", "src": "off" },
-    { "key": "jb", "match": "j&b", "q": "J&B Rare", "src": "off" },
-    { "key": "jim-beam", "match": "jim beam", "q": "Jim Beam bourbon", "src": "off" },
-    { "key": "monkey-shoulder", "match": "monkey shoulder", "q": "Monkey Shoulder", "src": "off" },
-    { "key": "tullamore", "match": "tullamore", "q": "Tullamore Dew", "src": "off" },
-    { "key": "vat69", "match": "^vat", "q": "Vat 69", "src": "off" },
-    { "key": "talisker", "match": "talisker", "q": "Talisker", "src": "off" },
-    { "key": "lagavulin", "match": "lagavulin", "q": "Lagavulin 16", "src": "off" },
-    { "key": "macallan", "match": "macallan", "q": "Macallan 12", "src": "off" },
-    { "key": "oban", "match": "oban", "q": "Oban 14", "src": "off" },
-    { "key": "glenfiddich", "match": "glenfid", "q": "Glenfiddich 12", "src": "off" },
-    { "key": "glenlivet", "match": "glenlivet", "q": "The Glenlivet 12", "src": "off" },
-    { "key": "glenmorangie", "match": "glenmorangie", "q": "Glenmorangie Original", "src": "off" },
-    { "key": "singleton", "match": "singleton", "q": "The Singleton 12", "src": "off" },
-    { "key": "bushmills", "match": "bushmill", "q": "Bushmills Original", "src": "off" },
-    { "key": "grand-marnier", "match": "grandmarn", "q": "Grand Marnier", "src": "off" },
-
-    { "key": "beefeater-pink", "match": "beefeaters? pink", "q": "Beefeater Pink gin", "src": "off" },
-    { "key": "beefeater", "match": "beefeater", "q": "Beefeater London Dry Gin", "src": "off" },
-    { "key": "bombay", "match": "bombay", "q": "Bombay Sapphire", "src": "off" },
-    { "key": "gilbeys", "match": "gilbey", "q": "Gilbey's gin", "src": "off" },
-    { "key": "gordons-pink", "match": "gordons pink", "q": "Gordon's Pink gin", "src": "off" },
-    { "key": "gordons", "match": "^gordons", "q": "Gordon's London Dry Gin", "src": "off" },
-    { "key": "hendricks", "match": "hendrick", "q": "Hendrick's gin", "src": "off" },
-    { "key": "malfy", "match": "malfy", "q": "Malfy gin", "src": "off" },
-    { "key": "tanqueray-10", "match": "tanq.*(no.?10|royal)", "q": "Tanqueray No. Ten", "src": "off" },
-    { "key": "tanqueray-sevilla", "match": "tanq.*sevilla", "q": "Tanqueray Flor de Sevilla", "src": "off" },
-    { "key": "tanqueray-rangpur", "match": "(tanq|tq).*r[au]n?gpu?r", "q": "Tanqueray Rangpur", "src": "off" },
-    { "key": "tanqueray", "match": "tanq", "q": "Tanqueray London Dry Gin", "src": "off" },
-    { "key": "botanist", "match": "botanist", "q": "The Botanist gin", "src": "off" },
-
-    { "key": "absolut", "match": "absolut", "q": "Absolut Vodka", "src": "off" },
-    { "key": "belvedere", "match": "belvedere", "q": "Belvedere vodka", "src": "off" },
-    { "key": "ciroc", "match": "ciroc", "q": "Ciroc vodka", "src": "off" },
-    { "key": "grey-goose", "match": "grey goose", "q": "Grey Goose vodka", "src": "off" },
-    { "key": "ketel-one", "match": "ketel", "q": "Ketel One vodka", "src": "off" },
-    { "key": "smirnoff", "match": "smirnoff", "q": "Smirnoff Red vodka", "src": "off" },
-    { "key": "don-julio", "match": "don ?julio", "q": "Don Julio Blanco tequila", "src": "off" },
-    { "key": "jose-cuervo", "match": "cuervo", "q": "Jose Cuervo Especial", "src": "off" },
-    { "key": "olmeca", "match": "olmeca", "q": "Olmeca tequila", "src": "off" },
-    { "key": "patron", "match": "patron", "q": "Patron Silver tequila", "src": "off" },
-    { "key": "camino", "match": "camino", "q": "Camino Real tequila", "src": "off" },
-
-    { "key": "hennessy", "match": "henness?e?y", "q": "Hennessy VSOP", "src": "off" },
-    { "key": "martell", "match": "martell?", "q": "Martell VSOP cognac", "src": "off" },
-    { "key": "remy-martin", "match": "remy", "q": "Remy Martin VSOP", "src": "off" },
-    { "key": "camus", "match": "camus", "q": "Camus VSOP cognac", "src": "off" },
-    { "key": "richot", "match": "richot", "q": "Richot brandy", "src": "off" },
-    { "key": "viceroy", "match": "viceroy", "q": "Viceroy brandy", "src": "off" },
-
-    { "key": "amarula", "match": "amarula", "q": "Amarula cream liqueur", "src": "off" },
-    { "key": "baileys", "match": "baileys", "q": "Baileys Original Irish Cream", "src": "off" },
-    { "key": "bacardi", "match": "ba[rc]+adi", "q": "Bacardi Carta Blanca", "src": "off" },
-    { "key": "campari", "match": "campari", "q": "Campari", "src": "off" },
-    { "key": "captain-spiced", "match": "captain spiced", "q": "Captain Morgan Spiced Gold", "src": "off" },
-    { "key": "captain-gold", "match": "captain", "q": "Captain Morgan rum", "src": "off" },
-    { "key": "drambuie", "match": "drambuie", "q": "Drambuie", "src": "off" },
-    { "key": "fernet", "match": "fernet", "q": "Fernet Branca", "src": "off" },
-    { "key": "jagermeister", "match": "jag+e?r", "q": "Jagermeister", "src": "off" },
-    { "key": "malibu", "match": "malibu", "q": "Malibu coconut rum", "src": "off" },
-    { "key": "martini-bianco", "match": "martini bianco", "q": "Martini Bianco", "src": "off" },
-    { "key": "martini-rosso", "match": "martini rosso", "q": "Martini Rosso", "src": "off" },
-    { "key": "myers", "match": "myres|myers", "q": "Myers's rum", "src": "off" },
-    { "key": "sheridans", "match": "sheridan", "q": "Sheridan's liqueur", "src": "off" },
-    { "key": "southern-comfort", "match": "southern comfort", "q": "Southern Comfort", "src": "off" },
-    { "key": "archers", "match": "archers", "q": "Archers peach schnapps", "src": "off" },
-    { "key": "sambuca", "match": "zappa|sambuca", "q": "Sambuca", "src": "off" },
-
-    { "key": "tusker-cider", "match": "tusker cider", "q": "Tusker Cider", "src": "off" },
-    { "key": "tusker-lite", "match": "tusker lite", "q": "Tusker Lite", "src": "off" },
-    { "key": "tusker-malt", "match": "tusker malt", "q": "Tusker Malt Lager", "src": "off" },
-    { "key": "tusker", "match": "tusker", "q": "Tusker Lager", "src": "off" },
-    { "key": "whitecap", "match": "white ?cap|white crisp", "q": "White Cap Lager", "src": "off" },
-    { "key": "pilsner", "match": "pilsner", "q": "Pilsner Lager Kenya", "src": "off" },
-    { "key": "guinness", "match": "guin+es+", "q": "Guinness Foreign Extra Stout", "src": "off" },
-    { "key": "heineken-zero", "match": "heineken zero", "q": "Heineken 0.0", "src": "off" },
-    { "key": "heineken", "match": "heineken", "q": "Heineken lager", "src": "off" },
-    { "key": "corona", "match": "corona", "q": "Corona Extra", "src": "off" },
-    { "key": "desperados", "match": "desp", "q": "Desperados beer", "src": "off" },
-    { "key": "windhoek", "match": "windhoek", "q": "Windhoek Lager", "src": "off" },
-    { "key": "savanna", "match": "savan+ah?", "q": "Savanna Dry cider", "src": "off" },
-    { "key": "hunters", "match": "hunters", "q": "Hunter's Dry cider", "src": "off" },
-    { "key": "balozi", "match": "balozi", "q": "Balozi Lager", "src": "off" },
-    { "key": "smirnoff-ice", "match": "black ice|s\\. ice", "q": "Smirnoff Ice", "src": "off" },
-    { "key": "snapp", "match": "snapp?", "q": "Snapp apple", "src": "off" },
-    { "key": "summit", "match": "summit", "q": "Summit lager", "src": "off" },
-
-    { "key": "coca-cola-zero", "match": "coke zero", "q": "Coca-Cola Zero", "src": "off" },
-    { "key": "pepsi", "match": "pepsi", "q": "Pepsi cola bottle", "src": "off" },
-    { "key": "mirinda", "match": "mirinda", "q": "Mirinda orange", "src": "off" },
-    { "key": "seven-up", "match": "7 ?up", "q": "7Up", "src": "off" },
-    { "key": "mountain-dew", "match": "mountain dew", "q": "Mountain Dew", "src": "off" },
-    { "key": "red-bull", "match": "red ?bull", "q": "Red Bull Energy Drink", "src": "off" },
-    { "key": "keringet", "match": "keringet", "q": "Keringet water", "src": "off" },
-    { "key": "delmonte", "match": "delmonte|del monte", "q": "Del Monte juice", "src": "off" },
-    { "key": "club-soda", "match": "club soda|^soda$|tonic", "q": "Schweppes tonic water", "src": "off" },
-
-    { "key": "c-negroni", "match": "negroni", "q": "negroni cocktail", "src": "ov" },
-    { "key": "c-old-fashioned", "match": "old fashioned", "q": "old fashioned cocktail", "src": "ov" },
-    { "key": "c-margarita", "match": "margarita", "q": "margarita cocktail", "src": "ov" },
-    { "key": "c-mojito", "match": "mojito", "q": "mojito cocktail", "src": "ov" },
-    { "key": "c-cosmopolitan", "match": "cosmopolitan", "q": "cosmopolitan cocktail", "src": "ov" },
-    { "key": "c-long-island", "match": "long island", "q": "long island iced tea cocktail", "src": "ov" },
-    { "key": "c-whiskey-sour", "match": "whiske?y sour", "q": "whiskey sour cocktail", "src": "ov" },
-    { "key": "c-gin-tonic", "match": "gin and tonic|gin& tonic", "q": "gin and tonic glass", "src": "ov" },
-    { "key": "c-cuba-libre", "match": "cuba libre", "q": "cuba libre cocktail", "src": "ov" },
-    { "key": "c-daiquiri", "match": "daq?u?iri|daquiri", "q": "daiquiri cocktail", "src": "ov" },
-    { "key": "c-tequila-sunrise", "match": "sunrise|subnrise|sunburn", "q": "tequila sunrise cocktail", "src": "ov" },
-    { "key": "c-blue-lagoon", "match": "blue lagoon", "q": "blue lagoon cocktail", "src": "ov" },
-    { "key": "c-bramble", "match": "bramble", "q": "bramble cocktail", "src": "ov" },
-    { "key": "c-caipiroska", "match": "caipri?ska|caipiroska", "q": "caipiroska cocktail", "src": "ov" },
-    { "key": "c-screwdriver", "match": "screwdriver", "q": "screwdriver cocktail orange", "src": "ov" },
-    { "key": "c-sangria", "match": "sangria", "q": "sangria glass", "src": "ov" },
-    { "key": "c-mule", "match": "mule", "q": "mule cocktail copper mug", "src": "ov" },
-    { "key": "c-gold-rush", "match": "gold rush", "q": "bourbon honey lemon cocktail", "src": "ov" },
-    { "key": "c-ranch-water", "match": "ranch water", "q": "tequila soda lime highball", "src": "ov" },
-    { "key": "c-spritz", "match": "spritz", "q": "spritz cocktail", "src": "ov" },
-    { "key": "c-pink-lady", "match": "pink ?lady", "q": "pink lady cocktail", "src": "ov" },
-    { "key": "c-sparkling", "match": "sparkling wine|prosecco|champagne", "q": "sparkling wine glasses", "src": "ov" },
-    { "key": "c-jagerbomb", "match": "jag+er ?bomb", "q": "jagerbomb", "src": "ov" },
-    { "key": "c-shooter", "match": "brain damage", "q": "layered shot glass", "src": "ov" },
-    { "key": "c-ginger", "match": "ginger", "q": "ginger gin cocktail", "src": "ov" }
+    {
+      "key": "jd-honey",
+      "match": "(jack d|jd).*honey",
+      "q": "Jack Daniel's Tennessee Honey",
+      "src": "off"
+    },
+    {
+      "key": "jd-fire",
+      "match": "jack d.*fire",
+      "q": "Jack Daniel's Tennessee Fire",
+      "src": "off"
+    },
+    {
+      "key": "jd-single-barrel",
+      "match": "jack d.*single",
+      "q": "Jack Daniel's Single Barrel",
+      "src": "off"
+    },
+    {
+      "key": "gentleman-jack",
+      "match": "gentleman jack",
+      "q": "Gentleman Jack whiskey",
+      "src": "off"
+    },
+    {
+      "key": "jack-daniels",
+      "match": "jack daniel|\bjd\b",
+      "q": "Jack Daniel's Old No. 7",
+      "src": "off"
+    },
+    {
+      "key": "jw-blue",
+      "match": "bl?e? label",
+      "q": "Johnnie Walker Blue Label",
+      "src": "off"
+    },
+    {
+      "key": "jw-black",
+      "match": "^black label|double black",
+      "q": "Johnnie Walker Black Label",
+      "src": "off"
+    },
+    {
+      "key": "jw-red",
+      "match": "^red label",
+      "q": "Johnnie Walker Red Label",
+      "src": "off"
+    },
+    {
+      "key": "jw-gold",
+      "match": "jw gold",
+      "q": "Johnnie Walker Gold Label Reserve",
+      "src": "off"
+    },
+    {
+      "key": "jw-green",
+      "match": "jw green",
+      "q": "Johnnie Walker Green Label",
+      "src": "off"
+    },
+    {
+      "key": "chivas",
+      "match": "chivas",
+      "q": "Chivas Regal 12",
+      "src": "off"
+    },
+    {
+      "key": "jameson",
+      "match": "jameson|black barrell",
+      "q": "Jameson Irish Whiskey",
+      "src": "off"
+    },
+    {
+      "key": "famous-grouse",
+      "match": "famous grouse",
+      "q": "The Famous Grouse",
+      "src": "off"
+    },
+    {
+      "key": "ballantines",
+      "match": "balentine",
+      "q": "Ballantine's Finest",
+      "src": "off"
+    },
+    {
+      "key": "grants",
+      "match": "^grants",
+      "q": "Grant's Triple Wood",
+      "src": "off"
+    },
+    {
+      "key": "jb",
+      "match": "j&b",
+      "q": "J&B Rare",
+      "src": "off"
+    },
+    {
+      "key": "jim-beam",
+      "match": "jim beam",
+      "q": "Jim Beam bourbon",
+      "src": "off"
+    },
+    {
+      "key": "monkey-shoulder",
+      "match": "monkey shoulder",
+      "q": "Monkey Shoulder",
+      "src": "off"
+    },
+    {
+      "key": "tullamore",
+      "match": "tullamore",
+      "q": "Tullamore Dew",
+      "src": "off"
+    },
+    {
+      "key": "vat69",
+      "match": "^vat",
+      "q": "Vat 69",
+      "src": "off"
+    },
+    {
+      "key": "talisker",
+      "match": "talisker",
+      "q": "Talisker",
+      "src": "off"
+    },
+    {
+      "key": "lagavulin",
+      "match": "lagavulin",
+      "q": "Lagavulin 16",
+      "src": "off"
+    },
+    {
+      "key": "macallan",
+      "match": "macallan",
+      "q": "Macallan 12",
+      "src": "off"
+    },
+    {
+      "key": "oban",
+      "match": "oban",
+      "q": "Oban 14",
+      "src": "off"
+    },
+    {
+      "key": "glenfiddich",
+      "match": "glenfid",
+      "q": "Glenfiddich 12",
+      "src": "off"
+    },
+    {
+      "key": "glenlivet",
+      "match": "glenlivet",
+      "q": "The Glenlivet 12",
+      "src": "off"
+    },
+    {
+      "key": "glenmorangie",
+      "match": "glenmorangie",
+      "q": "Glenmorangie Original",
+      "src": "off"
+    },
+    {
+      "key": "singleton",
+      "match": "singleton",
+      "q": "The Singleton 12",
+      "src": "off"
+    },
+    {
+      "key": "bushmills",
+      "match": "bushmill",
+      "q": "Bushmills Original",
+      "src": "off"
+    },
+    {
+      "key": "grand-marnier",
+      "match": "grandmarn",
+      "q": "Grand Marnier",
+      "src": "off"
+    },
+    {
+      "key": "beefeater-pink",
+      "match": "beefeaters? pink",
+      "q": "Beefeater Pink gin",
+      "src": "off"
+    },
+    {
+      "key": "beefeater",
+      "match": "beefeater",
+      "q": "Beefeater London Dry Gin",
+      "src": "off"
+    },
+    {
+      "key": "bombay",
+      "match": "bombay",
+      "q": "Bombay Sapphire",
+      "src": "off"
+    },
+    {
+      "key": "gilbeys",
+      "match": "gilbey",
+      "q": "Gilbey's gin",
+      "src": "off"
+    },
+    {
+      "key": "gordons-pink",
+      "match": "gordons pink",
+      "q": "Gordon's Pink gin",
+      "src": "off"
+    },
+    {
+      "key": "gordons",
+      "match": "^gordons",
+      "q": "Gordon's London Dry Gin",
+      "src": "off"
+    },
+    {
+      "key": "hendricks",
+      "match": "hendrick",
+      "q": "Hendrick's gin",
+      "src": "off"
+    },
+    {
+      "key": "malfy",
+      "match": "malfy",
+      "q": "Malfy gin",
+      "src": "off"
+    },
+    {
+      "key": "tanqueray-10",
+      "match": "tanq.*(no.?10|royal)",
+      "q": "Tanqueray No. Ten",
+      "src": "off"
+    },
+    {
+      "key": "tanqueray-sevilla",
+      "match": "tanq.*sevilla",
+      "q": "Tanqueray Flor de Sevilla",
+      "src": "off"
+    },
+    {
+      "key": "tanqueray-rangpur",
+      "match": "(tanq|tq).*r[au]n?gpu?r",
+      "q": "Tanqueray Rangpur",
+      "src": "off"
+    },
+    {
+      "key": "tanqueray",
+      "match": "tanq",
+      "q": "Tanqueray London Dry Gin",
+      "src": "off"
+    },
+    {
+      "key": "botanist",
+      "match": "botanist",
+      "q": "The Botanist gin",
+      "src": "off"
+    },
+    {
+      "key": "absolut",
+      "match": "absolut",
+      "q": "Absolut Vodka",
+      "src": "off"
+    },
+    {
+      "key": "belvedere",
+      "match": "belvedere",
+      "q": "Belvedere vodka",
+      "src": "off"
+    },
+    {
+      "key": "ciroc",
+      "match": "ciroc",
+      "q": "Ciroc vodka",
+      "src": "off"
+    },
+    {
+      "key": "grey-goose",
+      "match": "grey goose",
+      "q": "Grey Goose vodka",
+      "src": "off"
+    },
+    {
+      "key": "ketel-one",
+      "match": "ketel",
+      "q": "Ketel One vodka",
+      "src": "off"
+    },
+    {
+      "key": "smirnoff",
+      "match": "smirnoff",
+      "q": "Smirnoff Red vodka",
+      "src": "off"
+    },
+    {
+      "key": "don-julio",
+      "match": "don ?julio",
+      "q": "Don Julio Blanco tequila",
+      "src": "off"
+    },
+    {
+      "key": "jose-cuervo",
+      "match": "cuervo",
+      "q": "Jose Cuervo Especial",
+      "src": "off"
+    },
+    {
+      "key": "olmeca",
+      "match": "olmeca",
+      "q": "Olmeca tequila",
+      "src": "off"
+    },
+    {
+      "key": "patron",
+      "match": "patron",
+      "q": "Patron Silver tequila",
+      "src": "off"
+    },
+    {
+      "key": "camino",
+      "match": "camino",
+      "q": "Camino Real tequila",
+      "src": "off"
+    },
+    {
+      "key": "hennessy",
+      "match": "henness?e?y",
+      "q": "Hennessy VSOP",
+      "src": "off"
+    },
+    {
+      "key": "martell",
+      "match": "martell?",
+      "q": "Martell VSOP cognac",
+      "src": "off"
+    },
+    {
+      "key": "remy-martin",
+      "match": "remy",
+      "q": "Remy Martin VSOP",
+      "src": "off"
+    },
+    {
+      "key": "camus",
+      "match": "camus",
+      "q": "Camus VSOP cognac",
+      "src": "off"
+    },
+    {
+      "key": "richot",
+      "match": "richot",
+      "q": "Richot brandy",
+      "src": "off"
+    },
+    {
+      "key": "viceroy",
+      "match": "viceroy",
+      "q": "Viceroy brandy",
+      "src": "off"
+    },
+    {
+      "key": "amarula",
+      "match": "amarula",
+      "q": "Amarula cream liqueur",
+      "src": "off"
+    },
+    {
+      "key": "baileys",
+      "match": "baileys",
+      "q": "Baileys Original Irish Cream",
+      "src": "off"
+    },
+    {
+      "key": "bacardi",
+      "match": "ba[rc]+adi",
+      "q": "Bacardi Carta Blanca",
+      "src": "off"
+    },
+    {
+      "key": "campari",
+      "match": "campari",
+      "q": "Campari",
+      "src": "off"
+    },
+    {
+      "key": "captain-spiced",
+      "match": "captain spiced",
+      "q": "Captain Morgan Spiced Gold",
+      "src": "off"
+    },
+    {
+      "key": "captain-gold",
+      "match": "captain",
+      "q": "Captain Morgan rum",
+      "src": "off"
+    },
+    {
+      "key": "drambuie",
+      "match": "drambuie",
+      "q": "Drambuie",
+      "src": "off"
+    },
+    {
+      "key": "fernet",
+      "match": "fernet",
+      "q": "Fernet Branca",
+      "src": "off"
+    },
+    {
+      "key": "jagermeister",
+      "match": "jag+e?r",
+      "q": "Jagermeister",
+      "src": "off"
+    },
+    {
+      "key": "malibu",
+      "match": "malibu",
+      "q": "Malibu coconut rum",
+      "src": "off"
+    },
+    {
+      "key": "martini-bianco",
+      "match": "martini bianco",
+      "q": "Martini Bianco",
+      "src": "off"
+    },
+    {
+      "key": "martini-rosso",
+      "match": "martini rosso",
+      "q": "Martini Rosso",
+      "src": "off"
+    },
+    {
+      "key": "myers",
+      "match": "myres|myers",
+      "q": "Myers's rum",
+      "src": "off"
+    },
+    {
+      "key": "sheridans",
+      "match": "sheridan",
+      "q": "Sheridan's liqueur",
+      "src": "off"
+    },
+    {
+      "key": "southern-comfort",
+      "match": "southern comfort",
+      "q": "Southern Comfort",
+      "src": "off"
+    },
+    {
+      "key": "archers",
+      "match": "archers",
+      "q": "Archers peach schnapps",
+      "src": "off"
+    },
+    {
+      "key": "sambuca",
+      "match": "zappa|sambuca",
+      "q": "Sambuca",
+      "src": "off"
+    },
+    {
+      "key": "tusker-cider",
+      "match": "tusker cider",
+      "q": "Tusker Cider",
+      "src": "off"
+    },
+    {
+      "key": "tusker-lite",
+      "match": "tusker lite",
+      "q": "Tusker Lite",
+      "src": "off"
+    },
+    {
+      "key": "tusker-malt",
+      "match": "tusker malt",
+      "q": "Tusker Malt Lager",
+      "src": "off"
+    },
+    {
+      "key": "tusker",
+      "match": "tusker",
+      "q": "Tusker Lager",
+      "src": "off"
+    },
+    {
+      "key": "whitecap",
+      "match": "white ?cap|white crisp",
+      "q": "White Cap Lager",
+      "src": "off"
+    },
+    {
+      "key": "pilsner",
+      "match": "pilsner",
+      "q": "Pilsner Lager Kenya",
+      "src": "off"
+    },
+    {
+      "key": "guinness",
+      "match": "guin+es+",
+      "q": "Guinness Foreign Extra Stout",
+      "src": "off"
+    },
+    {
+      "key": "heineken-zero",
+      "match": "heineken zero",
+      "q": "Heineken 0.0",
+      "src": "off"
+    },
+    {
+      "key": "heineken",
+      "match": "heineken",
+      "q": "Heineken lager",
+      "src": "off"
+    },
+    {
+      "key": "corona",
+      "match": "corona",
+      "q": "Corona Extra",
+      "src": "off"
+    },
+    {
+      "key": "desperados",
+      "match": "desp",
+      "q": "Desperados beer",
+      "src": "off"
+    },
+    {
+      "key": "windhoek",
+      "match": "windhoek",
+      "q": "Windhoek Lager",
+      "src": "off"
+    },
+    {
+      "key": "savanna",
+      "match": "savan+ah?",
+      "q": "Savanna Dry cider",
+      "src": "off"
+    },
+    {
+      "key": "hunters",
+      "match": "hunters",
+      "q": "Hunter's Dry cider",
+      "src": "off"
+    },
+    {
+      "key": "balozi",
+      "match": "balozi",
+      "q": "Balozi Lager",
+      "src": "off"
+    },
+    {
+      "key": "smirnoff-ice",
+      "match": "black ice|s\\. ice",
+      "q": "Smirnoff Ice",
+      "src": "off"
+    },
+    {
+      "key": "snapp",
+      "match": "snapp?",
+      "q": "Snapp apple",
+      "src": "off"
+    },
+    {
+      "key": "summit",
+      "match": "summit",
+      "q": "Summit lager",
+      "src": "off"
+    },
+    {
+      "key": "coca-cola-zero",
+      "match": "coke zero",
+      "q": "Coca-Cola Zero",
+      "src": "off"
+    },
+    {
+      "key": "pepsi",
+      "match": "pepsi",
+      "q": "Pepsi cola bottle",
+      "src": "off"
+    },
+    {
+      "key": "mirinda",
+      "match": "mirinda",
+      "q": "Mirinda orange",
+      "src": "off"
+    },
+    {
+      "key": "seven-up",
+      "match": "7 ?up",
+      "q": "7Up",
+      "src": "off"
+    },
+    {
+      "key": "mountain-dew",
+      "match": "mountain dew",
+      "q": "Mountain Dew",
+      "src": "off"
+    },
+    {
+      "key": "red-bull",
+      "match": "red ?bull",
+      "q": "Red Bull Energy Drink",
+      "src": "off"
+    },
+    {
+      "key": "keringet",
+      "match": "keringet",
+      "q": "Keringet water",
+      "src": "off"
+    },
+    {
+      "key": "delmonte",
+      "match": "delmonte|del monte",
+      "q": "Del Monte juice",
+      "src": "off"
+    },
+    {
+      "key": "club-soda",
+      "match": "club soda|^soda$|tonic",
+      "q": "Schweppes tonic water",
+      "src": "off"
+    },
+    {
+      "key": "c-negroni",
+      "match": "negroni",
+      "q": "negroni cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-old-fashioned",
+      "match": "old fashioned",
+      "q": "old fashioned cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-margarita",
+      "match": "margarita",
+      "q": "margarita cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-mojito",
+      "match": "mojito",
+      "q": "mojito cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-cosmopolitan",
+      "match": "cosmopolitan",
+      "q": "cosmopolitan cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-long-island",
+      "match": "long island",
+      "q": "long island iced tea cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-whiskey-sour",
+      "match": "whiske?y sour",
+      "q": "whiskey sour cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-gin-tonic",
+      "match": "gin and tonic|gin& tonic",
+      "q": "gin and tonic glass",
+      "src": "ov"
+    },
+    {
+      "key": "c-cuba-libre",
+      "match": "cuba libre",
+      "q": "cuba libre cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-daiquiri",
+      "match": "dai?q?u?iri|daquiri",
+      "q": "daiquiri cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-tequila-sunrise",
+      "match": "sunrise|subnrise|sunburn",
+      "q": "tequila sunrise cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-blue-lagoon",
+      "match": "blue lagoon",
+      "q": "blue lagoon cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-bramble",
+      "match": "bramble",
+      "q": "bramble cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-caipiroska",
+      "match": "caipri?ska|caipiroska",
+      "q": "caipiroska cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-screwdriver",
+      "match": "screwdriver",
+      "q": "screwdriver cocktail orange",
+      "src": "ov"
+    },
+    {
+      "key": "c-sangria",
+      "match": "sangria",
+      "q": "sangria glass",
+      "src": "ov"
+    },
+    {
+      "key": "c-mule",
+      "match": "mule",
+      "q": "mule cocktail copper mug",
+      "src": "ov"
+    },
+    {
+      "key": "c-gold-rush",
+      "match": "gold rush",
+      "q": "bourbon honey lemon cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-ranch-water",
+      "match": "ranch water",
+      "q": "tequila soda lime highball",
+      "src": "ov"
+    },
+    {
+      "key": "c-spritz",
+      "match": "spritz",
+      "q": "spritz cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-pink-lady",
+      "match": "pink ?lady",
+      "q": "pink lady cocktail",
+      "src": "ov"
+    },
+    {
+      "key": "c-sparkling",
+      "match": "sparkling wine|prosecco|champagne",
+      "q": "sparkling wine glasses",
+      "src": "ov"
+    },
+    {
+      "key": "c-jagerbomb",
+      "match": "jag+er ?bomb",
+      "q": "jagerbomb",
+      "src": "ov"
+    },
+    {
+      "key": "c-shooter",
+      "match": "brain damage",
+      "q": "layered shot glass",
+      "src": "ov"
+    },
+    {
+      "key": "c-ginger",
+      "match": "ginger",
+      "q": "ginger gin cocktail",
+      "src": "ov"
+    }
   ]
 }

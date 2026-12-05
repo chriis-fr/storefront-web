@@ -41,7 +41,7 @@ describe('bar tabs from the till', () => {
   it('groups tot and bottle sizes into one row', () => {
     expect(splitSize('CAPTAIN GOLD TOTS')).toMatchObject({ base: 'CAPTAIN GOLD', size: { label: 'Tot' } });
     expect(splitSize('BEEFEATERS PINK750ML')).toMatchObject({ base: 'BEEFEATERS PINK', size: { label: '750 ml' } });
-    const bacardi = tab('liqueurs').items.find((i) => i.name === 'Barcadi')!;
+    const bacardi = tab('liqueurs').items.find((i) => i.name === 'Bacardi')!;
     expect(bacardi.prices.map((p) => p.label)).toEqual(['Tot', '750 ml', '1 L']);
   });
   it('leaves out rooms, fees and other non-menu till items', () => {
@@ -72,13 +72,13 @@ describe('photos', () => {
     expect(tusker.image).toContain('bar-tusker'); // Lite has no photo of its own: the Tusker one
   });
   it('cocktail photos only in cocktail tabs (Jaggerbomb is a cocktail, Jaggermeister a bottle)', () => {
-    expect(tab('shooters').items.find((i) => i.name === 'Jaggerbomb')!.image).toContain('bar-c-jagerbomb');
-    expect(tab('liqueurs').items.find((i) => i.name === 'Jaggermeister')!.image).toContain('bar-jagermeister');
+    expect(tab('shooters').items.find((i) => i.name === 'Jägerbomb')!.image).toContain('bar-c-jagerbomb');
+    expect(tab('liqueurs').items.find((i) => i.name === 'Jägermeister')!.image).toContain('bar-jagermeister');
   });
   it('a row with no photo of its own shows its category photo, marked as such', () => {
     const wine = tab('wine').items[0];
     expect(wine.imageGeneric).toBe(true);
-    expect(wine.image).toContain('cat-wine');
+    expect(wine.image).toMatch(/cat-wine|style-wine/);
   });
   it('every photo file the menu points at exists', async () => {
     const { existsSync } = await import('node:fs');

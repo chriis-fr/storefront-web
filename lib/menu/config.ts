@@ -53,7 +53,7 @@ export const POS_TABS: BarTab[] = [
  * Till items that are never menu items, whatever category they were filed under
  * (the till has "ROOM DISCOUNT 4000" under BEERS and "ROOM" under CANS).
  */
-export const HIDE_FROM_MENU: RegExp[] = [/\broom\b/i, /corkage|cockage|corckage/i, /\bdisc(ount)?\b\.?/i, /refundable/i, /breakage/i, /\bfee\b/i, /\bvape\b/i, /\bfree\b/i];
+export const HIDE_FROM_MENU: RegExp[] = [/\broom\b/i, /cloud office|day pass/i, /corkage|cockage|corckage/i, /\bdisc(ount)?\b\.?/i, /refundable/i, /breakage/i, /\bfee\b/i, /\bvape\b/i, /\bfree\b/i, /happy hour/i, /\b(lighter|cigarettes?|condoms?|carrier bag|khaki bag|container|match ?box|hookah|dunhill|embassy)\b/i];
 
 /**
  * Food the till files under a drinks category ("Chicken Curry" under GIN, "Fish Fillet"
@@ -112,8 +112,8 @@ export function sectionRank(tabId: string, section: string | undefined): number 
 // items with none, so a drink that isn't in a detailed bar category is placed by its
 // name. First match wins; anything that matches nothing stays off the bar tabs.
 const DRINK_TABS_BY_NAME: Array<[tab: string, match: RegExp]> = [
-  ['hot-drinks', /\b(hot ?toddy|tea|coffee|latte|cappuccino|espresso|americano|macchiato|hot chocolate|hot milk|dawa)\b/i],
-  ['cocktails', /cocktail|mocktail|mojito|margarita|negroni|daiquiri|daquiri|cosmopolitan|long island|\bmule\b|sangria|spritz|old fashioned|whiske?y sour|\bsour\b|lagoon|bramble|caipi|screwdriver|sunrise|subnrise|sunburn|ranch water|pink ?lady|mikado|gold rush|cuba libre|shades of|[&+] ?tonic|and tonic|pina colada|mimosa|bellini|martini cocktail|espresso martini/i],
+  ['hot-drinks', /\b(hot ?toddy|tea|coffee|latte|cappuccino|espresso|americano|macchiato|hot chocolate|hot milk)\b/i],
+  ['cocktails', /cocktail|mocktail|\bdawa\b|mojito|margarita|negroni|daiquiri|daquiri|cosmopolitan|long island|\bmule\b|sangria|spritz|old fashioned|whiske?y sour|\bsour\b|lagoon|bramble|caipi|screwdriver|sunrise|subnrise|sunburn|ranch water|pink ?lady|mikado|gold rush|cuba libre|shades of|[&+] ?tonic|and tonic|pina colada|mimosa|bellini|martini cocktail|espresso martini/i],
   ['shooters', /shooter|jag+er ?bomb|brain damage|\bb-?52\b|kamikaze|tequila slammer/i],
   ['soft-drinks', /\b(drunken ape|handas|pick n peel|perrier|soda|coke|coca|pepsi|fanta|sprite|mirinda|7 ?up|mountain dew|red ?bull|monster|predator|power play|keringet|aquamist|dasani|water|tonic|ginger ale|delmonte|del monte|minute maid|krest|stoney|alvaro|novida|ice tea|iced tea|juice)\b/i],
   ['wine', /wine|champagne|mo[eë]t|veuve|esperance|mucho ?mas|katina|mara (red|white)|pac+he+c+o|fragolino|merlot|shiraz|cabernet|carbenet|sauvignon|chardonnay|cardonnay|pinot|malbec|\bros[eé]\b|prosecco|\bbrut\b|moscato|pinotage|bordeaux|chateau|4th street|four cousins|4 cousins|drosty|cellar cask|frontera|robertson|nederburg|\bkwv\b|jacob'?s? ?creek|trumpeter|opulenza|electio|argento|bianco|nobile|trebbiano|trebiano|allegro|clear waters|durban ?ville|dragon back|birds ?& ?bees|blackbird|hesketh|kadete|vondeling|mandala|vieille|bruce jack|carmela|canti|itinera|vinum|playa del sol|jourbert|joubert|dyukes|cilmor|asconi|bella storia|sweet red|dry red|dry white|sweet white/i],

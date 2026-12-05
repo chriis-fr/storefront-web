@@ -5,13 +5,15 @@ import { currentSpecials, getSiteContent } from '@/lib/content';
 import { SpecialCard } from '@/components/tt/menu-parts';
 import { CategoryGrid } from '@/components/tt/category-tiles';
 import { BRAND } from '@/lib/brand';
+import { jsonLd, menuJsonLd, SEO_KEYWORDS } from '@/lib/seo';
 
 // Rebuilt at most once a minute from the till, then served as a static page.
 export const revalidate = 60;
 
 export const metadata: Metadata = {
-  title: 'Menu',
-  description: `Food, fresh juices and bar menu at ${BRAND.longName}, with today's specials. Prices straight from our till.`,
+  title: { absolute: `Menu & Prices | ${BRAND.longName}` },
+  description: `The full ${BRAND.longName} menu with prices: nyama choma, mains, burgers, fresh juices, cocktails, whisky, wine and beer. Prices straight from our till.`,
+  keywords: [...SEO_KEYWORDS, 'Triple Two Loresho menu prices', 'Triple Two drinks menu'],
   alternates: { canonical: '/menu' },
 };
 
@@ -30,6 +32,7 @@ export default async function MenuHome() {
 
   return (
     <div className="lx-wrap">
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(menuJsonLd(menu.tabs))} />
       <header className="lx-welcome">
         <span className="lx-eyebrow">{BRAND.longName}</span>
         <h1>The Menu</h1>

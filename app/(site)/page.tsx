@@ -8,9 +8,30 @@ import { SocialIcon } from '@/components/tt/social-icon';
 import { getProducts } from '@/lib/provider';
 import { getMenu } from '@/lib/menu/source';
 import { currentSpecials, getSiteContent, nairobiToday, upcomingEvents, type OpeningHours } from '@/lib/content';
+import type { Metadata } from 'next';
 import { BRAND, instagram, telHref, whatsappLink } from '@/lib/brand';
+import { jsonLd, SEO_KEYWORDS, venueJsonLd, websiteJsonLd } from '@/lib/seo';
 
 export const revalidate = 60;
+
+// The page "Triple Two Loresho" searches should land on.
+export const metadata: Metadata = {
+  title: { absolute: `${BRAND.longName} | Restaurant, Bar & Nyama Choma in Loresho, Nairobi` },
+  description: `${BRAND.longName}: nyama choma, burgers, fresh juices, cocktails and a full bar in Loresho, Nairobi. See the menu with prices, today's specials and how to find us.`,
+  keywords: SEO_KEYWORDS,
+  alternates: { canonical: '/' },
+  openGraph: {
+    title: BRAND.longName,
+    description: 'Kitchen, bar and nyama choma in Loresho, Nairobi. Menu, specials and directions.',
+    url: '/',
+    siteName: BRAND.longName,
+    images: [{ url: '/tt/hero-bar-1400.webp', width: 1400, alt: 'The bar at Triple Two Loresho' }],
+    locale: 'en_KE',
+    type: 'website',
+  },
+  creator: 'Chains ERP',
+  publisher: BRAND.longName,
+};
 
 // Triple Two's own photos of the venue (public/tt/photos, made by scripts/brand/make-assets.mjs).
 const SPACES = [
@@ -50,8 +71,11 @@ export default async function HomePage() {
   const tabs = FEATURED_TABS.map((id) => menu.tabs.find((t) => t.id === id)).filter((t): t is NonNullable<typeof t> => !!t).slice(0, 8);
   const dishCount = menu.tabs.reduce((n, t) => n + t.items.length, 0);
 
+  const photos = ['/tt/photos/lounge-960.webp', '/tt/photos/terrace-960.webp', '/tt/photos/back-bar-960.webp', '/tt/photos/pool-table-960.webp', '/tt/photos/courtyard-960.webp'];
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(venueJsonLd({ hours: content.hours, photos }))} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(websiteJsonLd())} />
       {/* ── Hero ── */}
       <section className="tt-hero">
         <img className="tt-hero__img" src={BRAND.hero.src} srcSet={BRAND.hero.srcSet} sizes="(max-width: 860px) 100vw, 48vw" alt={BRAND.hero.alt} fetchPriority="high" />

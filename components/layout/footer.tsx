@@ -4,6 +4,7 @@ import { Slot } from '@/components/plugin-slot';
 import { BRAND, telHref, whatsappLink } from '@/lib/brand';
 import type { OpeningHours } from '@/lib/content';
 import { SocialIcon } from '@/components/tt/social-icon';
+import { PoweredByChains } from '@/components/tt/powered-by-chains';
 
 export function Footer({ hours }: { hours: OpeningHours[] }) {
   const wa = whatsappLink(`Hi ${BRAND.name}!`);
@@ -52,7 +53,7 @@ export function Footer({ hours }: { hours: OpeningHours[] }) {
       <div className="tt-footer__base">
         <div className="container" style={{ display: 'flex', justifyContent: 'space-between', gap: 16, flexWrap: 'wrap' }}>
           <span>© 2026 {BRAND.longName} · <Link href="/privacy">Privacy</Link> · <Link href="/terms">Terms</Link></span>
-          <a href="https://chains-erp.com" target="_blank" rel="noopener noreferrer">Powered by Chains ERP</a>
+          <PoweredByChains />
         </div>
       </div>
     </footer>

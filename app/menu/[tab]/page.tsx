@@ -1,13 +1,14 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { notFound } from 'next/navigation';
+import { redirect } from 'next/navigation';
 import { getMenu } from '@/lib/menu/source';
 import { currentSpecials, getSiteContent } from '@/lib/content';
 import { BarTable, CategoriesButton, MenuRow, SpecialCard, SwipeNav, TabStrip, groupBySection, sizeColumns } from '@/components/tt/menu-parts';
 import { categoryPhoto } from '@/components/tt/category-tiles';
 import { lookFor } from '@/lib/menu/look';
 import { BRAND } from '@/lib/brand';
+import { jsonLd, menuSectionJsonLd } from '@/lib/seo';
 
 export const revalidate = 60;
 // Tabs that appear later (a new till category) are built on first visit.
@@ -21,7 +22,14 @@ export async function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ tab: string }> }): Promise<Metadata> {
   const { tab } = await params;
   const name = tab === 'specials' ? 'Specials' : (await getMenu()).tabs.find((t) => t.id === tab)?.name;
-  return name ? { title: `${name} · Menu`, description: `${name} at ${BRAND.longName}.`, alternates: { canonical: `/menu/${tab}` } } : {};
+  return name
+    ? {
+        title: { absolute: `${name} — Menu & Prices | ${BRAND.longName}` },
+        description: `${name} at ${BRAND.longName}, Loresho, Nairobi, with prices in KSh as charged at our till.`,
+        alternates: { canonical: `/menu/${tab}` },
+        openGraph: { title: `${name} at ${BRAND.longName}`, url: `/menu/${tab}`, siteName: BRAND.longName, locale: 'en_KE', type: 'website' },
+      }
+    : { title: 'Menu', robots: { index: false } };
 }
 
 export default async function MenuTabPage({ params }: { params: Promise<{ tab: string }> }) {
@@ -38,7 +46,9 @@ export default async function MenuTabPage({ params }: { params: Promise<{ tab: s
   const next = at >= 0 && at < order.length - 1 ? order[at + 1] : undefined;
 
   const tab = id === 'specials' ? null : menu.tabs.find((t) => t.id === id);
-  if (id !== 'specials' && !tab) notFound();
+  // A section that doesn't exist (an old link, a bar section while the till is offline):
+  // back to the menu, never a dead page.
+  if (id !== 'specials' && !tab) redirect('/menu');
 
   const photo = tab ? categoryPhoto(tab) : null;
   const cols = tab && tab.group !== 'food' ? sizeColumns(tab.items) : null;
@@ -48,6 +58,7 @@ export default async function MenuTabPage({ params }: { params: Promise<{ tab: s
       <TabStrip tabs={menu.tabs} groups={menu.groups} specials={hasSpecials} active={id} />
       {tab ? (
         <>
+          <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(menuSectionJsonLd(tab))} />
           <header className={`lx-cover${photo ? '' : ' is-plain'}`}>
             {photo && <img src={photo} alt="" fetchPriority="high" decoding="async" />}
             <div className="lx-cover__text">

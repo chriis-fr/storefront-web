@@ -227,3 +227,10 @@
 .lx-pagebar { display: flex; justify-content: space-between; align-items: baseline; margin-top: 16px; }
 .lx-pagebar .lx-currency { margin: 0; }
 .lx-pagebar .lx-textlink { color: var(--lx-gold); font-size: 0.68rem; }
+
+/* "Powered by Chains ERP" badge (site and menu footers). */
+.tt-chains { display: inline-flex; align-items: center; gap: 7px; font-size: 0.74rem; color: var(--lx-faint, #7d7568); letter-spacing: 0.04em; }
+.tt-chains img { width: 20px; height: 20px; object-fit: contain; opacity: 0.9; }
+.tt-chains strong { color: var(--lx-soft, #b9b0a2); font-weight: 600; }
+.tt-chains:hover strong { color: var(--lx-ivory, #f3ede2); }
+.lx-foot .tt-chains { margin-top: 10px; }

@@ -20,6 +20,7 @@ import type {
 import type { ChainsMenuItem, ChainsStoreInfo } from '@/lib/storefront-provider';
 import { chainsGet, chainsPost, chainsPut, chainsDelete, chainsPatch } from './client';
 import storefrontConfig from '@/storefront.config';
+import { dressProducts, shopCategories, shopPage } from '@/lib/shop';
 
 // ─── Image URL helper ─────────────────────────────────────────────────────────
 
@@ -110,7 +111,8 @@ export async function getChainsProducts(
     chainsGet<ChainsMenuItem[]>(`/pos/public/menu${suffix}`, { revalidate: 120, tags: ['chains-menu'] }),
     storeCurrency(),
   ]);
-  const mapped = (Array.isArray(items) ? items : []).map((i) => mapMenuItem(i, currency));
+  // Only what the QR menu shows, named and photographed the same way (lib/shop.ts).
+  const mapped = await dressProducts((Array.isArray(items) ? items : []).map((i) => mapMenuItem(i, currency)));
   // Honour a client-side limit even though the backend array is unpaginated.
   return query.limit != null ? mapped.slice(0, Number(query.limit)) : mapped;
 }
@@ -124,35 +126,15 @@ export async function getChainsBrowse(opts: {
   page?: number;
   limit?: number;
 } = {}): Promise<ProductPage> {
-  const params = new URLSearchParams();
-  if (opts.category)    params.set('category', opts.category);
-  if (opts.subcategory) params.set('subcategory', opts.subcategory);
-  if (opts.q)           params.set('q', opts.q);
-  params.set('page',  String(opts.page ?? 1));
-  params.set('limit', String(opts.limit ?? 24));
-  const [data, currency] = await Promise.all([
-    chainsGet<{ items: ChainsMenuItem[]; total: number; page: number; pageSize: number }>(
-      `/pos/public/menu?${params}`,
-      { revalidate: 60, tags: ['chains-menu'] }
-    ),
-    storeCurrency(),
-  ]);
-  return {
-    products: (data.items ?? []).map((i) => mapMenuItem(i, currency)),
-    total:    data.total ?? 0,
-    page:     data.page ?? 1,
-    pageSize: data.pageSize ?? 24,
-  };
+  // Filtered and paged here, over the menu-shaped list, so categories are the menu's tabs.
+  const all = await getChainsProducts();
+  return shopPage(all, opts);
 }
 
 // ─── Category tree (main + sub) ───────────────────────────────────────────────
 
 export async function getChainsCategoryTree(): Promise<CategoryNode[]> {
-  const nodes = await chainsGet<CategoryNode[]>('/pos/public/categories', {
-    revalidate: 300,
-    tags:       ['chains-categories'],
-  }).catch(() => [] as CategoryNode[]);
-  return Array.isArray(nodes) ? nodes : [];
+  return shopCategories().catch(() => [] as CategoryNode[]);
 }
 
 // ─── Categories (derived from menu items) ────────────────────────────────────
@@ -160,17 +142,8 @@ export async function getChainsCategoryTree(): Promise<CategoryNode[]> {
 export async function getChainsCategories(
   _query: Record<string, unknown> = {}
 ): Promise<StorefrontCategory[]> {
-  const items = await chainsGet<ChainsMenuItem[]>('/pos/public/menu', {
-    revalidate: 120,
-    tags:       ['chains-menu'],
-  });
-  const seen = new Map<string, StorefrontCategory>();
-  for (const item of items) {
-    if (item.categoryId && !seen.has(item.categoryId)) {
-      seen.set(item.categoryId, { id: item.categoryId, name: item.categoryName ?? 'Other' });
-    }
-  }
-  return [...seen.values()];
+  const tabs = await shopCategories();
+  return tabs.map((t) => ({ id: t.id, name: t.name }));
 }
 
 export async function getChainsProduct(id: string): Promise<StorefrontProduct | null> {
