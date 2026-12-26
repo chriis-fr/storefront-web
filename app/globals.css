@@ -264,3 +264,14 @@ img {
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
+
+/* Size picker on a product page: Choma ½ kg / 1 kg, tot / bottle. */
+.size-group { border: 0; margin: 0; padding: 0; min-width: 0; }
+.size-group legend { font-weight: 700; padding: 0; margin-bottom: 8px; }
+.size-options { display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)); gap: 8px; }
+.size-option { position: relative; display: grid; gap: 2px; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--background); cursor: pointer; }
+.size-option input { position: absolute; opacity: 0; }
+.size-option strong { color: var(--primary); font-size: 0.95rem; }
+.size-option:has(input:checked) { border-color: var(--primary); box-shadow: inset 0 0 0 1px var(--primary); }
+.size-option:has(input:focus-visible) { outline: 2px solid var(--primary); outline-offset: 2px; }
+.size-option:has(input:disabled) { opacity: 0.5; cursor: not-allowed; }

@@ -19,9 +19,13 @@ const ALIASES: Array<[RegExp, string]> = [
   [/\bjack daniels?'?s?\b/gi, "Jack Daniel's"],
   [/\b(?:jw|johnnie walker)? ?(black|red|blue|gold|green) label\b/gi, 'Johnnie Walker $1 Label'],
   [/\bble label\b/gi, 'Johnnie Walker Blue Label'],
-  [/\b(?:jw )?double black\b/gi, 'Johnnie Walker Double Black'],
+  [/\b(?:(?:jw|johnnie walker) )?double black\b/gi, 'Johnnie Walker Double Black'],
   [/\bjw blonde\b/gi, 'Johnnie Walker Blonde'],
   [/\bjw gold reserve\b/gi, 'Johnnie Walker Gold Label Reserve'],
+  [/\bjw gold\b/gi, 'Johnnie Walker Gold'],
+  [/\btonnic\b/gi, 'Tonic'],
+  [/\bjourbert\b/gi, 'Joubert'],
+  [/\bjacob greek\b/gi, 'Jacob Creek'],
   [/\bbal+ent[ia]ne?'?s?\b/gi, "Ballantine's"],
   [/\bdon ?julio\b/gi, 'Don Julio'],
   [/\bres[pu]osado\b/gi, 'Reposado'],
@@ -29,11 +33,11 @@ const ALIASES: Array<[RegExp, string]> = [
   [/\bbeefeaters?\b/gi, 'Beefeater'],
   [/\bbombay saph+ire\b/gi, 'Bombay Sapphire'],
   [/\btanquer+a?y\b|\btanquerry\b/gi, 'Tanqueray'],
-  [/\bgrants?\b/gi, "Grant's"],
-  [/\bgordons?\b/gi, "Gordon's"],
-  [/\bhendricks?\b/gi, "Hendrick's"],
-  [/\bgilbeys?\b/gi, "Gilbey's"],
-  [/\bsheridans?\b/gi, "Sheridan's"],
+  [/\bgrant'?s?\b/gi, "Grant's"],
+  [/\bgordon'?s?\b/gi, "Gordon's"],
+  [/\bhendrick'?s?\b/gi, "Hendrick's"],
+  [/\bgilbey'?s?\b/gi, "Gilbey's"],
+  [/\bsheridan'?s?\b/gi, "Sheridan's"],
   [/\bcamino ?silver\b/gi, 'Camino Silver'],
   [/\bketel(?: one)?\b/gi, 'Ketel One'],
   [/\bchivas(?: regal)?\b/gi, 'Chivas Regal'],
@@ -101,7 +105,8 @@ function titleCase(s: string): string {
 
 /** "GLENFIDICH 12YRS TOT" → { name: "Glenfiddich 12 yrs", size: Tot, key: "glenfiddich 12 yrs" }. */
 export function canonicalDrink(raw: string): CanonicalDrink {
-  let s = ` ${raw.replace(/\s+/g, ' ').trim()} `;
+  // "VAT 69350ML" is Vat 69 in a 350 ml bottle.
+  let s = ` ${raw.replace(/\bvat ?69 ?(?=\d)/i, 'Vat 69 ').replace(/\s+/g, ' ').trim()} `;
   let size: DrinkSize = { label: undefined, order: 500 };
   for (const [re, make] of SIZES) {
     const m = s.match(re);

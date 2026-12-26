@@ -63,6 +63,7 @@ export function ProductDetail({ product }: { product: StorefrontProduct }) {
 
             {/* Price */}
             <div style={{ display: 'flex', alignItems: 'baseline', gap: 10, flexWrap: 'wrap' }}>
+              {product.sizes && <span className="muted">From</span>}
               <strong style={{ color: 'var(--primary)', fontSize: '1.6rem' }}>{productPrice(product)}</strong>
               {onSale && (
                 <span className="muted" style={{ textDecoration: 'line-through', fontSize: '1.05rem' }}>

@@ -1,9 +1,15 @@
 import Image from 'next/image';
 import Link from 'next/link';
-import type { StorefrontProduct } from '@/lib/types';
+import type { ProductSize, StorefrontProduct } from '@/lib/types';
 import { productPrice, formatMoney } from '@/lib/format';
 import { categoryVisual } from '@/lib/category-icons';
 import { Slot } from '@/components/plugin-slot';
+
+/** "Choma, Dry Fry · ½ kg, 1 kg" or "Tot, 750 ml, 1 L": what there is to pick, without the prices. */
+function sizeHint(sizes: ProductSize[]) {
+  const unique = (list: Array<string | undefined>) => [...new Set(list.filter(Boolean))].join(', ');
+  return [unique(sizes.map((s) => s.group)), unique(sizes.map((s) => s.label))].filter(Boolean).join(' · ');
+}
 
 export function ProductCard({ product }: { product: StorefrontProduct }) {
   const categoryName = (product.meta as { categoryName?: string | null } | undefined)?.categoryName ?? product.name;
@@ -24,7 +30,7 @@ export function ProductCard({ product }: { product: StorefrontProduct }) {
           )}
         </div>
         <div style={{ padding: 14, display: 'grid', gap: 8 }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', gap: 8, alignItems: 'baseline' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', gap: '2px 8px', alignItems: 'baseline' }}>
             <strong>{product.name}</strong>
             <span style={{ display: 'flex', gap: 6, alignItems: 'baseline', whiteSpace: 'nowrap' }}>
               {product.is_on_sale && (
@@ -32,9 +38,11 @@ export function ProductCard({ product }: { product: StorefrontProduct }) {
                   {formatMoney(product.price ?? 0, product.currency)}
                 </span>
               )}
+              {product.sizes && <span className="muted" style={{ fontSize: '0.8em' }}>from</span>}
               <strong style={{ color: 'var(--primary)' }}>{productPrice(product)}</strong>
             </span>
           </div>
+          {product.sizes && <span className="muted" style={{ fontSize: 13 }}>{sizeHint(product.sizes)}</span>}
           <Slot name="ProductCard.badges" props={{ product }} />
           {product.description && <p className="muted" style={{ margin: 0, lineHeight: 1.4 }}>{product.description}</p>}
         </div>

@@ -62,11 +62,25 @@ export type StorefrontProduct = {
   slug?: string;
   addon_categories?: ProductAddonCategory[];
   variants?: ProductVariant[];
+  /** The same item in several sizes (½ kg / 1 kg, tot / bottle). Each is its own till item. */
+  sizes?: ProductSize[];
   images?: string[];
   videos?: string[];
   youtube_urls?: string[];
   created_at?: string;
   updated_at?: string;
+};
+
+export type ProductSize = {
+  /** Till item id: what goes in the cart. */
+  id: string;
+  /** Full name as it appears in the cart, "Beef (Choma 1KG)". */
+  name: string;
+  /** How it is cooked, when the item has that choice too ("Choma"). */
+  group?: string;
+  label: string;
+  price: number;
+  available: boolean;
 };
 
 export type ProductVariant = {

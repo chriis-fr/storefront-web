@@ -81,7 +81,7 @@ const SECTIONS: Record<string, SectionRule[]> = {
     ['Scotch', /./],
   ],
   wine: [
-    ['Sparkling', /sparkling|prosecco|brut|champagne|spumante|moscato d|cava/i],
+    ['Sparkling', /sparkling|mo[eë]t|prosecco|brut|champagne|spumante|moscato d|cava/i],
     ['Rosé', /ros[eé]\b|blush|pink/i],
     ['White', /white|blanc|chardonnay|cardonnay|sauvignon|pinot gri|riesling|trebbiano|trebiano|bianco|chenin|semillon/i],
     ['Red', /./],
@@ -93,7 +93,7 @@ const SECTIONS: Record<string, SectionRule[]> = {
     ['Lagers', /./],
   ],
   'vodka-tequila': [
-    ['Tequila', /tequila|patron|don ?julio|cuervo|olmeca|camino/i],
+    ['Tequila', /tequila|patron|don ?julio|cuervo|olmeca|camino|astral/i],
     ['Vodka', /./],
   ],
 };

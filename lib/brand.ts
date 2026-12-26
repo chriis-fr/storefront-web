@@ -21,8 +21,8 @@ export const BRAND = {
   intro:
     'Loresho’s neighbourhood spot for nyama choma, hearty plates, fresh juices and a well-stocked bar — with the game on and the lights low.',
   // Phone numbers: up to three, comma-separated in TT_PHONES ("+254 7xx xxx xxx, +254 ...").
-  phones: env('NEXT_PUBLIC_TT_PHONES').split(',').map((p) => p.trim()).filter(Boolean),
-  whatsapp: digits(env('NEXT_PUBLIC_TT_WHATSAPP')),
+  phones: (env('NEXT_PUBLIC_TT_PHONES') || '+254 719 204 225').split(',').map((p) => p.trim()).filter(Boolean),
+  whatsapp: digits(env('NEXT_PUBLIC_TT_WHATSAPP') || '254719204225'),
   email: env('NEXT_PUBLIC_TT_EMAIL'),
   address: env('NEXT_PUBLIC_TT_ADDRESS') || 'Loresho, Nairobi',
   mapsUrl: env('NEXT_PUBLIC_TT_MAPS_URL') || 'https://www.google.com/maps/search/?api=1&query=Triple+Two+Loresho+Nairobi',

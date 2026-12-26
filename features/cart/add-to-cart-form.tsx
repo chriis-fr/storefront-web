@@ -9,6 +9,9 @@ import { formatMoney } from '@/lib/format';
 type SelectionState = Record<string, string | string[]>;
 
 export function AddToCartForm({ product }: { product: StorefrontProduct }) {
+  const [sizeId, setSizeId] = useState<string | null>(null);
+  const size = product.sizes?.find((s) => s.id === sizeId);
+  const needsSize = !!product.sizes && !size;
   const [quantity, setQuantity] = useState(1);
   const [variants, setVariants] = useState<SelectionState>({});
   const [addons, setAddons] = useState<SelectionState>({});
@@ -17,7 +20,7 @@ export function AddToCartForm({ product }: { product: StorefrontProduct }) {
   const [loading, setLoading] = useState(false);
 
   const optionTotal = useMemo(() => {
-    let total = product.sale_price ?? product.price ?? 0;
+    let total = size?.price ?? product.sale_price ?? product.price ?? 0;
     const selectedVariantIds = new Set(Object.values(variants).flat());
     const selectedAddonIds = new Set(Object.values(addons).flat());
 
@@ -38,10 +41,11 @@ export function AddToCartForm({ product }: { product: StorefrontProduct }) {
     });
 
     return total * quantity;
-  }, [addons, product, quantity, variants]);
+  }, [addons, product, quantity, size, variants]);
 
   async function submit(event: React.FormEvent<HTMLFormElement>) {
     event.preventDefault();
+    if (needsSize) return;
     setLoading(true);
     setError(null);
 
@@ -50,7 +54,7 @@ export function AddToCartForm({ product }: { product: StorefrontProduct }) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          productId: product.id,
+          productId: size?.id ?? product.id,
           quantity,
           variants: serializeSelections(product.variants?.flatMap((variant) => variant.options ?? []) ?? [], variants),
           addons: serializeSelections(product.addon_categories?.flatMap((category) => category.addons ?? []) ?? [], addons)
@@ -75,6 +79,24 @@ export function AddToCartForm({ product }: { product: StorefrontProduct }) {
 
   return (
     <form onSubmit={submit} className="stack" style={{ border: '1px solid var(--border)', borderRadius: 'var(--radius)', padding: 16, background: 'var(--surface)' }}>
+      {product.sizes && (
+        <div className="stack" style={{ gap: 14 }}>
+          {[...new Set(product.sizes.map((s) => s.group))].map((group) => (
+            <fieldset key={group ?? ''} className="size-group">
+              <legend>{group ?? 'Pick a size'}</legend>
+              <div className="size-options">
+                {product.sizes!.filter((s) => s.group === group).map((s) => (
+                  <label key={s.id} className="size-option">
+                    <input type="radio" name="size" value={s.id} checked={sizeId === s.id} disabled={!s.available} onChange={() => { setSizeId(s.id); setAdded(false); }} />
+                    <span>{s.label}</span>
+                    <strong>{s.available ? formatMoney(s.price, product.currency) : 'Sold out'}</strong>
+                  </label>
+                ))}
+              </div>
+            </fieldset>
+          ))}
+        </div>
+      )}
       {product.variants?.map((variant) => (
         <label key={variant.id} className="stack" style={{ gap: 8 }}>
           <strong>{variant.name}</strong>
@@ -122,14 +144,14 @@ export function AddToCartForm({ product }: { product: StorefrontProduct }) {
         </div>
       </div>
 
-      <button className="button" disabled={loading || product.is_available === false} style={{ height: 48, fontSize: '1rem' }}>
+      <button className="button" disabled={loading || needsSize || product.is_available === false} style={{ height: 48, fontSize: '1rem' }}>
         <ShoppingCart size={18} />
-        {product.is_available === false ? 'Out of stock' : loading ? 'Adding…' : `Add to cart · ${formatMoney(optionTotal, product.currency)}`}
+        {product.is_available === false ? 'Out of stock' : needsSize ? 'Pick a size first' : loading ? 'Adding…' : `Add to cart · ${formatMoney(optionTotal, product.currency)}`}
       </button>
 
       {added && (
         <p role="status" style={{ margin: 0, display: 'flex', alignItems: 'center', gap: 8, color: 'var(--success)', fontWeight: 600 }}>
-          <Check size={16} /> Added to cart
+          <Check size={16} /> {size ? `${size.name} added` : 'Added to cart'}
           <Link href="/cart" style={{ color: 'var(--primary)', marginLeft: 'auto' }}>View cart →</Link>
         </p>
       )}

@@ -1,7 +1,7 @@
 /* Landing-page sections that use Triple Two's own venue photos. */
 
 .tt-spaces {
-  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px;
+  display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px;
 }
 .tt-space { position: relative; margin: 0; border-radius: 16px; overflow: hidden; aspect-ratio: 3 / 4; background: #14120f; }
 .tt-space img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
@@ -12,9 +12,10 @@
 }
 .tt-space strong { font-family: var(--font-display); text-transform: uppercase; font-weight: 500; font-size: 1.3rem; color: var(--accent); letter-spacing: 0.02em; }
 .tt-space span { color: #e6dfd3; font-size: 0.88rem; }
-/* Phones: swipe through the spaces instead of stacking four tall photos. */
-@media (max-width: 760px) {
-  .tt-spaces { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 74%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 0 16px 4px; }
+.tt-space__link { position: absolute; inset: 0; }
+/* Phones and tablets: swipe through the spaces instead of stacking tall photos. */
+@media (max-width: 960px) {
+  .tt-spaces { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: min(74%, 300px); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 0 -16px; padding: 0 16px 4px; }
   .tt-spaces::-webkit-scrollbar { display: none; }
   .tt-space { scroll-snap-align: start; }
 }
@@ -47,3 +48,12 @@
   .tt-gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; }
   .tt-gallery img:nth-child(4) { grid-row: auto; }
 }
+
+/* Bespoke: the private table, under the spaces. */
+.tt-bespoke { display: grid; grid-template-columns: 1fr 1.25fr; gap: clamp(20px, 4vw, 48px); align-items: center; margin-top: 34px; scroll-margin-top: 90px; }
+.tt-bespoke h3 { margin: 6px 0 12px; font-size: clamp(1.7rem, 3.2vw, 2.5rem); line-height: 1.1; text-transform: uppercase; }
+.tt-bespoke p { margin: 0 0 18px; }
+.tt-bespoke__photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.tt-bespoke__photos img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; display: block; aspect-ratio: 3 / 4; }
+.tt-bespoke__photos img:first-child { grid-column: 1 / -1; aspect-ratio: 16 / 9; }
+@media (max-width: 860px) { .tt-bespoke { grid-template-columns: 1fr; } }

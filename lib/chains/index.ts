@@ -20,7 +20,7 @@ import type {
 import type { ChainsMenuItem, ChainsStoreInfo } from '@/lib/storefront-provider';
 import { chainsGet, chainsPost, chainsPut, chainsDelete, chainsPatch } from './client';
 import storefrontConfig from '@/storefront.config';
-import { dressProducts, shopCategories, shopPage } from '@/lib/shop';
+import { dressProducts, groupSizes, shopCategories, shopPage } from '@/lib/shop';
 
 // ─── Image URL helper ─────────────────────────────────────────────────────────
 
@@ -127,7 +127,7 @@ export async function getChainsBrowse(opts: {
   limit?: number;
 } = {}): Promise<ProductPage> {
   // Filtered and paged here, over the menu-shaped list, so categories are the menu's tabs.
-  const all = await getChainsProducts();
+  const all = groupSizes(await getChainsProducts());
   return shopPage(all, opts);
 }
 
@@ -147,8 +147,9 @@ export async function getChainsCategories(
 }
 
 export async function getChainsProduct(id: string): Promise<StorefrontProduct | null> {
-  const items = await getChainsProducts();
-  return items.find((p) => p.id === id) ?? null;
+  // Any size's id opens the item with all its sizes (old links keep working).
+  const items = groupSizes(await getChainsProducts());
+  return items.find((p) => p.id === id || p.sizes?.some((s) => s.id === id)) ?? null;
 }
 
 export async function getChainsSearchProducts(query: string): Promise<StorefrontProduct[]> {

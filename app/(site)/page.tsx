@@ -5,11 +5,14 @@ import { ProductGrid } from '@/components/catalog/product-grid';
 import { SpecialCard } from '@/components/tt/menu-parts';
 import { CategoryGrid } from '@/components/tt/category-tiles';
 import { SocialIcon } from '@/components/tt/social-icon';
-import { getProducts } from '@/lib/provider';
+import { browseProducts } from '@/lib/provider';
 import { getMenu } from '@/lib/menu/source';
 import { currentSpecials, getSiteContent, nairobiToday, upcomingEvents, type OpeningHours } from '@/lib/content';
 import type { Metadata } from 'next';
 import { BRAND, instagram, telHref, whatsappLink } from '@/lib/brand';
+import { PastEventCard } from '@/components/tt/past-event-card';
+import { PAST_EVENTS } from '@/lib/events';
+import '../tt-events.css';
 import { jsonLd, SEO_KEYWORDS, venueJsonLd, websiteJsonLd } from '@/lib/seo';
 
 export const revalidate = 60;
@@ -34,11 +37,19 @@ export const metadata: Metadata = {
 };
 
 // Triple Two's own photos of the venue (public/tt/photos, made by scripts/brand/make-assets.mjs).
-const SPACES = [
+const SPACES: { photo: string; title: string; line: string; alt: string; href?: string }[] = [
   { photo: 'lounge', title: 'The lounge', line: 'High tables, low lights, the bar close by', alt: 'The lounge with high tables and the bar' },
   { photo: 'pool-table', title: 'Pool & games', line: 'A table that never stays empty for long', alt: 'Guests playing pool under the lamps' },
   { photo: 'terrace', title: 'The terrace', line: 'Barrel tables and fresh air', alt: 'Outdoor terrace with barrel tables' },
   { photo: 'courtyard', title: 'The courtyard', line: 'String lights and evenings outside', alt: 'The courtyard at night under string lights' },
+  { photo: 'bespoke', title: 'Bespoke', line: 'One long table, all yours', alt: 'A long table dressed in white and gold for a private party', href: '#bespoke' },
+];
+
+const BESPOKE_PHOTOS = [
+  { photo: 'bespoke-table', alt: 'The long table with a gold runner, petals and green stools' },
+  { photo: 'bespoke-setting', alt: 'Places set along the table, with the lit bar behind' },
+  { photo: 'bespoke-window', alt: 'The table laid for a party by the tall windows' },
+  { photo: 'bespoke-places', alt: 'Plates, roses and petals on the gold runner' },
 ];
 
 // Menu sections featured on the home page, in this order (only those that exist).
@@ -62,16 +73,17 @@ export default async function HomePage() {
   const [content, menu, products] = await Promise.all([
     getSiteContent(),
     getMenu(),
-    getProducts({ limit: 8 }).catch(() => []),
+    browseProducts({ limit: 8 }).then((r) => r.products).catch(() => []),
   ]);
   const specials = currentSpecials(content.specials);
   const events = upcomingEvents(content.events).slice(0, 4);
   const today = hoursToday(content.hours);
   const book = whatsappLink(`Hi ${BRAND.name}, I'd like to book a table for `);
+  const bespoke = whatsappLink(`Hi ${BRAND.name}, I'd like to plan a bespoke night for `);
   const tabs = FEATURED_TABS.map((id) => menu.tabs.find((t) => t.id === id)).filter((t): t is NonNullable<typeof t> => !!t).slice(0, 8);
   const dishCount = menu.tabs.reduce((n, t) => n + t.items.length, 0);
 
-  const photos = ['/tt/photos/lounge-960.webp', '/tt/photos/terrace-960.webp', '/tt/photos/back-bar-960.webp', '/tt/photos/pool-table-960.webp', '/tt/photos/courtyard-960.webp'];
+  const photos = ['/tt/photos/lounge-960.webp', '/tt/photos/terrace-960.webp', '/tt/photos/back-bar-960.webp', '/tt/photos/pool-table-960.webp', '/tt/photos/courtyard-960.webp', '/tt/photos/bespoke-table-960.webp'];
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(venueJsonLd({ hours: content.hours, photos }))} />
@@ -162,8 +174,26 @@ export default async function HomePage() {
               <figure key={s.photo} className="tt-space">
                 <img src={`/tt/photos/${s.photo}-480.webp`} srcSet={`/tt/photos/${s.photo}-480.webp 480w, /tt/photos/${s.photo}-960.webp 960w`} sizes="(max-width: 640px) 80vw, 25vw" alt={s.alt} loading="lazy" decoding="async" />
                 <figcaption><strong>{s.title}</strong><span>{s.line}</span></figcaption>
+                {s.href && <a className="tt-space__link" href={s.href} aria-label={`More about ${s.title}`} />}
               </figure>
             ))}
+          </div>
+
+          <div className="tt-bespoke" id="bespoke">
+            <div>
+              <span className="tt-eyebrow">Bespoke</span>
+              <h3>Your table, your night</h3>
+              <p className="muted">Birthdays, proposals, the whole crew on one long table. We dress it the way you like it, then you pick the rest: the music, the entertainment, something red, and a little flavour in the smoke. Ask us, we&rsquo;ll know what you mean.</p>
+              <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+                {bespoke && <a href={bespoke} className="button" target="_blank" rel="noopener noreferrer"><MessageCircle size={16} /> Plan my night</a>}
+                {BRAND.phones[0] && <a className="button secondary" href={telHref(BRAND.phones[0])}><Phone size={16} /> Call us</a>}
+              </div>
+            </div>
+            <div className="tt-bespoke__photos">
+              {BESPOKE_PHOTOS.map((p) => (
+                <img key={p.photo} src={`/tt/photos/${p.photo}-480.webp`} srcSet={`/tt/photos/${p.photo}-480.webp 480w, /tt/photos/${p.photo}-960.webp 960w`} sizes={p.photo === 'bespoke-table' ? '(max-width: 860px) 92vw, 620px' : '(max-width: 860px) 30vw, 200px'} alt={p.alt} loading="lazy" decoding="async" />
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -220,6 +250,12 @@ export default async function HomePage() {
                 {instagram && <a className="tt-link" href={instagram.url} target="_blank" rel="noopener noreferrer">Follow @{instagram.handle} →</a>}
               </div>
             </div>
+          )}
+          {PAST_EVENTS.length > 0 && (
+            <>
+              <h3 className="ev-sub">Past nights</h3>
+              <div className="ev-past">{PAST_EVENTS.slice(0, 2).map((e) => <PastEventCard key={e.slug} e={e} />)}</div>
+            </>
           )}
         </div>
       </section>

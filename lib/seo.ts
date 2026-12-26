@@ -19,6 +19,7 @@ export const SEO_KEYWORDS = [
   ...SEARCH_NAMES,
   'Triple Two Loresho menu', 'restaurant Loresho', 'bar Loresho', 'nyama choma Loresho', 'Loresho Nairobi',
   'restaurant Nairobi', 'bar Nairobi', 'cocktails Loresho', 'whisky bar Nairobi', 'pool table bar Nairobi',
+  'private dining Loresho', 'birthday venue Loresho', 'party venue Nairobi', 'after party Nairobi', 'Triple Two events',
 ];
 
 const DAYS: Record<string, string> = { mon: 'Monday', tue: 'Tuesday', wed: 'Wednesday', thu: 'Thursday', fri: 'Friday', sat: 'Saturday', sun: 'Sunday' };
@@ -66,8 +67,6 @@ export function venueJsonLd(opts: { hours?: OpeningHours[]; photos?: string[] } 
     acceptsReservations: true,
     ...(opts.hours?.length ? { openingHoursSpecification: openingHours(opts.hours) } : {}),
     sameAs: BRAND.socials.map((s) => s.url),
-    // The website is built and run on Chains ERP.
-    publisher: { '@type': 'Organization', name: CHAINS.name, url: CHAINS.url, logo: abs(CHAINS.logo) },
   };
 }
 
@@ -81,7 +80,9 @@ export function websiteJsonLd() {
     alternateName: SEARCH_NAMES.filter((n) => n !== BRAND.longName),
     url,
     about: { '@id': `${url}/#venue` },
-    creator: { '@type': 'Organization', name: CHAINS.name, url: CHAINS.url },
+    publisher: { '@id': `${url}/#venue` },
+    // The website, menu and till run on Chains ERP.
+    creator: { '@type': 'Organization', '@id': `${CHAINS.url}/#organization`, name: CHAINS.name, url: CHAINS.url, logo: `${url}${CHAINS.logo}` },
   };
 }
 
